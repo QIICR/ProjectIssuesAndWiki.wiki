@@ -10,4 +10,4 @@
 
 ## Past events
 ### 2013
-* Oct 22-23: [[DICOM workshop and Kickoff meeting, Boston|Events-2013BostonQIICR]]
+* Oct 22-23: [[DICOM workshop and Kickoff meeting, Boston|Events-2013-Boston-QIICR]]
