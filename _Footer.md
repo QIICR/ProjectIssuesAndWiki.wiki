@@ -2,4 +2,8 @@
 [[Driving Research Projects]] *|*
 [[Software]] *|*
 [[Data]] *|*
-[[Documentation]] *|* Copyright &copy; 2013 QIICR. QIICR is supported by NIH National Cancer Institute, award U24 CA180918.
+[[Documentation]] *|* 
+
+Copyright &copy; 2013 Quantitative Image Informatics for Cancer Research 
+
+QIICR is supported by NIH National Cancer Institute, award U24 CA180918. The contents are solely the responsibility of the authors and do not necessarily represent the official views of the NCI.
