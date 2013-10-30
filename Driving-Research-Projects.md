@@ -1,3 +1,5 @@
+QIICR activities are driven by the following projects of the NCI [[Quantitative Imaging Network|http://imaging.cancer.gov/programsandresources/specializedinitiatives/qin]]
+
 **Quantitative MRI of prostate cancer as a biomarker and guide for treatment (U01 CA151261)**
 _PI Fiona Fennessy, MD, PhD_
 
