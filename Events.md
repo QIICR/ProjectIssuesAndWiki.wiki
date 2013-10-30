@@ -1,5 +1,5 @@
 ## Standing events
-* [[Events-BiWeeklyHangouts|Bi-weekly project calls (via Google Hangouts)]]
+* [[Events-Bi-Weekly-Hangouts|Bi-weekly project calls (via Google Hangouts)]]
 
 ## Upcoming events
 ### 2013
