@@ -15,12 +15,8 @@ Develop interfaces to community cancer imaging repositories to enable archival a
 
 [[Events]]
 
-[[Programming/Project Events]]
-
 [[Driving Research Projects pages]]
 
 [[Software tools]]
 
 [[Documentation]]
-
-[[Homework]]
