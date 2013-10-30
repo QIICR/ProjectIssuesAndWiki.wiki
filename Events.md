@@ -3,10 +3,10 @@
 
 ## Upcoming events
 ### 2013
-* Dec 2: [[Events-2013RSNA-breakout|RSNA 2013 breakout, Chicago]]
+* Dec 2: [[RSNA 2013 breakout, Chicago|Events-2013RSNA-breakout]]
 
 ### 2014
-* Jan 6-10: [[Events-2014SLC|2013 NA-MIC Winter Project Week, Salt Lake City]]
+* Jan 6-10: [[2013 NA-MIC Winter Project Week, Salt Lake City|Events-2014SLC-Project-Week]]
 
 ## Past events
 ### 2013
