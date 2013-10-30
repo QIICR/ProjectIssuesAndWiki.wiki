@@ -1,3 +1,5 @@
+_Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at 10:00 Eastern time_
+
 ## 2013
 ### Nov 4, 2013 (Monday): Hangout 1
 Agenda
