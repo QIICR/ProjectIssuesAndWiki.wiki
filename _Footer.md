@@ -3,7 +3,7 @@
 [[Software]] *|*
 [[Data]] *|*
 [[Documentation]]  *|*
-[[http://qiicr.org]]
+[[qiicr.org|http://qiicr.org]]
 
 &copy; 2013 Quantitative Image Informatics for Cancer Research 
 
