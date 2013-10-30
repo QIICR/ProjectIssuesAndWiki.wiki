@@ -5,6 +5,9 @@
 ### 2013
 * Dec 2: [[Events-2013RSNA-breakout|RSNA 2013 breakout, Chicago]]
 
+### 2014
+* Jan 6-10: [[Events-2014SLC|2013 NA-MIC Winter Project Week, Salt Lake City]]
+
 ## Past events
 ### 2013
 * Oct 22-23: [[Events-2013BostonQIICR|DICOM workshop and Kickoff meeting, Boston]]
