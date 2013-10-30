@@ -1,5 +1,5 @@
 [[Home]] *|* [[Events]] *|*
-[[Driving Research Projects]] *|*
+[[Driving Biological Projects]] *|*
 [[Software]] *|*
 [[Data]] *|*
 [[Documentation]]  *|*
