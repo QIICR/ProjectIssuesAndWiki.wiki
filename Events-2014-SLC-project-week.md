@@ -7,4 +7,4 @@ QIICR team members attending event:
 * Steve Pieper, Isomics Inc
 * Reinhard Beichel, Iowa
 * Jayashree Kalpathy-Kramer, MGH
-* Alireza Mehrtash, MGH
+* Alireza Mehrtash, BWH
