@@ -11,7 +11,7 @@
 * Alireza Mehrtash, MS
 
 ### Active tasks
-* [[Multiframe DICOM for data exchange|Multiframe-DICOM]]
+* [[Multiframe DICOM for data exchange]]
 * [[Slicer XNAT interface|Slicer-XNAT-Interface]]
 * [[PCa analysis/review workflow|BWH-DBP-Processing-workflow]]
 * [[DICOM Segmentation objects support|DICOM-SEG]]
