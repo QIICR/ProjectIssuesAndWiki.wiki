@@ -5,3 +5,4 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 Agenda
 * all team members to review the kick-off meeting materials and the standing issues and be ready to discuss the deadlines
 * establish tentative deliverables for year 1 for all participants
+* review the structure of the wiki
