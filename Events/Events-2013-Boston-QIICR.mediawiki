@@ -33,9 +33,6 @@ Times in Eastern Daylight Time (EDT). 13:30 EDT = 19:30 Central European Summer 
 
 * noon: networking and brown bag working lunch (i.e. bring your own lunch - there are many nearby places to buy food) - coffee will be served
 * 1:30pm-2:00pm QIICR introduction (Andrey Fedorov) [[slides|http://slicer.kitware.com/midas3/download/item/122614/2013-QIICR-Boston-Fedorov.pdf]]
-** Scope of the project
-** Overview of the driving research topics in quantitative image analysis (QIN)
-** Deliverables
 * 2:00pm-2:30pm Existing support of DICOM in 3D Slicer and CTK (Steve Pieper) [[slides|http://slicer.kitware.com/midas3/download/item/122617/Qiicr-kickoff-pieper-slicerdicom.pdf]]
 * 2:30pm-2:55pm DICOM aspects of SlicerRT project (Andras Lasso) [[slides|http://slicer.kitware.com/midas3/download/item/122616/QIICR2013-SlicerRtDicom.pdf]]
 * 2:55pm-3:05pm break
