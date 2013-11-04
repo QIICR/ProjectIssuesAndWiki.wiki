@@ -19,8 +19,8 @@ The specific goals of Quantitative Image Informatics for Cancer Research (QIICR)
 
 [[Driving Biological Projects]]
 
-[[Software]]
+[[Free open source Software|Software]]
 
-[[Public datasets|Data]]
+[[Publicly available Datasets|Data]]
 
-[[Documentation]]
+[[Documents|Documentation]]
