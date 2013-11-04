@@ -1,3 +1,5 @@
+### Logos
+
 [[PresentationResources/QIICR_horizontal_path.png|width=250px]]
 
 https://github.com/QIICR/ProjectIssuesAndWiki/wiki/PresentationResources/QIICR_horizontal_path.svg
