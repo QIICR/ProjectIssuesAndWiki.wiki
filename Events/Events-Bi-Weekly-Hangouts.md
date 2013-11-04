@@ -9,7 +9,7 @@ Agenda
 
 Proposed 1st year deliverables:
 
-1. Site-specific workflow development: (1) in collaboration with the clinical user, develop a mock design of the workflow as it should be implemented in Slicer; (2) document describing the organization of the data produced by the workflow to drive the structured report development.
+1. Site-specific workflow development: (1) in collaboration with the clinical user, develop a mock design of the workflow as it should be implemented in Slicer; (2) document describing the organization of the data produced by the workflow/analysis pipeline to drive the structured report development.
 
 2. Identify a small data exchange use case (a subset of the data captured: a segmentation, parametric map, QA support) and implement a DICOM compliant solution in 3D Slicer to support it.
 
