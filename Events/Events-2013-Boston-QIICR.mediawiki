@@ -32,17 +32,17 @@ This meeting is co-organized with [http://nac.spl.harvard.edu/ NAC], [http://nci
 Times in Eastern Daylight Time (EDT). 13:30 EDT = 19:30 Central European Summer Time (CEST)
 
 * noon: networking and brown bag working lunch (i.e. bring your own lunch - there are many nearby places to buy food) - coffee will be served
-* 1:30pm-2:00pm QIICR introduction (Andrey Fedorov)
+* 1:30pm-2:00pm QIICR introduction (Andrey Fedorov) [[slides|http://slicer.kitware.com/midas3/download/item/122614/2013-QIICR-Boston-Fedorov.pdf]]
 ** Scope of the project
 ** Overview of the driving research topics in quantitative image analysis (QIN)
 ** Deliverables
-* 2:00pm-2:30pm Existing support of DICOM in 3D Slicer and CTK (Steve Pieper)
-* 2:30pm-2:55pm DICOM aspects of SlicerRT project (Andras Lasso)
+* 2:00pm-2:30pm Existing support of DICOM in 3D Slicer and CTK (Steve Pieper) [[slides|http://slicer.kitware.com/midas3/download/item/122617/Qiicr-kickoff-pieper-slicerdicom.pdf]]
+* 2:30pm-2:55pm DICOM aspects of SlicerRT project (Andras Lasso) [[slides|http://slicer.kitware.com/midas3/download/item/122616/QIICR2013-SlicerRtDicom.pdf]]
 * 2:55pm-3:05pm break
-* 3:05pm-3:30pm Overview of the relevant capabilities of DCMTK (Michael Onken)
-* 3:30pm-4:25pm Overview of the relevant parts of DICOM (David Clunie)
+* 3:05pm-3:30pm Overview of the relevant capabilities of DCMTK (Michael Onken) [[slides|http://slicer.kitware.com/midas3/download/item/122615/DCMTK-in-qiicr_final.pdf]]
+* 3:30pm-4:25pm Overview of the relevant parts of DICOM (David Clunie) [[slides|http://slicer.kitware.com/midas3/download/item/122613/20131022_QIICR_DICOM.pptx]]
 * 4:25pm-4:35pm break
-* 4:35pm-5:30pm Structured Report templates for Cancer Clinical Trials DICOM (David Clunie)
+* 4:35pm-5:30pm Structured Report templates for Cancer Clinical Trials DICOM (David Clunie) [[slides|http://slicer.kitware.com/midas3/download/item/122612/20131022_QIICR_StructuredReportTemplates.pptx]]
 * 5:30pm-6:30pm Open discussion
 * 7pm Group dinner (everyone pays for their own, location TBD.  Please notify Katie if you will join kmast@bwh.harvard.edu)
 
