@@ -8,6 +8,14 @@
 ### Team
 * Fiona Fennessy, MD, PhD
 * Andrey Fedorov, PhD
+* Alireza Mehrtash, MS
+
+### Active tasks
+* [[Multiframe DICOM for data exchange]]
+* [[Slicer XNAT interface|Slicer-XNAT-Interface]]
+* [[PCa analysis/review workflow|BWH-DBP-Processing-workflow]]
+* [[DICOM Segmentation objects support|DICOM-SEG]]
+* [[DICOM Registration objects support|DICOM-REG]]
 
 ### Schedule
 
