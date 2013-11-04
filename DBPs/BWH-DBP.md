@@ -1,4 +1,4 @@
-**QIN Project: Quantitative MRI of prostate cancer as a biomarker and guide for treatment (PI Fiona Fennessy, [[U01 CA151261|http://projectreporter.nih.gov/project_info_description.cfm?aid=8504789&icde=18181771]] )**
+**QIN Project: Quantitative MRI of prostate cancer as a biomarker and guide for treatment (PI Fiona Fennessy, [[U01 CA151261 on NIH RePorter|http://projectreporter.nih.gov/project_info_description.cfm?aid=8504789&icde=18181771]] )**
 
 ### Objective
 1. to develop software tools that would facilitate longitudinal analysis of treatment response in prostate cancer using multi-parametric MRI
