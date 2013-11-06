@@ -8,6 +8,8 @@ One of our goals is to establish best practices of data sharing and development 
 
 [[Procedures for editing wiki]]
 
+[[QIICR Community on Midas|http://slicer.kitware.com/midas3/community/27]] (private content available to team members only)
+
 ### Links
 #### DICOM
 * [[(Informatics) standards for quantitative imaging, D.Clunie (RSNA 2012 talk)|http://www.dclunie.com/papers/rsna_2012_standardsforquantitativeimaging_clunie_16x9_Fixed.pdf]]
