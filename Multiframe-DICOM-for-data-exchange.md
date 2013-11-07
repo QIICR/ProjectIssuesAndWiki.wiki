@@ -30,7 +30,7 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/)
 
 ##### Data for tests
-The following seven image sets were selected for testing available tools and also testing the new tools created with different DICOM libraries:
+The following seven image sets were selected for testing the tools:
 * SET-1-Phantom-MR: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
 * SET-2-Phantom-CT: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
 * SET-3-QIN-PROSTATE-01-0001-000003:[dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt)
