@@ -10,3 +10,30 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 4. Test and debug ITK IO pipeline support of enhanced storage DICOM objects (MRI only for now)
 
 ### Status
+##### Checking NEMA enhanced SOPs
+NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to study enhanced storage type. The files can be obtained from [NEMA](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/) or [Midas](http://slicer.kitware.com/midas3/item/123017). Meta information and dataset for some of the files  were acquired by [pydicom](https://code.google.com/p/pydicom/) and put here for checking:
+
+* File Name: CKN_1
+    * Number of Frames: 10
+    * Image Type: Original
+    * Series Description: T1 Axial
+    * [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/CKN_1_dump.txt)
+
+* File Name: KNEE3D
+    * Number of Frames: 100
+    * Image Type: Original
+    * Series Description: T1 Axial
+    * [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/KNEE3D_dump.txt)
+
+##### Testing available tools for single frame to multiframe conversion and vice versa
+* [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library
+    * Test #1
+* dcmulti from [dicom3tools software](http://www.dclunie.com/dicom3tools.html)
+    * Test #1
+* [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/)
+    * Test #1
+
+### References
+1. [DICOM Supplement 49: Enhanced MR Image Storage SOP Class](ftp://medical.nema.org/medical/dicom/final/sup49_ft.pdf)
+2. [Clunie D., Erickson B.J.  The New Enhanced Multiframe CT and MR DICOM Objects] (http://www.dclunie.com/papers/SS3DICOMObjectsSyllabus.pdf)
+
