@@ -38,7 +38,8 @@ The following seven image sets were selected for testing available tools and als
 * SET-5-QIN-PROSTATE-01-0001-000003: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
 * SET-6-T1-BRAINIX: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
 * SET-7-KNEE3D: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
-Files are available for download at [Miads]().
+
+The above data sets are available for download [here](http://slicer.kitware.com/midas3/folder/1912) at Miads.
 
 ##### Test #1: Multiframe from single frames using gdcmtar
 [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) was used to create the following enhanced multiframe files:
