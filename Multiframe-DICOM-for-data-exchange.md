@@ -33,7 +33,11 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/)
     * Test #1
 
+
+### Sample Datasets
+1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
+2. [OsiriX DICOM image sets](http://www.osirix-viewer.com/datasets/)
+
 ### References
 1. [DICOM Supplement 49: Enhanced MR Image Storage SOP Class](ftp://medical.nema.org/medical/dicom/final/sup49_ft.pdf)
 2. [Clunie D., Erickson B.J.  The New Enhanced Multiframe CT and MR DICOM Objects] (http://www.dclunie.com/papers/SS3DICOMObjectsSyllabus.pdf)
-
