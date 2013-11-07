@@ -1,16 +1,16 @@
-### Objective
+## Objective
 Explore the use of DICOM enhanced storage objects for exchange of multi-dimensional datasets used by QIN projects.
 
 Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> multiframe DICOM -read-> Slicer -write-> multiframe DICOM
 
-### Specific tasks
+## Specific tasks
 1. Evaluate support provided for DICOM enhanced storage by various libraries (GDCM, dicom3tools, DCMTK, Slicer, ITK, Matlab)
 2. Identify sample datasets
 3. Create enhanced storage objects from relevant QIN datasets (3d and 4d datasets, BWH DBP)
 4. Test and debug ITK IO pipeline support of enhanced storage DICOM objects (MRI only for now)
 
-### Status
-##### Checking NEMA enhanced SOPs
+## Status
+#### Checking NEMA enhanced SOPs
 NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to study enhanced storage type. The files can be obtained from [NEMA](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/) or [Midas](http://slicer.kitware.com/midas3/item/123017). Meta information and dataset for some of the files  were acquired by [pydicom](https://code.google.com/p/pydicom/) and put here for checking:
 
 * File Name: CKN_1
@@ -25,21 +25,30 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
     * Series Description: T1 Axial
     * [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/KNEE3D_dump.txt)
 
-##### Testing available tools for single frame to multiframe conversion and vice versa
+#### Testing available tools for single frame to multiframe conversion and vice versa
+##### Available tools:
 * [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library
-    * Test #1
 * dcmulti from [dicom3tools software](http://www.dclunie.com/dicom3tools.html)
-    * Test #1
 * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/)
-    * Test #1
 
 
-### Sample Datasets
+##### Tests
+The following Seven image sets were selected for testing available tools and also testing the new tools created with different DICOM libraries:
+* SET-1-Phantom-MR: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
+* SET-2-Phantom-CT: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
+* SET-3-QIN-PROSTATE-01-0001-000003:[meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt)
+* SET-4-QIN-PROSTATE-01-0001-000003: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-4-Original-First-File.txt)
+* SET-5-QIN-PROSTATE-01-0001-000003: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
+* SET-6-T1-BRAINIX: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
+* SET-7-KNEE3D: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
+
+
+## Sample Datasets
 1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
 2. [OsiriX DICOM image sets](http://www.osirix-viewer.com/datasets/)
 3. [Central XNAT public projects](https://central.xnat.org/app/template/Index.vm)
 
-### References
+## References
 1. [Supplement 49: Enhanced MR Image Storage SOP Class](ftp://medical.nema.org/medical/dicom/final/sup49_ft.pdf)
 2. [Supplement 58: Enhanced CT Image Storage SOP Class](ftp://medical.nema.org/medical/dicom/final/sup58_ft2.pdf)
 3. [Clunie D., Erickson B.J.  The New Enhanced Multiframe CT and MR DICOM Objects] (http://www.dclunie.com/papers/SS3DICOMObjectsSyllabus.pdf)
