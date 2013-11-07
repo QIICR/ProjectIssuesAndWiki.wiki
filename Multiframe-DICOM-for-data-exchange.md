@@ -29,7 +29,7 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 * dcmulti from [dicom3tools software](http://www.dclunie.com/dicom3tools.html)
 * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/)
 
-##### Tests
+##### Data for tests
 The following seven image sets were selected for testing available tools and also testing the new tools created with different DICOM libraries:
 * SET-1-Phantom-MR: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
 * SET-2-Phantom-CT: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
@@ -38,6 +38,18 @@ The following seven image sets were selected for testing available tools and als
 * SET-5-QIN-PROSTATE-01-0001-000003: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
 * SET-6-T1-BRAINIX: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
 * SET-7-KNEE3D: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
+Files are available for download at [Miads]().
+
+##### Test #1: Multiframe from single frames using gdcmtar
+[gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) was used to create the following enhanced multiframe files:
+* SET-1 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-1-gdcmtar-out.txt)
+* SET-2 output: the current version of gdcmtar only works with MR storage type and does not support CT.
+* SET-3 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-3-gdcmtar-out.txt)
+* SET-4 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-4-gdcmtar-out.txt)
+* SET-5 output: stopped by error: `Problem with IOP discrimination`
+* SET-6 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-6-gdcmtar-out.txt)
+
+Test #1 files are available for download [here]() at Miads.
 
 ## Sample Datasets
 1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
