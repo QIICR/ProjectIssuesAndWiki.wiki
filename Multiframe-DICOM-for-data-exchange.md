@@ -23,7 +23,7 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
     * Image Type: Original
     * Series Description: T1 Axial
 
-#### Testing available tools for single frame to multiframe conversion and vice versa
+#### Testing available tools for converting single frame files to multiframe and vice versa
 ##### Available tools:
 * [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library
 * dcmulti from [dicom3tools software](http://www.dclunie.com/dicom3tools.html)
