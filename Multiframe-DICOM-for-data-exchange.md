@@ -17,13 +17,13 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
     * Number of Frames: 10
     * Image Type: Original
     * Series Description: T1 Axial
-    * [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/CKN_1_dump.txt)
+    * [dump output](https://github.com/mehrtash/dcmdump/blob/master/CKN_1_dump.txt)
 
 * File Name: KNEE3D
     * Number of Frames: 100
     * Image Type: Original
     * Series Description: T1 Axial
-    * [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/KNEE3D_dump.txt)
+    * [dump output](https://github.com/mehrtash/dcmdump/blob/master/KNEE3D_dump.txt)
 
 #### Testing available tools for single frame to multiframe conversion and vice versa
 ##### Available tools:
@@ -34,13 +34,13 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 
 ##### Tests
 The following Seven image sets were selected for testing available tools and also testing the new tools created with different DICOM libraries:
-* SET-1-Phantom-MR: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
-* SET-2-Phantom-CT: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
-* SET-3-QIN-PROSTATE-01-0001-000003:[meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt)
-* SET-4-QIN-PROSTATE-01-0001-000003: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-4-Original-First-File.txt)
-* SET-5-QIN-PROSTATE-01-0001-000003: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
-* SET-6-T1-BRAINIX: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
-* SET-7-KNEE3D: [meta information and dataset](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
+* SET-1-Phantom-MR: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
+* SET-2-Phantom-CT: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
+* SET-3-QIN-PROSTATE-01-0001-000003:[dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt)
+* SET-4-QIN-PROSTATE-01-0001-000003: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-4-Original-First-File.txt)
+* SET-5-QIN-PROSTATE-01-0001-000003: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
+* SET-6-T1-BRAINIX: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
+* SET-7-KNEE3D: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
 
 
 ## Sample Datasets
