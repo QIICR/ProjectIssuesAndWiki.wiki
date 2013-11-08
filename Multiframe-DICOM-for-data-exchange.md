@@ -52,6 +52,21 @@ The above data sets are available for download [here](http://slicer.kitware.com/
 
 Test #1 files are available for download [here]() at Miads.
 
+##### Test #2: Multiframe from single frames using dcmulti
+dcmulti from [dicom3tools](http://www.dclunie.com/dicom3tools.html) was used to create the following enhanced SOP instances. The images were sorted by the attribute ImagePositionPatient:
+
+
+`dcmulti path/to/files/[0-n]* -v -sortby ImagePositionPatient > output.dcm`
+* SET-1 output: [meta-data]()
+* SET-2 output: [meta-data]()
+* SET-3 output: [meta-data]()
+* SET-4 output: [meta-data]()
+* SET-5 output: [meta-data]()
+* SET-6 output: [meta-data]()
+
+Test #1 files are available for download [here]() at Miads.
+
+
 ## Sample Datasets
 1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
 2. [OsiriX DICOM image sets](http://www.osirix-viewer.com/datasets/)
