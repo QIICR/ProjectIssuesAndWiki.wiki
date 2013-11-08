@@ -26,7 +26,7 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 #### Testing available tools for converting single frame files to multiframe and vice versa
 ##### Available tools:
 * [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library
-* dcmulti from [dicom3tools software](http://www.dclunie.com/dicom3tools.html)
+* [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html)
 * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/)
 
 ##### Data for tests
@@ -53,16 +53,16 @@ The above data sets are available for download [here](http://slicer.kitware.com/
 Test #1 files are available for download [here]() at Miads.
 
 ##### Test #2: Multiframe from single frames using dcmulti
-dcmulti from [dicom3tools](http://www.dclunie.com/dicom3tools.html) was used to create the following enhanced SOP instances. The images were sorted by the attribute ImagePositionPatient:
+[dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools](http://www.dclunie.com/dicom3tools.html) was used to create the following enhanced SOP instances. The images were sorted by the attribute ImagePositionPatient:
 
 
 `dcmulti path/to/files/[0-n]* -v -sortby ImagePositionPatient > output.dcm`
-* SET-1 output: [meta-data]()
-* SET-2 output: [meta-data]()
-* SET-3 output: [meta-data]()
-* SET-4 output: [meta-data]()
-* SET-5 output: [meta-data]()
-* SET-6 output: [meta-data]()
+* SET-1 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-1-dcmulti-out.txt)
+* SET-2 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-2-dcmulti-out.txt)
+* SET-3 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-3-dcmulti-out.txt)
+* SET-4 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-4-dcmulti-out.txt)
+* SET-5 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-5-dcmulti-out.txt)
+* SET-6 output: stopped by error: `file open for read failed`
 
 Test #1 files are available for download [here]() at Miads.
 
