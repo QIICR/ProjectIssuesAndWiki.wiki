@@ -11,7 +11,7 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 
 ## Status
 #### Checking NEMA enhanced SOPs
-NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to study enhanced storage type. The files can be obtained from [NEMA](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/) or [Midas](http://slicer.kitware.com/midas3/item/123017). A list of all images and their features are available [here](https://docs.google.com/spreadsheet/ccc?key=0AgWRBrlLrFPzdEctRjIxVjhOb2RRa1djbWV5T2Fac3c&usp=sharing).Meta information and dataset for some of the files  were acquired by [pydicom](https://code.google.com/p/pydicom/) and put here for checking:
+NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to study enhanced storage type. The files can be obtained from [NEMA](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/) or [Midas](http://slicer.kitware.com/midas3/item/123017). A list of all images and their features are available [here](https://docs.google.com/spreadsheet/ccc?key=0AgWRBrlLrFPzdEctRjIxVjhOb2RRa1djbWV5T2Fac3c&usp=sharing). Meta data for some of the files  were acquired by [pydicom 0.9.8](https://code.google.com/p/pydicom/) and put here for checking:
 
 * File Name: CKN_1 ([meta-data](https://github.com/mehrtash/dcmdump/blob/master/CKN_1_dump.txt))
 * File Name: KNEE3D ([meta-data](https://github.com/mehrtash/dcmdump/blob/master/KNEE3D_dump.txt))
