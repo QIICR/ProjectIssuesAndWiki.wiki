@@ -13,12 +13,12 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 #### Checking NEMA enhanced SOPs
 NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to study enhanced storage type. The files can be obtained from [NEMA](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/) or [Midas](http://slicer.kitware.com/midas3/item/123017). Meta information and dataset for some of the files  were acquired by [pydicom](https://code.google.com/p/pydicom/) and put here for checking:
 
-* File Name: CKN_1 ([dump output](https://github.com/mehrtash/dcmdump/blob/master/CKN_1_dump.txt))
+* File Name: CKN_1 ([meta-data](https://github.com/mehrtash/dcmdump/blob/master/CKN_1_dump.txt))
     * Number of Frames: 10
     * Image Type: Original
     * Series Description: T1 Axial
 
-* File Name: KNEE3D ([dump output](https://github.com/mehrtash/dcmdump/blob/master/KNEE3D_dump.txt))
+* File Name: KNEE3D ([meta-data](https://github.com/mehrtash/dcmdump/blob/master/KNEE3D_dump.txt))
     * Number of Frames: 100
     * Image Type: Original
     * Series Description: T1 Axial
@@ -31,24 +31,24 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 
 ##### Data for tests
 The following seven image sets were selected for testing the tools:
-* SET-1-Phantom-MR: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
-* SET-2-Phantom-CT: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
-* SET-3-QIN-PROSTATE-01-0001-000003:[dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt)
-* SET-4-QIN-PROSTATE-01-0001-000003: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-4-Original-First-File.txt)
-* SET-5-QIN-PROSTATE-01-0001-000003: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
-* SET-6-T1-BRAINIX: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
-* SET-7-KNEE3D: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
+* SET-1-Phantom-MR: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
+* SET-2-Phantom-CT: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
+* SET-3-QIN-PROSTATE-01-0001-000003:[meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt)
+* SET-4-QIN-PROSTATE-01-0001-000003: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-4-Original-First-File.txt)
+* SET-5-QIN-PROSTATE-01-0001-000003: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
+* SET-6-T1-BRAINIX: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
+* SET-7-KNEE3D: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
 
 The above data sets are available for download [here](http://slicer.kitware.com/midas3/folder/1912) at Miads.
 
 ##### Test #1: Multiframe from single frames using gdcmtar
 [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) was used to create the following enhanced multiframe files:
-* SET-1 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-1-gdcmtar-out.txt)
+* SET-1 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-1-gdcmtar-out.txt)
 * SET-2 output: the current version of gdcmtar only works with MR storage type and does not support CT.
-* SET-3 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-3-gdcmtar-out.txt)
-* SET-4 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-4-gdcmtar-out.txt)
+* SET-3 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-3-gdcmtar-out.txt)
+* SET-4 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-4-gdcmtar-out.txt)
 * SET-5 output: stopped by error: `Problem with IOP discrimination`
-* SET-6 output: [dump output](https://github.com/mehrtash/dcmdump/blob/master/SET-6-gdcmtar-out.txt)
+* SET-6 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-6-gdcmtar-out.txt)
 
 Test #1 files are available for download [here]() at Miads.
 
