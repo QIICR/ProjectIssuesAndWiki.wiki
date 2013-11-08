@@ -33,9 +33,9 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 The following seven image sets were selected for testing the tools:
 * SET-1-Phantom-MR: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-1-Original-First-File.txt)
 * SET-2-Phantom-CT: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-2-Original-First-File.txt)
-* SET-3-QIN-PROSTATE-01-0001-000003:[meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt)
-* SET-4-QIN-PROSTATE-01-0001-000003: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-4-Original-First-File.txt)
-* SET-5-QIN-PROSTATE-01-0001-000003: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt)
+* SET-3-QIN-PROSTATE-01-0001-000003:[meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-3-Original-First-File.txt) (localizer)
+* SET-4-QIN-PROSTATE-01-0001-000003: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-4-Original-First-File.txt) (T1 axial)
+* SET-5-QIN-PROSTATE-01-0001-000003: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-5-Original-First-File.txt) (DCE axial)
 * SET-6-T1-BRAINIX: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
 * SET-7-KNEE3D: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
 
