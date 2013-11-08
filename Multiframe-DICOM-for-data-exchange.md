@@ -64,7 +64,7 @@ Test #1 files are available for download [here]() at Miads.
 * SET-5 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-5-dcmulti-out.txt)
 * SET-6 output: stopped by error: `file open for read failed`
 
-Test #1 files are available for download [here]() at Miads.
+Test #2 files are available for download [here]() at Miads.
 
 
 ## Sample Datasets
