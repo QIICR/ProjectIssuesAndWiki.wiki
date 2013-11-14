@@ -19,7 +19,11 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 #### Testing available tools for converting single frame files to multiframe and vice versa
 ##### Available tools:
 * [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library (code: [gdcmtar.cxx](https://github.com/jcfr/Gdcm/blob/master/Applications/Cxx/gdcmtar.cxx))
-* [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc))
+* [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) 
+    * code: [dcmulti.cc](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc)
+        * [Step 1](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc#L4541-4690): reading image files
+        * [Step 2](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc#L4776-4836): scan through attribute values that were tracked for each frame and identify the temporal positions
+
 * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/) (code: [Emf2sf.java ](https://github.com/dcm4che/dcm4che/blob/master/dcm4che-tool/dcm4che-tool-emf2sf/src/main/java/org/dcm4che/tool/emf2sf/Emf2sf.java))
 
 ##### Data for tests
