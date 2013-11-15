@@ -38,7 +38,7 @@ The following seven image sets were selected for testing the tools:
 * SET-6-T1-BRAINIX: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-6-Original-First-File.txt)
 * SET-7-KNEE3D: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-7-Original.txt)
 
-The above data sets are available for download [here](http://slicer.kitware.com/midas3/folder/1912) at Miads.
+The above data sets are available for download [here](http://slicer.kitware.com/midas3/download/item/123764/Datasets-for-multiframe-test.zip) at Miads.
 
 ##### Test #1: Multiframe from single frames using gdcmtar
 [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) was used to create the following enhanced multiframe files:
@@ -63,7 +63,7 @@ Test #1 files are available for download [here](http://slicer.kitware.com/midas3
 * SET-5 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-5-dcmulti-out.txt)
 * SET-6 output: stopped by error: `file open for read failed`
 
-Test #2 files are available for download [here](http://slicer.kitware.com/midas3/download/item/123762/Test-1-outputs.zip) at Miads.
+Test #2 files are available for download [here](http://slicer.kitware.com/midas3/download/item/123763/Test-2-dcmulti-outputs.zip) at Miads.
 
 
 ## Sample Datasets
