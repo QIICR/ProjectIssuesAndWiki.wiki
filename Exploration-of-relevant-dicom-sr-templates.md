@@ -4,7 +4,7 @@ Identify previous work in DICOM SR templates (existing templates that are/are no
 
 ## Specific tasks
 1. Explore the capabilities of [[Encoding of Oncology Clinical Trial Read Results in DICOM SR (QIBA VolCT, contributed by David Clunie)|http://qibawiki.rsna.org/index.php?title=Image:ClinicalTrialResults_20111123_QIBA.doc]]
-2. Consider templates referenced by David in his presentation (TID 1410 Planar ROI measurements, TID 1420 Volumetric ROI measurements)
+2. Consider templates referenced by David in his presentation (TID 1410 Planar ROI measurements, TID 1420 Volumetric ROI measurements (defined in [[DICOM CP 1112|ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf]])
 
 ## Status
 
