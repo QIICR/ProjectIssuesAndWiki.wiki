@@ -2,6 +2,9 @@ One of our goals is to establish best practices of data sharing and development 
 
 ### DBP use cases
 
+[[Exploration of relevant DICOM SR templates]]
+
+
 ### Day-to-day operational resources
 
 [[Presentation resources and logos]]
