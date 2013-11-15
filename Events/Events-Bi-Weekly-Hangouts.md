@@ -2,7 +2,7 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 
 ## 2013
 
-### Nov 18
+### Nov 18, 2013: Hangout 2
 * Go over action items from last call
 * Discuss ideas for site-specific DBP implementation/use case work
 * Discuss general use case template structure, with David's Clinical trial results template ([[pdf|http://www.bestbuy.com/site/c310-webcam/9926783.p?id=1218196190992&skuId=9926783&st=web%20camera&cp=1&lp=1]] and [[doc|http://www.bestbuy.com/site/c310-webcam/9926783.p?id=1218196190992&skuId=9926783&st=web%20camera&cp=1&lp=1]]) as a starting point. Abbreviated version/notes compiled by @fedorov are [[here|https://docs.google.com/document/d/11HzN_nCgtU-EgvAiOD8A2gujjW50Npt7NegydrzE1MY/edit?usp=sharing]]
