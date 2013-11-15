@@ -13,5 +13,5 @@ Tentative participants:
 
 ### Topics
 * XML version of DICOM Spec
-** SOP and IOD
-** SR Templates
+ * SOP and IOD
+ * SR Templates
