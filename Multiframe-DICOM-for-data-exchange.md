@@ -70,7 +70,7 @@ Test #2 files are available for download [here]() at Miads.
 1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
 2. [OsiriX DICOM image sets](http://www.osirix-viewer.com/datasets/)
 3. [Central XNAT public projects](https://central.xnat.org/app/template/Index.vm)
-
+4. [NEMA DICOM Multiframe sample data](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/)
 ## References
 1. [Supplement 49: Enhanced MR Image Storage SOP Class](ftp://medical.nema.org/medical/dicom/final/sup49_ft.pdf)
 2. [Supplement 58: Enhanced CT Image Storage SOP Class](ftp://medical.nema.org/medical/dicom/final/sup58_ft2.pdf)
