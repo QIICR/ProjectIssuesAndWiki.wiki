@@ -10,3 +10,8 @@ Tentative participants:
 * Steve Pieper, Isomics Inc.
 * David Clunie
 * add your name
+
+### Topics
+* XML version of DICOM Spec
+** SOP and IOD
+** SR Templates
