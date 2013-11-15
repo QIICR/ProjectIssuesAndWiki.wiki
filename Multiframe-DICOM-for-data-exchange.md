@@ -49,7 +49,7 @@ The above data sets are available for download [here](http://slicer.kitware.com/
 * SET-5 output: stopped by error: `Problem with IOP discrimination`
 * SET-6 output: [meta-data](https://github.com/mehrtash/dcmdump/blob/master/SET-6-gdcmtar-out.txt)
 
-Test #1 files are available for download [here](http://slicer.kitware.com/midas3/download/item/123762/Test-1-outputs.zip) at Miads.
+Test #1 files are available for download [here](http://slicer.kitware.com/midas3/download/item/123762/Test-2-outputs.zip) at Miads.
 
 ##### Test #2: Multiframe from single frames using dcmulti
 [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools](http://www.dclunie.com/dicom3tools.html) was used to create the following enhanced SOP instances. The images were sorted by the attribute ImagePositionPatient:
