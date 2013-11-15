@@ -8,4 +8,4 @@ Identify previous work in DICOM SR templates (existing templates that are/are no
 
 ## Status
 
-[[Google doc|https://docs.google.com/document/d/11HzN_nCgtU-EgvAiOD8A2gujjW50Npt7NegydrzE1MY/edit?usp=sharing]] to abbreviate main concepts of the QIBA Clinical trial results template (in progress): 
+[[Google doc|https://docs.google.com/document/d/11HzN_nCgtU-EgvAiOD8A2gujjW50Npt7NegydrzE1MY/edit?usp=sharing]] to abbreviate main concepts of the QIBA Clinical trial results template (in progress)
