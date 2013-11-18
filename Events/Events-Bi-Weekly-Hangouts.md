@@ -10,7 +10,7 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 #### Questions:
 * The DICOM-2013-03-19 Minutes document topic 9 refers to XML encoded versions of Parts 3 and 16.  Where are those files posted?
 * Does an XML or other computable version of the tables in ClinicalTrialsResults_20111123_QIBA exist?
-* Are SR Templates expressible as [[XML Schemas|http://www.w3.org/XML/Schema]]?
+* Are SR Templates expressible as [[XML Schemas|http://www.w3.org/XML/Schema]] or [[Schematron|http://en.wikipedia.org/wiki/Schematron]]?
 
 ### Nov 4, 2013: Hangout 1
 #### Agenda
