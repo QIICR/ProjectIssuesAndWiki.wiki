@@ -9,3 +9,9 @@ Identify previous work in DICOM SR templates (existing templates that are/are no
 ## Status
 
 [[Google doc|https://docs.google.com/document/d/11HzN_nCgtU-EgvAiOD8A2gujjW50Npt7NegydrzE1MY/edit?usp=sharing]] to abbreviate main concepts of the QIBA Clinical trial results template (in progress)
+
+Observations:
+* concepts of reader, lesion, time point, subject are present only in the template that is not part of the standard
+* algorithm parameters description is addressed at a very rudimentary level: some of the parameters encoded are very specific to the algorithm used (e.g., TID RPH_0007b: Sub-Regions and Measurements), while in other places these are completely unstructured (TID RPH_0002b: Device Observer Identifying Attribute)
+* parameter maps are not part of any of the existing templates (need to confirm)
+* 
