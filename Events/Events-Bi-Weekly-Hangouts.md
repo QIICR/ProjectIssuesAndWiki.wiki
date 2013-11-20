@@ -20,12 +20,18 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
   * Tools: some of the possible projects considered (all related to PK processing) are listed [[at the MGH DBP page|https://github.com/QIICR/ProjectIssuesAndWiki/wiki/MGH-DBP]]. Need to have a better understanding of the dependencies, implementation platform, to pick the method to be transitioned. Steve suggested registration toolkit (DRAMMS) from Yangming Ou can also be a nice deliverable, considering it can be cleaned from the dependencies, and Yanming will be working with Jayashree.
   * Data: to be finalized depending on the dataset selected for sharing.
  * Iowa
-  * Tools: a module for computing various SUV-based metrics. Some of these can be computationally intensive, depending on the ROI size. Related classes in ITK: [[itkLabelStatisticsImageFilter|http://www.itk.org/Doxygen42/html/classitk_1_1LabelStatisticsImageFilter.html]] and [[itkLabelGeometryImageFilter|http://www.itk.org/Doxygen42/html/classitk_1_1LabelGeometryImageFilter.html]]. Need better idea how various metrics can be exchanged between CLI and Slicer, or implemented in a scripted module.
+  * Tools: a module for computing various SUV-based metrics. Some of these can be computationally intensive, depending on the ROI size. Related classes in ITK: [[itkLabelStatisticsImageFilter|http://www.itk.org/Doxygen42/html/classitk_1_1LabelStatisticsImageFilter.html]] and [[itkLabelGeometryImageFilter|http://www.itk.org/Doxygen42/html/classitk_1_1LabelGeometryImageFilter.html]]. Need better idea how various metrics can be exchanged between CLI and Slicer, or implemented in a scripted module. [[Label statistics|http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/LabelStatistics]] module in Slicer.
   * Data: Image data shared in QIN-HEADNECK collection. Metadata exchange can augment these imaging datasets 
-with the segmentation results and the quantitative indices calculated from those segmentations. Also see DICOM templates defined in DICOM CP 1112 ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf.
+with the segmentation results and the quantitative indices calculated from those segmentations. Also related DICOM templates defined in DICOM CP 1112 ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf. 
  * BWH
   * Tools: interactive module to assist user in applying [[PkModeling|http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/PkModeling]] extension (guide through the parameter selection steps, define ROIs, calculate summary statistics based on ROIs).
   * Data: augment the QIN-PROSTATE collection with the structured reports that will include ROI segmentations and computed indices.
+
+#### Action items
+* @fedorov will arrange for one-on-one calls with Iowa and MGH
+* MGH to discuss and finalize the dataset to share and submit request to TCIA. Include more details (implementation language/platform, dependencies on proprietary libraries) for the tools considered for sharing.
+* Iowa and MGH to join one of the planning calls for project week in Salt Lake City (@fedorov will send TCON access information). Please let @fedorov know the meeting you are planning to join.
+* All: review the Clinical trial results structured reporting document discussed at the hangout and comment on what you think is relevant and what is missing.
 
 ### Nov 4, 2013: Hangout 1
 #### Agenda
