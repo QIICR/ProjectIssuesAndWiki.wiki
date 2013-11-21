@@ -26,6 +26,8 @@ with the segmentation results and the quantitative indices calculated from those
  * BWH
   * Tools: interactive module to assist user in applying [[PkModeling|http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/PkModeling]] extension (guide through the parameter selection steps, define ROIs, calculate summary statistics based on ROIs).
   * Data: augment the QIN-PROSTATE collection with the structured reports that will include ROI segmentations and computed indices.
+* Steve and Michael discussed XML versions of the DICOM spec and concluded that any existing files we know of are old and out of date with the spec.
+* Reviewed the possibility of using XML-Schema and Michael reported that Jorg has explored this and says that it is insufficiently expressive to handle SR templates, but that Schematron might work.  Further investigation is required to know for sure.  JSON-Schema should also be investigated.
 
 #### Action items
 * @fedorov will arrange for one-on-one calls with Iowa and MGH
