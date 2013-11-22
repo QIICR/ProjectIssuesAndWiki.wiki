@@ -18,7 +18,7 @@ NEMA has provided sample enhanced multiframe MR and CT SOPs which can be used to
 
 #### Testing available tools for converting single frame files to multiframe and vice versa
 ##### Available tools:
-* [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library (code: [gdcmtar.cxx](https://github.com/jcfr/Gdcm/blob/master/Applications/Cxx/gdcmtar.cxx))
+* [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library (code: [gdcmtar.cxx](https://github.com/malaterre/GDCM/blob/master/Applications/Cxx/gdcmtar.cxx))
 * [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc))
     * Highlights from code:
         * [Step 1](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc#L4541-4690): reading image files
