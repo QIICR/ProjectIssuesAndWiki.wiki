@@ -1,15 +1,13 @@
 ###Logistics
 Dec 2, 2013 (Monday), 14:00 Central time
 
-Room reservation: to be confirmed by Katie Mastrogiacomo
+Meeting location: QUIBA slicer booth
 
-Tentative participants:
+Participants:
 * Ron Kikinis, BWH
 * Jayashree Kalpathy-Cramer, MGH
-* Milan Sonka, Iowa
 * Steve Pieper, Isomics Inc.
 * David Clunie
-* add your name
 
 ### Topics
 * XML version of DICOM Spec
