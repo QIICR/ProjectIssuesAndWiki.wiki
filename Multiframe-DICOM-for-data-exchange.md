@@ -65,6 +65,29 @@ Test #1 files are available for download [here](http://slicer.kitware.com/midas3
 
 Test #2 files are available for download [here](http://slicer.kitware.com/midas3/download/item/123763/Test-2-dcmulti-outputs.zip) at Miads.
 
+#### Create a 4D multi-frame SOP instance from 2D single-frame SOPs using DCMTK library
+Steps for application:
+
+1. Read a series of dicom single-frame images.
+  * [Test](https://github.com/mehrtash/dcmtk-tests/blob/master/dcmDirectory/dcmDirectory.cpp) for reading a DICOMDIR file in DCMTK 
+2. Keep the frames which have similar values for the shared tags and reject others:
+  * TODO: identify list of checking tags (e.g. frame of reference, image orientation (patient) and so on)
+3. Create a new enhanced or converted-legacy SOP instance.
+4. Read the attributes from the single frame files and populate the enhanced/converted-legacy sop instance with the following attributes:
+  * mandatory fields in the enhanced/legacy other than shared/per-frame fields
+    * TODO: identify tags (e.g rows and columns)
+  * shared functional group
+    * TODO: identify tags (e.g image orientation (patient))
+  * per-frame functional group
+    * TODO: identify tags (e.g image position (patient))
+  * Two possible option for reading and populating values: 
+    * Use [findAndGetOFString()](http://support.dcmtk.org/docs/classDcmItem.html#4f250cfab77c67b9633e7f6c7ff48926) and   [PutandInsertString()](http://support.dcmtk.org/docs/classDcmItem.html#8f9ee0ebc9f2e6925abc0bdba8919ddc) methods to read and insert values into the multi-frame dataset.
+    * Use  [dcm2xml] (http://support.dcmtk.org/docs/dcm2xml.html) to convert dicom sop into xml and then use xml tools to read and populate tags and then use [xml2dcm] (http://support.dcmtk.org/docs/xml2dcm.html) to convert back into DICOM
+5. Read and concatenate the pixel data
+  * [Test for concatenating pixel data in DCMTK](https://github.com/mehrtash/dcmtk-tests/blob/master/dcmMerge/dcmMerge.cpp)
+6. Validate the DICOM SOP instance using validating tools.
+  * [dciodvfy](http://www.dclunie.com/dicom3tools/dciodvfy.html) from dicom3tools 
+  * [dcmcheck](http://dicom.offis.de/dcmcheck.php.en) from DCMTK: 
 
 ## Sample Datasets
 1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
