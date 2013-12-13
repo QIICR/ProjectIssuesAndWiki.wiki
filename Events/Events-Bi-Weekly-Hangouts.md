@@ -2,6 +2,16 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 
 ## 2013
 
+### Dec 16, 2013
+#### Agenda
+* Go over action items from the last call
+* Group update from RSNA QIICR meeting discussions (if necessary)
+* Group update from NCIP PI monthly call: discuss NCIP Hub as a possible platform for hosting project activities (http://nciphub.org)
+* NA-MIC SLC QIICR projects review
+* Near-term DICOM infrastructure projects:
+ * enhanced DICOM storage objects (multiframe) for 3d and 4d (DCE MRI). Preliminary work by Alireza here: https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Multiframe-DICOM-for-data-exchange
+ * pilot evaluation of SR TID1411 to support communication of segmentation ROI derived measurements (DICOM CP 1112 ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
+
 ### Nov 18, 2013: Hangout 2
 * Go over action items from last call
 * Discuss ideas for site-specific DBP implementation/use case work
