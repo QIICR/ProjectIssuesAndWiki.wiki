@@ -11,7 +11,7 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 * Near-term DICOM infrastructure projects:
  * enhanced DICOM storage objects (multiframe) for 3d and 4d (DCE MRI). Preliminary work by Alireza here: https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Multiframe-DICOM-for-data-exchange
  * pilot evaluation of SR TID1411 to support communication of segmentation ROI derived measurements (DICOM CP 1112 ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
-
+ * improved support for SEG: multiple labels, remove dependency on the original series, improve command line conversion
 ### Nov 18, 2013: Hangout 2
 * Go over action items from last call
 * Discuss ideas for site-specific DBP implementation/use case work
