@@ -21,6 +21,8 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 
 * RSNA QIBA-RIC Data Warehouse (yet another place to store/share images): MIDAS-based warehouse: http://50.57.51.183/midas/ background: http://qibawiki.rsna.org/index.php?title=QIBA/RIC_ctte
 
+* more sample enhanced MF objects - new Toshiba CT brain perfusion (not 100% DICOM compliant, but pretty close, has each time slice in separate instance/file i.e., set of 3D objects rather than 1 4D object) - ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG21/Toshiba/Toshiba_EnhancedCT_PerfusionBrain.tar.bz2
+
 ### Nov 18, 2013: Hangout 2
 * Go over action items from last call
 * Discuss ideas for site-specific DBP implementation/use case work
