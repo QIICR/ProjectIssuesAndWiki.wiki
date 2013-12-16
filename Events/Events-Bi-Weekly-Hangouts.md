@@ -19,6 +19,8 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 * Link to IHE Perfusion Profile: http://wiki.ihe.net/index.php?title=CT/MR_Perfusion_Imaging
 * Proposed changes to IHE Perfusion Profile (affects organization 3D/4D, currently out for ballot, will be adopted): https://groups.google.com/group/ihe-rad-tech/attach/d47c347a0b5c5b7c/CP-RAD-221-PC.zip?part=8
 
+* RSNA QIBA-RIC Data Warehouse (yet another place to store/share images): warehouse: http://50.57.51.183/midas/ background: http://qibawiki.rsna.org/index.php?title=QIBA/RIC_ctte
+
 ### Nov 18, 2013: Hangout 2
 * Go over action items from last call
 * Discuss ideas for site-specific DBP implementation/use case work
