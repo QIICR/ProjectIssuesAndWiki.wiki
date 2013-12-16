@@ -35,6 +35,8 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 * Andrey will email Jerry Li re our intent to try out NCIP hub
 * Multiframe sample data: Reinhard has phantom PET dataset, will look into sharing it after returning from vacation; Jayashree has some MF data from a multi-site trial, will look into sharing
 * David suggested a phone call to discuss specifics about using pixelmed tools for MF conversion; Andrey will get in touch after compiling and getting started with it
+* Reinhard: Iowa project page on the NA-MIC wiki (not discussed at the call)
+* Andrey: BWH project page(s) on the NA-MIC wiki (not discussed at the call)
 
 ### Nov 18, 2013: Hangout 2
 * Go over action items from last call
