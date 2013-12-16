@@ -17,7 +17,7 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 
 * Link to IHE Diffusion Profile: http://wiki.ihe.net/index.php?title=MR_Diffusion_Imaging
 * Link to IHE Perfusion Profile: http://wiki.ihe.net/index.php?title=CT/MR_Perfusion_Imaging
-* Proposed changes to IHE Perfusion Profile (affects organization 3D/4D): https://groups.google.com/group/ihe-rad-tech/attach/d47c347a0b5c5b7c/CP-RAD-221-PC.zip?part=8
+* Proposed changes to IHE Perfusion Profile (affects organization 3D/4D, currently out for ballot, will be adopted): https://groups.google.com/group/ihe-rad-tech/attach/d47c347a0b5c5b7c/CP-RAD-221-PC.zip?part=8
 
 ### Nov 18, 2013: Hangout 2
 * Go over action items from last call
