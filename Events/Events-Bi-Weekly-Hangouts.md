@@ -15,13 +15,26 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 
 #### Minutes
 
-* Link to IHE Diffusion Profile: http://wiki.ihe.net/index.php?title=MR_Diffusion_Imaging
-* Link to IHE Perfusion Profile: http://wiki.ihe.net/index.php?title=CT/MR_Perfusion_Imaging
-* Proposed changes to IHE Perfusion Profile (affects organization 3D/4D, currently out for ballot, will be adopted): https://groups.google.com/group/ihe-rad-tech/attach/d47c347a0b5c5b7c/CP-RAD-221-PC.zip?part=8
+* Multi-frame support
+ * Link to IHE Diffusi on Profile: http://wiki.ihe.net/index.php?title=MR_Diffusion_Imaging
+ * Link to IHE Perfusion Profile: http://wiki.ihe.net/index.php?title=CT/MR_Perfusion_Imaging
+ * Proposed changes to IHE Perfusion Profile (affects organization 3D/4D, currently out for ballot, will be adopted): https://groups.google.com/group/ihe-rad-tech/attach/d47c347a0b5c5b7c/CP-RAD-221-PC.zip?part=8
 
-* RSNA QIBA-RIC Data Warehouse (yet another place to store/share images): MIDAS-based warehouse: http://50.57.51.183/midas/ background: http://qibawiki.rsna.org/index.php?title=QIBA/RIC_ctte
+ * RSNA QIBA-RIC Data Warehouse (yet another place to store/share images): MIDAS-based warehouse: http://50.57.51.183/midas/ background: http://qibawiki.rsna.org/index.php?title=QIBA/RIC_ctte
 
-* more sample enhanced MF objects - new Toshiba CT brain perfusion (not 100% DICOM compliant, but pretty close, has each time slice in separate instance/file i.e., set of 3D objects rather than 1 4D object) - ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG21/Toshiba/Toshiba_EnhancedCT_PerfusionBrain.tar.bz2
+ * more sample enhanced MF objects - new Toshiba CT brain perfusion (not 100% DICOM compliant, but pretty close, has each time slice in separate instance/file i.e., set of 3D objects rather than 1 4D object) - ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG21/Toshiba/Toshiba_EnhancedCT_PerfusionBrain.tar.bz2
+
+* Discussed support of floating point in DICOM, David has specific ideas, will reactivate the discussion towards implementation
+
+* NCIP Hub
+ * Demo by Jayashree
+ * no objections for trying out for QIICR project
+
+#### Action items
+* Andrey and Jayashree to schedule a project week planning call after Dec 18
+* Andrey will email Jerry Li re our intent to try out NCIP hub
+* Multiframe sample data: Reinhard has phantom PET dataset, will look into sharing it after returning from vacation; Jayashree has some MF data from a multi-site trial, will look into sharing
+* David suggested a phone call to discuss specifics about using pixelmed tools for MF conversion; Andrey will get in touch after compiling and getting started with it
 
 ### Nov 18, 2013: Hangout 2
 * Go over action items from last call
