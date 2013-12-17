@@ -14,7 +14,7 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
  * improved support for SEG: multiple labels, remove dependency on the original series, improve command line conversion
 
 #### Minutes
-
+* Attended: Andrey, Steve, David, Jayashree, Reinhard, John, Karl
 * Multi-frame support
  * Link to IHE Diffusi on Profile: http://wiki.ihe.net/index.php?title=MR_Diffusion_Imaging
  * Link to IHE Perfusion Profile: http://wiki.ihe.net/index.php?title=CT/MR_Perfusion_Imaging
