@@ -15,6 +15,7 @@
 * [[PCa analysis/review workflow|BWH-DBP-Processing-workflow]]
 * [[DICOM Segmentation objects support|DICOM-SEG]]
 * [[DICOM Registration objects support|DICOM-REG]]
+* [[Slicer TCIA Interface]]
 
 ### Schedule
 
