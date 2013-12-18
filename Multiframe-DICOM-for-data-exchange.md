@@ -63,6 +63,7 @@ Steps for application:
   * [Siemens](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG02/Enhanced-XA/) 
   * [GE](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG12/EnhancedVolume/) 
   * [GE BreastTomo](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG15/BreastTomoImage/)
+* [Toshiba CT brain perfusion](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG21/Toshiba/Toshiba_EnhancedCT_PerfusionBrain.tar.bz2) (not 100% DICOM compliant, but pretty close, has each time slice in separate instance/file i.e., set of 3D objects rather than 1 4D object) - 
 
 ### General Purpose
 1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
@@ -74,3 +75,7 @@ Steps for application:
 2. [Supplement 58: Enhanced CT Image Storage SOP Class](ftp://medical.nema.org/medical/dicom/final/sup58_ft2.pdf)
 3. [Clunie D., Erickson B.J.  The New Enhanced Multiframe CT and MR DICOM Objects] (http://www.dclunie.com/papers/SS3DICOMObjectsSyllabus.pdf)
 4. [Supplement 157: Multi-frame Converted Legacy Images](ftp://medical.nema.org/medical/dicom/final/sup157_ft2.pdf)
+5. [[Dec 16, 2013 hangout discussion minutes|https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Events-Bi-Weekly-Hangouts#minutes]]
+6. [[IHE Diffusion Profile|http://wiki.ihe.net/index.php?title=MR_Diffusion_Imaging]]
+7. [[IHE Perfusion Profile|http://wiki.ihe.net/index.php?title=CT/MR_Perfusion_Imaging]]
+8. [[Proposed changes to IHE Perfusion Profile|https://groups.google.com/group/ihe-rad-tech/attach/d47c347a0b5c5b7c/CP-RAD-221-PC.zip?part=8]] (affects organization 3D/4D, currently out for ballot, will be adopted)
