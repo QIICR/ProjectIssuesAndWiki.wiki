@@ -1,5 +1,5 @@
 ## Objective
-3D Slicer extension for browsing and uploading image data from TCIA using TCIA REST API.
+3D Slicer extension for browsing and downloading image data from TCIA using TCIA REST API.
 
 ## Specific tasks
 1. Start from the code developed during TCIA REST API beta testing (https://github.com/QIICR/TCIABrowser), make it functional.
