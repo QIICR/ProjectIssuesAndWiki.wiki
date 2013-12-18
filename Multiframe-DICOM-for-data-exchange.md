@@ -11,7 +11,7 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 
 ## Status
 
-#### Available tools for single-frame to multi-frame conversion and v.v.
+### Available tools for single-frame to multi-frame conversion and v.v.
 * [MultiFrameImageFactory](http://www.dclunie.com/pixelmed/software/javadoc/com/pixelmed/dicom/MultiFrameImageFactory.html) from [pixelmed](http://www.dclunie.com/pixelmed/software/)
   * [SetOfFrameSets](http://www.dclunie.com/pixelmed/software/javadoc/com/pixelmed/dicom/SetOfFrameSets.html)
 * [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc))
@@ -19,10 +19,11 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 * [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library (code: [gdcmtar.cxx](https://github.com/malaterre/GDCM/blob/master/Applications/Cxx/gdcmtar.cxx))
  * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/) (code: [Emf2sf.java ](https://github.com/dcm4che/dcm4che/blob/master/dcm4che-tool/dcm4che-tool-emf2sf/src/main/java/org/dcm4che/tool/emf2sf/Emf2sf.java))
 
-#### Create a 4D multi-frame SOP instance from 2D single-frame SOPs using DCMTK library
+### Multi-frame Instance for DCE-MRI
+
 Steps for application:
 
-1. Read a series of dicom single-frame images.
+1. Read a series of DICOM single-frame images.
   * [Test](https://github.com/mehrtash/dcmtk-tests/blob/master/dcmDirectory/dcmDirectory.cpp) for reading a DICOMDIR file in DCMTK 
 2. Keep the frames which have similar values for the shared tags and reject others:
   * TODO: identify list of checking tags (e.g. frame of reference, image orientation (patient) and so on)
@@ -41,8 +42,16 @@ Steps for application:
   * [Test for concatenating pixel data in DCMTK](https://github.com/mehrtash/dcmtk-tests/blob/master/dcmMerge/dcmMerge.cpp)
 6. Validate the DICOM SOP instance using validating tools.
   * [dciodvfy](http://www.dclunie.com/dicom3tools/dciodvfy.html) from dicom3tools 
-  * [dcmcheck](http://dicom.offis.de/dcmcheck.php.en) from DCMTK: 
+  * [dcmcheck](http://dicom.offis.de/dcmcheck.php.en) from DCMTK
 
+#### Tests
+* DCE-MRI multi-frame with MultiFrameImageFactory
+  * Input: QIN-PROSTATE-01-0001-000012
+  * Output multi-frame instances: [midas link](http://slicer.kitware.com/midas3/item/125898)
+  * Results: SetOfFrameSets sorted the frames into 4 sets due to the minor differences in ImageOrientationPatient 
+    * [SetOfFrames output](https://gist.github.com/mehrtash/8026572)
+    * [output instance XML](https://gist.github.com/mehrtash/8026572)    
+ 
 ## Sample Datasets
 ### Multiframe
 * [NEMA DICOM Multiframe sample data](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/) (features [spreadsheet](https://docs.google.com/spreadsheet/ccc?))
