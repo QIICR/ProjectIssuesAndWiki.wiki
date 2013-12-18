@@ -13,9 +13,12 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 
 ### Available tools for single-frame to multi-frame conversion and v.v.
 * [MultiFrameImageFactory](http://www.dclunie.com/pixelmed/software/javadoc/com/pixelmed/dicom/MultiFrameImageFactory.html) from [pixelmed](http://www.dclunie.com/pixelmed/software/)
+  * Usage example: `java  -cp pixelmed.jar  -Xms512m -Xmx512m -Djava.awt.headless=true com.pixelmed.dicom.MultiFrameImageFactory  ${inputPath} ${outputPath}`
   * [SetOfFrameSets](http://www.dclunie.com/pixelmed/software/javadoc/com/pixelmed/dicom/SetOfFrameSets.html)
+    * Usage example: `java  -cp pixelmed.jar  -Xms512m -Xmx512m 
+-Djava.awt.headless=true com.pixelmed.dicom.SetOfFrameSets  ${inputPaths}`
 * [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc))
-  * Example usage: `dcmulti path/to/files/[0-n]* -v -sortby ImagePositionPatient > output.dcm`
+  * Usage example: `dcmulti path/to/files/[0-n]* -v -sortby ImagePositionPatient > output.dcm`
 * [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library (code: [gdcmtar.cxx](https://github.com/malaterre/GDCM/blob/master/Applications/Cxx/gdcmtar.cxx))
  * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/) (code: [Emf2sf.java ](https://github.com/dcm4che/dcm4che/blob/master/dcm4che-tool/dcm4che-tool-emf2sf/src/main/java/org/dcm4che/tool/emf2sf/Emf2sf.java))
 
