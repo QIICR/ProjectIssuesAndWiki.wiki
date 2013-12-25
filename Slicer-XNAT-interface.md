@@ -9,8 +9,6 @@ Improve integration of 3D Slicer with XNAT
 
 ### Status
 
-Source code: https://github.com/MokaCreativeLLC/XNATSlicer/tree/master/XNATSlicer
-
 **Issues identified**
 
  #1 Connection failure with http:// - cannot use SPLBWH XNAT
@@ -53,3 +51,6 @@ ssl.SSLError: [Errno 1] _ssl.c:504: error:140770FC:SSL routines:SSL23_GET_SERVER
  #2 Loading of non-scalar volumes: DCE MRI is loaded as a scalar volume. Need to have special handling/prompt user when multiple loadables are identified.
 
  #3 Implicit import/caching: the data loaded into Slicer appears to be stored in a cache, and imported into DICOM DB. Need to confirm this, perhaps prompt user for desired behavior (copy to DICOM DB files location or store temporarily in the cache).
+
+### References
+* Source code: https://github.com/MokaCreativeLLC/XNATSlicer/tree/master/XNATSlicer
