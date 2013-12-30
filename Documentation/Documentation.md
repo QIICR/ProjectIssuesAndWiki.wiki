@@ -15,6 +15,8 @@ One of our goals is to establish best practices of data sharing and development 
 
 [[DICOM and PHI related issues]]
 
+QIICR team Google group: https://groups.google.com/forum/#!forum/qiicr-team
+
 ### Links
 #### DICOM
 * [[(Informatics) standards for quantitative imaging, D.Clunie (RSNA 2012 talk)|http://www.dclunie.com/papers/rsna_2012_standardsforquantitativeimaging_clunie_16x9_Fixed.pdf]]
