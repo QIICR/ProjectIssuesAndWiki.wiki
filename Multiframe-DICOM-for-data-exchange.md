@@ -55,7 +55,8 @@ Post-conversion fixups and ITK IO tests: https://github.com/fedorov/MultiFrameTe
   * [Siemens](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG02/Enhanced-XA/) 
   * [GE](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG12/EnhancedVolume/) 
   * [GE BreastTomo](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG15/BreastTomoImage/)
-* [Toshiba CT brain perfusion](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG21/Toshiba/Toshiba_EnhancedCT_PerfusionBrain.tar.bz2) (not 100% DICOM compliant, but pretty close, has each time slice in separate instance/file i.e., set of 3D objects rather than 1 4D object) - 
+* [Toshiba CT brain perfusion](ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG21/Toshiba/Toshiba_EnhancedCT_PerfusionBrain.tar.bz2) (not 100% DICOM compliant, but pretty close, has each time slice in separate instance/file i.e., set of 3D objects rather than 1 4D object)
+* [Vegetables - Philips](http://www.insight-journal.org/midas/collection/view/194)
 
 ### General Purpose
 1. [GDCM wiki sample dataset page](http://gdcm.sourceforge.net/wiki/index.php/Sample_DataSet)
