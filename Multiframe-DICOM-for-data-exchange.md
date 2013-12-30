@@ -47,13 +47,28 @@ Steps for application:
   * [dciodvfy](http://www.dclunie.com/dicom3tools/dciodvfy.html) from dicom3tools 
   * [dcmcheck](http://dicom.offis.de/dcmcheck.php.en) from DCMTK
 
-#### Tests
-* DCE-MRI multi-frame with MultiFrameImageFactory
-  * Input: QIN-PROSTATE-01-0001-000012
-  * Output multi-frame instances: [midas link](http://slicer.kitware.com/midas3/item/125898)
-  * Results: SetOfFrameSets sorted the frames into 4 sets due to the minor differences in ImageOrientationPatient 
-    * [SetOfFrames output](https://gist.github.com/mehrtash/8026572)
-    * [output instance XML](https://gist.github.com/mehrtash/8026572)    
+**Conversion using dcmulti**
+
+* conversion of prostate DCE sequence:
+    dcmulti -derivedurationfromtiming -makestack -temporalposition \
+     -dimension StackID FrameContentSequence \
+     -dimension InStackPositionNumber FrameContentSequence \
+     -dimension TemporalPositionIndex FrameContentSequence \
+     -of /tmp/PkModeling_verification_Case1_DCE_series_mf_\
+     dcmulti.dcm PkModeling_verification/Case1/DCE_series/*.dcm
+
+* conversion of prostate T2w sequence:
+    dcmulti -makestack \
+     -of t2_dcmulti.dcm 5-T2_AX/*dcm
+
+Issues:
+
+1. UIDs are not initialized, since no valid root UID is available - fixed by using 2.25.* (fixup tool below). Is this a proper way to address it?
+2. SOP Class is EnhancedMR, not Legacy converted - Legacy converted is not recognized by David's tools ?
+3. Additional issues identified during validation by Pixelmed/DicomImageViewer and dciavdfy - need to fix / check if those can be taken care of by using legacy converted
+4. Both GDCM or DCMTK readers fail to read either 3d or 4d multiframe - is this because PixelSpacing is in SharedFunctionalGroupSequence>MRImagingModifierSequence>PixelMeasuresSequence ? Check if the same issue happens with the other sample datasets.
+
+Post-conversion fixups and ITK IO tests: https://github.com/fedorov/MultiFrameTests
  
 ## Sample Datasets
 ### Multiframe
