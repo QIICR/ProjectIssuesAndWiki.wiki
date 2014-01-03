@@ -37,7 +37,7 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
      dcmulti.dcm PkModeling_verification/Case1/DCE_series/*.dcm
 
 * conversion of prostate T2w sequence:
-    dcmulti -sortby ImagePositionPatient \
+    dcmulti -sortby -makestack ImagePositionPatient \
      -of t2_dcmulti.dcm 5-T2_AX/*dcm
 
 Issues:
