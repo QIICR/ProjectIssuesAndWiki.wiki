@@ -26,26 +26,29 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 
 **Conversion using dcmulti**
 
+* Replicate ImageOrientationPatient to be consistent for all frames (deviations on the order of numerical precision will result in frames not treated as corresponding to a single multi-frame object) ([helper script](https://github.com/fedorov/DICOMScripts/blob/master/replicateTag.py))
 * conversion of prostate DCE sequence:
     dcmulti -derivedurationfromtiming -makestack -temporalposition \
      -dimension StackID FrameContentSequence \
      -dimension InStackPositionNumber FrameContentSequence \
      -dimension TemporalPositionIndex FrameContentSequence \
+     -sortby ImagePositionPatient \
      -of /tmp/PkModeling_verification_Case1_DCE_series_mf_\
      dcmulti.dcm PkModeling_verification/Case1/DCE_series/*.dcm
 
 * conversion of prostate T2w sequence:
-    dcmulti -makestack \
+    dcmulti -sortby ImagePositionPatient \
      -of t2_dcmulti.dcm 5-T2_AX/*dcm
 
 Issues:
 
 1. UIDs are not initialized, since no valid root UID is available - fixed by using 2.25.* (fixup tool below). Is this a proper way to address it?
-2. SOP Class is EnhancedMR, not Legacy converted - Legacy converted is not recognized by David's tools ?
+2. SOP Class is EnhancedMR, not Legacy converted - Legacy converted is not recognized by David's tools - added IOD to Pixelmed (TODO look in more detail)
 3. Additional issues identified during validation by Pixelmed/DicomImageViewer and dciavdfy - need to fix / check if those can be taken care of by using legacy converted
-4. Both GDCM or DCMTK readers fail to read either 3d or 4d multiframe - is this because PixelSpacing is in SharedFunctionalGroupSequence>MRImagingModifierSequence>PixelMeasuresSequence ? Check if the same issue happens with the other sample datasets.
+4. DCMTK reader fails to read multiframe, since pixel spacing is encoded in per-frame functional group, and the DCMTK IO does not handle this case. GDCM can read, but only if the frames are ordered by ImageOrientationPatient. Z spacing is derived from IPP, but if frames are not in IPP order, no re-ordering is done. 4d multiframe is not read by either DCMTK or GDCM readers.
 
-Post-conversion fixups and ITK IO tests: https://github.com/fedorov/MultiFrameTests
+* Post-conversion fixups and ITK IO tests: https://github.com/fedorov/MultiFrameTests
+* Pixelmed legacy converted enhanced MR storage IOD added [here](https://github.com/fedorov/pixelmed-fork/commit/cc8778731d306cd79f67a72068d82353c9fd6e6e)
  
 ## Sample Datasets
 ### Multiframe
