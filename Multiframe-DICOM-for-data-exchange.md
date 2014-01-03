@@ -45,7 +45,7 @@ Issues:
 1. UIDs are not initialized, since no valid root UID is available - fixed by using 2.25.* (fixup tool below). Is this a proper way to address it?
 2. SOP Class is EnhancedMR, not Legacy converted - Legacy converted is not recognized by David's tools - added IOD to Pixelmed (TODO look in more detail)
 3. Additional issues identified during validation by Pixelmed/DicomImageViewer and dciavdfy - need to fix / check if those can be taken care of by using legacy converted
-4. DCMTK reader fails to read multiframe, since pixel spacing is encoded in per-frame functional group, and the DCMTK IO does not handle this case. GDCM can read, but only if the frames are ordered by ImageOrientationPatient. Z spacing is derived from IPP, but if frames are not in IPP order, no re-ordering is done. 4d multiframe is not read by either DCMTK or GDCM readers.
+4. DCMTK reader fails to read multiframe, since pixel spacing is encoded in per-frame functional group, and the DCMTK IO does not handle this case. GDCM can read, but only if the frames are ordered by ImageOrientationPatient. Z spacing is derived from IPP, but if frames are not in IPP order, no re-ordering is done ([source code](https://github.com/malaterre/GDCM/blob/master/Source/MediaStorageAndFileFormat/gdcmImageHelper.cxx#L162). 4d multiframe is not read by either DCMTK or GDCM readers.
 
 * Post-conversion fixups and ITK IO tests: https://github.com/fedorov/MultiFrameTests
 * Pixelmed legacy converted enhanced MR storage IOD added [here](https://github.com/fedorov/pixelmed-fork/commit/cc8778731d306cd79f67a72068d82353c9fd6e6e)
