@@ -28,6 +28,7 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 
 * Replicate ImageOrientationPatient to be consistent for all frames (deviations on the order of numerical precision will result in frames not treated as corresponding to a single multi-frame object) ([helper script](https://github.com/fedorov/DICOMScripts/blob/master/replicateTag.py))
 * conversion of prostate DCE sequence:
+
     dcmulti -derivedurationfromtiming -makestack -temporalposition \
      -dimension StackID FrameContentSequence \
      -dimension InStackPositionNumber FrameContentSequence \
@@ -37,6 +38,7 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
      dcmulti.dcm PkModeling_verification/Case1/DCE_series/*.dcm
 
 * conversion of prostate T2w sequence:
+
     dcmulti -sortby -makestack ImagePositionPatient \
      -dimension StackID FrameContentSequence \
      -dimension InStackPositionNumber FrameContentSequence \
