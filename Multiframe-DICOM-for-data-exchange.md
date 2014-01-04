@@ -38,6 +38,8 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
 
 * conversion of prostate T2w sequence:
     dcmulti -sortby -makestack ImagePositionPatient \
+     -dimension StackID FrameContentSequence \
+     -dimension InStackPositionNumber FrameContentSequence \
      -of t2_dcmulti.dcm 5-T2_AX/*dcm
 
 Issues:
@@ -51,6 +53,8 @@ Issues:
 * Post-conversion fixups and ITK IO tests: https://github.com/fedorov/MultiFrameTests
 * Pixelmed legacy converted enhanced MR storage IOD added [here](https://github.com/fedorov/pixelmed-fork/commit/cc8778731d306cd79f67a72068d82353c9fd6e6e)
  
+Converted BWH-QIN sample datasets: http://slicer.kitware.com/midas3/folder/1999 (no errors on validation with pixelmed validator).
+
 ## Sample Datasets
 ### Multiframe
 * [NEMA DICOM Multiframe sample data](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/) (features [spreadsheet](https://docs.google.com/spreadsheet/ccc?))
