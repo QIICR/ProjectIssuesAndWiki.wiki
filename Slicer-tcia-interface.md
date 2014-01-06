@@ -12,3 +12,4 @@
 ## References
 * [[Prototype version of the module|https://github.com/QIICR/TCIABrowser]]
 * [[TCIA REST API documentation|https://wiki.cancerimagingarchive.net/display/Public/TCIA+Programmatic+Interface+%28REST+API%29+Usage+Guide]]
+* [[Module UI Design| https://docs.google.com/presentation/d/1HJcbNxhAGXP9Raw0JZFPzKXqgOgR8sv7eikYIsWPKNQ/edit?usp=sharing]]
