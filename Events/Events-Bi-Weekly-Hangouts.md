@@ -1,5 +1,11 @@
 _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at 10:00 Eastern time_
 
+## 2014
+### Jan 13 (20?), 2014
+#### Agenda
+* DCMTK/CMake fixes
+* Enhanced vs Legacy converted enhanced
+
 ## 2013
 
 ### Dec 16, 2013
