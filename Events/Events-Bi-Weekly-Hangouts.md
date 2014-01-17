@@ -6,6 +6,7 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 * DCMTK/CMake fixes
 * Enhanced vs Legacy converted enhanced
 * DICOM docbook reference
+* NCIP Hub updates
 
 ## 2013
 
