@@ -1,11 +1,11 @@
-# Updated prioritized list for Q12014
+## Updated prioritized list for Q12014
 
-## DCE
+### DCE
 1. Completely automated DCE module with fixed T1 (in tissue and blood), population AIF 
 2. DCE module support for 4D nifti
 3. Automated AIF detection
 
-## Diffusion
+### Diffusion
 1. Support of multishell
 2. Multiexponent model
 
