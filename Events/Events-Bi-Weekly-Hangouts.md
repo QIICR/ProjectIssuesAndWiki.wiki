@@ -1,7 +1,7 @@
 _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at 10:00 Eastern time_
 
 ## 2014
-### Jan 13 (20?), 2014
+### Jan 20, 2014
 #### Agenda
 
 * Updates from the project week
