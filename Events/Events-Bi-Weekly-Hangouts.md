@@ -3,10 +3,16 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 ## 2014
 ### Jan 13 (20?), 2014
 #### Agenda
-* DCMTK/CMake fixes
-* Enhanced vs Legacy converted enhanced
-* DICOM docbook reference
-* NCIP Hub updates
+
+* Updates from the project week
+ * DCMTK/CMake fixes: discuss timeline for integration into DCMTK trunk
+ * Enhanced vs Legacy converted enhanced: proposed approach: convert into "true" enhanced when possible (for example, heuristics for DCE), legacy enhanced as a fallback? - discuss
+ * [[TCIA Browser|http://wiki.na-mic.org/Wiki/index.php/2014_Project_Week:TCIA_Browser_Extension_in_Slicer]]: plan to release as Slicer extension this week
+ * [[Quantitative index computation|http://wiki.na-mic.org/Wiki/index.php/2014_Project_Week:Quantitative_Index_Computation]] module from Iowa: discuss in relation to Label statistics module, image modalities concept in Slicer (also relevant for PK modeling support)
+* Fixes to SEG support in Slicer: need help with warnings, see here http://slicer.kitware.com/midas3/folder/2033
+* Implementation of TID1411 using dcmsr in progress
+* DICOM docbook reference initial experience, future plans
+* NCIP Hub updates, http://nciphub.org/groups/qiicr
 
 ## 2013
 
