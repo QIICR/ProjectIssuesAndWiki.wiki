@@ -9,6 +9,10 @@
 1. Support of multishell
 2. Multiexponent model
 
+#### Support for segmentation challenges
+1. Validate/confirm DICOM-RT import export in SlicerRT/ plastimatch
+2. Create set of test cases with issues.
+
 
 ### Here are a list of projects to be explored:
 
