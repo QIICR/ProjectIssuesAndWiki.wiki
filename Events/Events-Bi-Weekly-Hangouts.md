@@ -3,7 +3,6 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 ## 2014
 ### Jan 20, 2014
 #### Agenda
-
 * Updates from the project week
  * DCMTK/CMake fixes: discuss timeline for integration into DCMTK trunk
  * Enhanced vs Legacy converted enhanced: proposed approach: convert into "true" enhanced when possible (for example, heuristics for DCE), legacy enhanced as a fallback? - discuss
@@ -13,6 +12,21 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 * Implementation of TID1411 using dcmsr in progress; question to David re Source Image for Segmentation - mandatory in template, but Derivation image sequence is not mandatory in SEG?
 * DICOM docbook reference initial experience, future plans
 * NCIP Hub updates, http://nciphub.org/groups/qiicr
+
+#### Minutes
+* Attended: Andrey, Ron, Steve, Jayashree, David, Reinhard
+* Some of the other issues discussed:
+ * SR template builder, browser of terminology vocabularies (eg http://bioportal.bioontology.org/)
+ * all OK with switching to every other week for the bi-weekly call
+
+#### Action items:
+* Steve: follow up with TCIA folks (Justin) re WADO (?)
+* Andrey
+ * w/ Alireza demo TCIABrowser to Justin and John, discuss limitations of REST interface
+ * w/ Reinhard discuss next steps for QI calculation extension and related issues
+ * send TID1411 SR object to David when ready
+* David: review seg object produced by Slicer re warnings
+* Jayashree: send to David cc Andrey the requirements and AIM templates used by the MGH project
 
 ## 2013
 
