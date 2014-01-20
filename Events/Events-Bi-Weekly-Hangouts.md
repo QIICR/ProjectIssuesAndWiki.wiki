@@ -22,12 +22,12 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
  * all OK with switching to every other week for the bi-weekly call
 
 #### Action items:
-* Steve: follow up with TCIA folks (Justin) re WADO (?)
+* Steve: follow up with TCIA folks (Justin) re WADO (?) -- DONE
 * Andrey
  * w/ Alireza demo TCIABrowser to Justin and John, discuss limitations of REST interface
  * w/ Reinhard discuss next steps for QI calculation extension and related issues
  * send TID1411 SR object to David when ready
-* David: review seg object produced by Slicer re warnings
+* David: review seg object produced by Slicer re warnings -- DONE
 * Jayashree: send to David cc Andrey the requirements and AIM templates used by the MGH project
 
 ## 2013
