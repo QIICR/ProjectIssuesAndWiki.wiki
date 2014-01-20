@@ -15,20 +15,22 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 
 #### Minutes
 * Attended: Andrey, Ron, Steve, Jayashree, David, Reinhard
-* Multiframe: agreed it is reasonable to create "true" enhanced objects, fall back to legacy in other cases. Advantages of legacy enhanced objects: single instance, can be archived to PACS, improved organization of attributes.
+* Multiframe: agreed it is reasonable to create "true" enhanced objects even if they are not technically accurate because they have the desired encoding of attributes like diffusion gradient direction which is more likely to make them compatible with other tools.  We may need to fall back to legacy in other cases. Advantages of legacy enhanced objects vs non-multiframe objects: single instance, can be archived to PACS, improved organization of attributes.
 * Iowa QI module: need access to DICOM database, not possible from CLI; it was not immediately clear there is a consensus that Slicer internal data model should be improved to represent at least some of the DICOM information (such as modality) directly.
 * Some of the other issues discussed:
  * SR template builder, browser of terminology vocabularies (eg http://bioportal.bioontology.org/)
  * all OK with switching to every other week for the bi-weekly call
 
 #### Action items:
-* Steve: follow up with TCIA folks (Justin) re WADO (?) -- DONE
+* Steve: follow up with TCIA folks (Justin) re WADO/QIDO rest API to TCIA -- DONE
 * Andrey
  * w/ Alireza demo TCIABrowser to Justin and John, discuss limitations of REST interface
  * w/ Reinhard discuss next steps for QI calculation extension and related issues
  * send TID1411 SR object to David when ready
 * David: review seg object produced by Slicer re warnings -- DONE
 * Jayashree: send to David cc Andrey the requirements and AIM templates used by the MGH project
+* Steve: mark DICOMSearch demo as containing a draft version of the standard -- DONE
+* Steve: add David and Andrey to DICOMSearch and DICOMStandard github projects -- DONE
 
 ## 2013
 
