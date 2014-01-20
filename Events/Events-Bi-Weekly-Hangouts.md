@@ -15,6 +15,8 @@ _Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at
 
 #### Minutes
 * Attended: Andrey, Ron, Steve, Jayashree, David, Reinhard
+* Multiframe: agreed it is reasonable to create "true" enhanced objects, fall back to legacy in other cases. Advantages of legacy enhanced objects: single instance, can be archived to PACS, improved organization of attributes.
+* Iowa QI module: need access to DICOM database, not possible from CLI; it was not immediately clear there is a consensus that Slicer internal data model should be improved to represent at least some of the DICOM information (such as modality) directly.
 * Some of the other issues discussed:
  * SR template builder, browser of terminology vocabularies (eg http://bioportal.bioontology.org/)
  * all OK with switching to every other week for the bi-weekly call
