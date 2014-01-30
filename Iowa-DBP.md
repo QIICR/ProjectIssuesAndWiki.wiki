@@ -9,3 +9,6 @@ Design, implement, and validate open source semi-automated quantitative PET-CT i
 * Markus Van Tol
 * Ethan Ulrich
 
+### Active Tasks
+* [[Slicer Quantitative Indices Extension]]
+
