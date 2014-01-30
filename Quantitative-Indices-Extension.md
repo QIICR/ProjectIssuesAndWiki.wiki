@@ -1,0 +1,37 @@
+#### Objective
+Design a 3D Slicer extension for calculation of quantitative features within regions of interest.
+
+#### Specific Tasks
+* Develop tests and documentation.
+
+#### Quantitative Indices
+* Mean
+* Variance
+* Minimum
+* Maximum
+* Volume
+* RMS - root-mean-square of grayscale values in region of interest
+* Peak - maximum average gray value that is calculated from a 1 cubic centimeter sphere placed within the region of interest
+* 1st Quartile - 25th percentile grayscale value in region of interest
+* Median - 50th percentile grayscale value in region of interest
+* 3rd Quartile - 75th percentile grayscale value in region of interest
+* Upper Adjacent - first gray value not greater than 1.5 times the interquartile range
+* Quarter 1 Distribution - percent of gray values that fall within the first quarter of the grayscale range within the region of interest
+* Quarter 2 Distribution - percent of gray values that fall within the second quarter of the grayscale range within the region of interest
+* Quarter 3 Distribution - percent of gray values that fall within the third quarter of the grayscale range within the region of interest
+* Quarter 4 Distribution - percent of gray values that fall within the last quarter of the grayscale range within the region of interest
+* Metabolic Tumor Volume (MTV) - tumor volume X mean grayscale value (SUV images)
+* Glycolysis Quarter 1 - MTV that occurs within the first quarter of the grayscale range within the region of interest (SUV images)
+* Glycolysis Quarter 2 - MTV that occurs within the second quarter of the grayscale range within the region of interest (SUV images)
+* Glycolysis Quarter 3 - MTV that occurs within the third quarter of the grayscale range within the region of interest (SUV images)
+* Glycolysis Quarter 4 - MTV that occurs within the last quarter of the grayscale range within the region of interest (SUV images)
+* SAM - standardized added metabolic activity.  A background-corrected, partial volume independent version of MTV (SUV Images)
+* SAM Background - intermediate value for calculation of SAM.  Estimates local background around region of interest (SUV Images)
+
+#### Contributors
+* Ethan Ulrich
+* Markus Van Tol
+* Reinhard R. Beichel
+
+#### References
+Mertens J, Dobbeleir A, Ham H, D’Asseler Y, Goethals I, Van de Wiele C. Standardized added metabolic activity (SAM): a partial volume independent marker of total lesion glycolysis in liver metastases. Eur J Nucl Med Mol Imaging. 2012;39(9):1441–8
