@@ -1,6 +1,28 @@
-_Bi-weekly QIICR hangouts are scheduled every 1st and 3rd Monday of the month at 10:00 Eastern time_
+_Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 Eastern time_
 
 ## 2014
+
+### Feb 3, 2014
+#### Agenda
+* Items not discussed in the previous call
+ * NCIP Hub updates 
+* Iowa project and related infrastructure issues
+ * scripted module that wraps CLI quantitative index calculation has been developed (Ethan); source code on QIICR github page
+ * DICOM PET conversion ideas: conversion into SUV on import? generation of RWV mapping objects? (how to handle those in Slicer?) 
+ * RWV-related question to David: MRI Units for RWV not present in the standard?
+ * right now we only have DICOM plugins that interpret the data on load; does it make sense to have "DICOM import plugins", which would generate enhanced storage, RWV mapping objects, for recognized modalities?
+ * storing intermediate processing data for reporting (store RWV instead of the whole SUV volume?)
+* Updates on SR TID 1411 (ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
+ * Example of encoding of mean over SEG-defined ROI [[on Midas|http://slicer.kitware.com/midas3/item/128215]], created using DCMTK SR
+ * how to quote an equation/reference?
+ * how to report measurements that are based on RVW-modified values?
+ * root template for 1411
+ * measurement types and anatomical structures based on Iowa requirements, see Iowa project page
+ * next steps
+* TCIABrowser
+ * status update and next steps
+ * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]])
+
 ### Jan 20, 2014
 #### Agenda
 * Updates from the project week
