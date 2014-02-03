@@ -20,6 +20,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
  * correction proposals for TID 1411: fix relationships, root template
    * also probably need to add specific reference to RWV from SR template
  * measurement types, anatomical structures, equations for PET-related calculations: check for overlap with existing context groups, create new as need, based on Iowa requirements, see [[Iowa project page|https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension]]
+   * consider multiple single lesions plus total
+   * future work: across time, including splits and merges
  * next steps
 * TCIABrowser
  * status update and next steps
