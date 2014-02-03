@@ -12,6 +12,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
    * see Digital Reference Object (http://depts.washington.edu/petctdro/)
     * see also QIBA wiki re. SUV calculation (http://qibawiki.rsna.org/index.php?title=Standardized_Uptake_Value_%28SUV%29)
  * RWV-related question to David: MRI Units for RWV not present in the standard?
+   * need Rescale Type and codes for RWV output
+   * for DCE-MRI, need units for concentration, T1 or R1 (time or 1/time), etc.
  * right now we only have DICOM plugins that interpret the data on load; does it make sense to have "DICOM import plugins", which would generate enhanced storage, RWV mapping objects, for recognized modalities?
  * storing intermediate processing data for reporting (store RWV instead of the whole SUV volume?)
 * Updates on SR TID 1411 (ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
