@@ -2,20 +2,30 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
-### Feb 3, 2014
+### Feb 17, 2014
 #### Agenda
+* TCIABrowser
+ * status update and next steps
+ * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]])
+
+
+### Feb 3, 2014
+#### Agenda/minutes
 * Items not discussed in the previous call
  * NCIP Hub updates 
+ * concerns related to longevity of the government-funded infrastructure, federal compliance such as 508k (?) have been raised
+ * it was decided to keep the usage of NCIP Hub at the level of experimentation, at least for now
 * Iowa project and related infrastructure issues
  * scripted module that wraps CLI quantitative index calculation has been developed (Ethan); source code on QIICR github page
  * DICOM PET conversion ideas: conversion into SUV on import? generation of RWV mapping objects? (how to handle those in Slicer?)
    * see Digital Reference Object (http://depts.washington.edu/petctdro/)
-    * see also QIBA wiki re. SUV calculation (http://qibawiki.rsna.org/index.php?title=Standardized_Uptake_Value_%28SUV%29)
+   * see also QIBA wiki re. SUV calculation (http://qibawiki.rsna.org/index.php?title=Standardized_Uptake_Value_%28SUV%29)
  * RWV-related question to David: MRI Units for RWV not present in the standard?
    * need Rescale Type and codes for RWV output
     * for DCE-MRI, need units for concentration, T1 or R1 (time or 1/time), etc.
  * right now we only have DICOM plugins that interpret the data on load; does it make sense to have "DICOM import plugins", which would generate enhanced storage, RWV mapping objects, for recognized modalities?
- * storing intermediate processing data for reporting (store RWV instead of the whole SUV volume?)
+ * Implementation strategy: 
+  * consider single time point, do SUV conversion in a standalone module producing one (or several) RWV objects, add handling of RWV objects as DICOM plugins in Slicer, store the result in a scalar volume; keep reference to RWV UID, explore what other improvements to scalar volume are needed; reference RWV from SR
 * Updates on SR TID 1411 (ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
  * Example of encoding of mean over SEG-defined ROI [[on Midas|http://slicer.kitware.com/midas3/item/128215]], created using DCMTK SR
  * how to report measurements that are based on RVW-modified values?
@@ -25,13 +35,18 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
    * consider multiple single lesions plus total
     * future work: across time, including splits and merges
  * next steps
-* TCIABrowser
- * status update and next steps
- * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]])
 * For information/discussion: Brad Erikson and Dan Blezek of Mayo have released a research PACS called Notion under a BSD license.
  * Written in Java, it uses DCM4CHE and CTP and has a REST API to support a Single Page Application javascript web-based interface.
  * NITRIC: http://www.nitrc.org/projects/notion/
  * GitHub: https://github.com/dblezek/Notion
+
+#### Minutes/Notes
+* NCIP Hub
+ * concerns related to longevity of the government-funded infrastructure, federal compliance such as 508k (?) have been raised
+ * it was decided to keep the usage of NCIP Hub at the level of experimentation, at least for now
+* Iowa use case
+ * agreed upon strategy: consider single time point use case, do SUV conversion in a standalone module producing one (or several) RWV objects, add handling of RWV objects as DICOM plugins in Slicer, store the result in a scalar volume; keep reference to RWV UID, explore what other improvements to scalar volume are needed
+ * 
 
 ### Jan 20, 2014
 #### Agenda
@@ -52,6 +67,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 * Some of the other issues discussed:
  * SR template builder, browser of terminology vocabularies (eg http://bioportal.bioontology.org/)
  * all OK with switching to every other week for the bi-weekly call
+
+
 
 #### Action items:
 * Steve: follow up with TCIA folks (Justin) re WADO/QIDO rest API to TCIA -- DONE
