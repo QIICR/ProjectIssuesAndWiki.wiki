@@ -17,6 +17,17 @@ One of our goals is to establish best practices of data sharing and development 
 
 QIICR team Google group: https://groups.google.com/forum/#!forum/qiicr-team
 
+### DICOM Corrections
+* Corrections related to TID 1411
+ * Fix relationships for some content items http://slicer.kitware.com/midas3/download/item/128372/dac239_tid141x_relationships.pdf
+ * Add root template
+ * Add specific reference to RWV
+* Corrections to support Iowa use case
+ * Add missing measurement types
+* Corrections to support (DCE) MRI related measurements
+ * need Rescale Type and codes for RWV output
+ * for DCE-MRI, need units for concentration, T1 or R1 (time or 1/time), etc.
+
 ### Links
 #### DICOM
 * [[(Informatics) standards for quantitative imaging, D.Clunie (RSNA 2012 talk)|http://www.dclunie.com/papers/rsna_2012_standardsforquantitativeimaging_clunie_16x9_Fixed.pdf]]
