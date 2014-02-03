@@ -22,6 +22,10 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 * TCIABrowser
  * status update and next steps
  * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]])
+* For information/discussion: Brad Erikson and Dan Blezek of Mayo have released a research PACS called Notion under a BSD license.
+ * Written in Java, it uses DCM4CHE and CTP and has a REST API to support a Single Page Application javascript web-based interface.
+ * NITRXC: http://www.nitrc.org/projects/notion/
+ * GitHub: https://github.com/dblezek/Notion
 
 ### Jan 20, 2014
 #### Agenda
