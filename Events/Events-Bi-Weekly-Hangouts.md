@@ -14,10 +14,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
  * storing intermediate processing data for reporting (store RWV instead of the whole SUV volume?)
 * Updates on SR TID 1411 (ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
  * Example of encoding of mean over SEG-defined ROI [[on Midas|http://slicer.kitware.com/midas3/item/128215]], created using DCMTK SR
- * how to quote an equation/reference?
  * how to report measurements that are based on RVW-modified values?
- * root template for 1411
- * measurement types and anatomical structures based on Iowa requirements, see Iowa project page
+ * correction proposals for TID 1411: fix relationships, root template
+ * measurement types, anatomical structures, equations for PET-related calculations: check for overlap with existing context groups, create new as need, based on Iowa requirements, see [[Iowa project page|https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension]]
  * next steps
 * TCIABrowser
  * status update and next steps
