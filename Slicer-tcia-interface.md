@@ -4,6 +4,11 @@
 ## Specific tasks
 See issues on the [project github page](https://github.com/QIICR/TCIABrowser)
 
+Priorities:
+* [Test and if possible add extension to stable release](https://github.com/QIICR/TCIABrowser/issues/4)
+* [Support download at study and patient level](https://github.com/QIICR/TCIABrowser/issues/18)
+* [Integrate TCGA clinical data](https://github.com/QIICR/TCIABrowser/issues/20)
+
 ## Status
 * Extension is available for the nightly Slicer builds, see documentation: http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/TCIABrowser
 * outstanding issues can be tracked in the project issues
