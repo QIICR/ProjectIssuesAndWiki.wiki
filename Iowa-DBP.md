@@ -11,4 +11,5 @@ Design, implement, and validate open source semi-automated quantitative PET-CT i
 
 ### Active Tasks
 * [[Quantitative Indices Extension]]
+* [[Standard Uptake Value (SUV) extension]]
 
