@@ -28,6 +28,9 @@ QIICR team Google group: https://groups.google.com/forum/#!forum/qiicr-team
  * need Rescale Type and codes for RWV output
  * for DCE-MRI, need units for concentration, T1 or R1 (time or 1/time), etc.
 
+### AIM related
+* [[AIM Templates and sample documents]]
+
 ### Links
 #### DICOM
 * [[(Informatics) standards for quantitative imaging, D.Clunie (RSNA 2012 talk)|http://www.dclunie.com/papers/rsna_2012_standardsforquantitativeimaging_clunie_16x9_Fixed.pdf]]
