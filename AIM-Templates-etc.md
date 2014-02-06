@@ -117,7 +117,7 @@ On Wed, Feb 5, 2014 at 7:16 PM, David Clunie wrote:
 > matters.
 >
 
-* From (discussion about AIM on comp.protocols.dicom)![https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]:
+* From [AIM discussion thread from comp.protocols.dicom](https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk)
 
 On Sunday, March 11, 2012 2:02:54 PM UTC-4, David Clunie wrote:
 > >> It also isn't necessary, since it addresses
