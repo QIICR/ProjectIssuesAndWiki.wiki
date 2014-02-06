@@ -29,7 +29,7 @@ QIICR team Google group: https://groups.google.com/forum/#!forum/qiicr-team
  * for DCE-MRI, need units for concentration, T1 or R1 (time or 1/time), etc.
 
 ### AIM related
-* [[AIM Templates and sample documents]]
+* [[AIM Templates etc]]
 
 ### Links
 #### DICOM
