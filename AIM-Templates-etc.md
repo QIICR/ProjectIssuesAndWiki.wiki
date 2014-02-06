@@ -3,7 +3,7 @@
 ![AIM templates from http://imaging.fsm.northwestern.edu/](http://slicer.kitware.com/midas3/download/item/128651/AIM_templates_from_ATS.png)
  * not sure where AIM documents matching these templates are
 
-* Analysis of the NCIP CIP templates by David Clunie:
+#### Related discussions
 
 On Wed, Feb 5, 2014 at 7:16 PM, David Clunie wrote:
 > Hi guys
