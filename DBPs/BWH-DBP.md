@@ -13,7 +13,7 @@
 * [[Multiframe DICOM for data exchange]]
 * [[Slicer XNAT interface|Slicer-XNAT-Interface]]
 * [[Slicer TCIA Interface]]
-* [[Improve software provenance record SR]]
+* [[Software provenance for SR]]
 * [[PCa analysis/review workflow|BWH-DBP-Processing-workflow]]
 * [[DICOM Segmentation objects support|DICOM-SEG]]
 * [[DICOM Registration objects support|DICOM-REG]]
