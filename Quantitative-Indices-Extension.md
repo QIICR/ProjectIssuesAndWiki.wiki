@@ -34,4 +34,4 @@ Design a 3D Slicer extension for calculation of quantitative features within reg
 * Reinhard R. Beichel
 
 #### References
-Mertens J, Dobbeleir A, Ham H, D’Asseler Y, Goethals I, Van de Wiele C. Standardized added metabolic activity (SAM): a partial volume independent marker of total lesion glycolysis in liver metastases. Eur J Nucl Med Mol Imaging. 2012;39(9):1441–8
+Mertens J, Dobbeleir A, Ham H, D’Asseler Y, Goethals I, Van de Wiele C. Standardized added metabolic activity (SAM): a partial volume independent marker of total lesion glycolysis in liver metastases. Eur J Nucl Med Mol Imaging. 2012;39(9):1441–8 [PDF (private folder of the QIICR Midas community - login required)](http://slicer.kitware.com/midas3/item/129798)
