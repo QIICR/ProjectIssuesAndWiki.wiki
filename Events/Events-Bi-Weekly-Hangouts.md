@@ -6,8 +6,18 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 #### Agenda
 * TCIABrowser http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/TCIABrowser
  * status update and next steps
- * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]])
+ * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]]) - not discussed
 
+#### Minutes
+* Attended: Ron, Andrey, Steve, Michael, David, Reinhard, Ethan
+* TCIABrowser
+ * David: compare performance of the Java application vs REST API
+* Iowa use case
+ * discussed the PET -> RWVM path, separate call w/ Iowa team to follow
+* SR experiments
+ * David identified issues: wrong nesting level, need to keep information about the human observer (should probably be propagated from SEG)
+ * correction proposals: will work on this once Iowa use case is formalized and we proceed with the SRs
+ * provenance record for device observer: need to extend the level of detail currently captured in DICOM SR [this page](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR)
 
 ### Feb 3, 2014
 #### Agenda/minutes
