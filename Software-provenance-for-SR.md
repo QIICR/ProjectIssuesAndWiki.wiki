@@ -29,6 +29,7 @@ Information currently recorded in TID 1004 Device observer identifying attribute
 * For the build machine we should track
   * version of the OS along with any information available about the patch level
   * processor architecture of the host machine and of the target build
+  * memory and other hardware features of the machine
   * version of the build tools used (cmake, Visual studio, Xcode, gcc, etc)
   * versions of any development libraries used (not really applicable for slicer releases except Qt as noted above, but also NSIS package on windows that creates the installer)
   * user name (and real identity?) and environment variables for the account that triggered the build
