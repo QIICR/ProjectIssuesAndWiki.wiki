@@ -4,7 +4,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ### Feb 17, 2014
 #### Agenda
-* TCIABrowser
+* TCIABrowser http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/TCIABrowser
  * status update and next steps
  * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]])
 
