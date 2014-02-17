@@ -28,6 +28,11 @@ Design a 3D Slicer extension for calculation of quantitative features within reg
 * SAM - standardized added metabolic activity.  A background-corrected, partial volume independent version of MTV (SUV Images)
 * SAM Background - intermediate value for calculation of SAM.  Estimates local background around region of interest (SUV Images)
 
+#### Uptake Regions
+* Primary tumor
+* Lymph nodes
+* Reference regions - used for normalization
+
 #### Contributors
 * Ethan Ulrich
 * Markus Van Tol
