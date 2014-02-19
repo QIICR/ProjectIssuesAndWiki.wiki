@@ -31,12 +31,20 @@ Design a 3D Slicer extension for calculation of quantitative features within reg
 #### Uptake Regions
 * Primary tumor
 * Lymph nodes
-* Reference regions - used for normalization
+* Reference regions - used for normalization (liver, 
+
+Information we might want / need to encode:
+* Reader information
+* Site of the lesion/lymph node: primary cancer location is encoded in the database, but not the locations of lymph nodes
+* Tool/method used for contouring
+* Time needed for segmentation
+* Iteration segmentation was done (each structure is segmented multiple times)
 
 #### Contributors
 * Ethan Ulrich
 * Markus Van Tol
 * Reinhard R. Beichel
+* Andrey Fedorov
 
 #### References
 Mertens J, Dobbeleir A, Ham H, D’Asseler Y, Goethals I, Van de Wiele C. Standardized added metabolic activity (SAM): a partial volume independent marker of total lesion glycolysis in liver metastases. Eur J Nucl Med Mol Imaging. 2012;39(9):1441–8 [PDF (private folder of the QIICR Midas community - login required)](http://slicer.kitware.com/midas3/item/129798)
