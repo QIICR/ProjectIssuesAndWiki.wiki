@@ -5,6 +5,7 @@ Design a 3D Slicer extension for calculation of PET Standardized Uptake Value (S
 * Slicer CLI module for computing various types of SUV
 * Add capability to save the calculated scale factors as DICOM RWV IOD
 * Verify whether the types of SUVs that we need to encode are covered by the standard
+* Implement importer for RWV in Slicer
 
 #### Contributors
 * Ethan Ulrich
