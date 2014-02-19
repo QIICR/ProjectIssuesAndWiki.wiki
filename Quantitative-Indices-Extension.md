@@ -35,6 +35,7 @@ Design a 3D Slicer extension for calculation of quantitative features within reg
  * liver: spherical region
  * cerebellum - region or the whole thing
  * aortic arch (part of it, something where reader has confidence in, independently on the motion); may need to look at CT data to perform the measurement, but segmentation is done on PET
+ * in clinical practice opposite side can be used as reference (not used in Iowa project)
 
 Information we might want / need to encode:
 * Reader information
