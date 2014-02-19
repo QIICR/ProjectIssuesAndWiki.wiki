@@ -31,7 +31,10 @@ Design a 3D Slicer extension for calculation of quantitative features within reg
 #### Uptake Regions
 * Primary tumor
 * Lymph nodes
-* Reference regions - used for normalization (liver, 
+* Reference regions - used for normalization
+ * liver: spherical region
+ * cerebellum - region or the whole thing
+ * aortic arch (part of it, something where reader has confidence in, independently on the motion); may need to look at CT data to perform the measurement, but segmentation is done on PET
 
 Information we might want / need to encode:
 * Reader information
