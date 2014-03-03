@@ -21,7 +21,7 @@ Attended: Andrey, Ron, David, Steve, Michael, Jayashree, John, Karl, Reinhard, E
  * David noted that the current RWV IE does not describe the quantity being measured directly, only the units (the quantity measured can be "sneaked in", but this may be sub-optimal); we may need to fix this in the future
  * discussed the level of detail needed to record in the process of image annotation; Reinhard will discuss the appropriate level of detail with the U01 team
 * BWH
- * code to save a measurement as SR following TID1411 (modified to be a root template) is re-factored, coordinated with David, Michael and Jörg Riesmeier (DCMTK)
+ * [code](https://github.com/fedorov/SR-sandbox) to save a measurement as SR following TID1411 (modified to be a root template) is re-factored, coordinated with David, Michael and Jörg Riesmeier (DCMTK)
  * TCIABrowser updated to support downloads in the background
 * DCMTK automated code generation from XML of SR templates
  * Michael: Jan Schlamelcher will finish the thesis in about 4 weeks, will present a summary to QIICR group
