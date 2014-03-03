@@ -17,7 +17,7 @@ Attended: Andrey, Ron, David, Steve, Michael, Jayashree, John, Karl, Reinhard, E
  * specifics regarding the implementation strategy for the DCE processing components at MGH will be discussed upon completion of AIF implementation; Ron suggested to keep the scope limited to address the use case of QIICR, not answer all research questions
 * Iowa
  * SUV factor calculation: initial version done by Ethan (https://github.com/QIICR/Slicer-SUVFactorCalculator)
- * serialization as RWV next (Andrey will work on this initially, will report at next call)
+ * serialization as RWV next (Andrey will work on this initially, will report at next call and coordinate with Ethan as necessary)
  * David noted that the current RWV IE does not describe the quantity being measured directly, only the units (the quantity measured can be "sneaked in", but this may be sub-optimal); we may need to fix this in the future
  * discussed the level of detail needed to record in the process of image annotation; Reinhard will discuss the appropriate level of detail with the U01 team
 * BWH
