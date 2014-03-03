@@ -10,6 +10,26 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 * Discussion: DCMTK and automated generation of SR template code
 * Discussion: Parametric maps in DICOM - timing and some of the issues
 
+#### Minutes
+Attended: Andrey, Ron, David, Steve, Michael, Jayashree, John, Karl, Reinhard, Ethan
+* MGH updates
+ * Parker population AIF implementation in PkModeling: work in progress, expect completion including validation within the next 1-2 weeks (https://github.com/QIICR/PkModeling)
+ * specifics regarding the implementation strategy for the DCE processing components at MGH will be discussed upon completion of AIF implementation; Ron suggested to keep the scope limited to address the use case of QIICR, not answer all research questions
+* Iowa
+ * SUV factor calculation: initial version done by Ethan (https://github.com/QIICR/Slicer-SUVFactorCalculator)
+ * serialization as RWV next (Andrey will work on this initially, will report at next call)
+ * David noted that the current RWV IE does not describe the quantity being measured directly, only the units (the quantity measured can be "sneaked in", but this may be sub-optimal); we may need to fix this in the future
+ * discussed the level of detail needed to record in the process of image annotation; Reinhard will discuss the appropriate level of detail with the U01 team
+* BWH
+ * code to save a measurement as SR following TID1411 (modified to be a root template) is re-factored, coordinated with David, Michael and Jörg Riesmeier (DCMTK)
+ * TCIABrowser updated to support downloads in the background
+* DCMTK automated code generation from XML of SR templates
+ * Michael: Jan Schlamelcher will finish the thesis in about 4 weeks, will present a summary to QIICR group
+ * code most likely will be published in public domain (pending confirmation with OFFIS); plans for integration with DCMTK are not certain, it may be a standalone tool
+* Parametric maps supplement: work in progress, initiated by David
+ * discussed the issue of encoding "what is being measured" explicitly in addition to the units of the entity being measured - agreed this is probably necessary
+ * this supplement as well as the correction proposal for TID1411 are very likely interesting in the scope of work for BWH-Siemens collaboration; Andrey will communicate relevant documents to the Siemens collaborators in preparation to the meeting on Wed; David will try to join remotely
+
 ### Feb 17, 2014
 #### Agenda
 * TCIABrowser http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/TCIABrowser
