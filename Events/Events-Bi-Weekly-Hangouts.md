@@ -2,6 +2,14 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
+### March 3, 2014
+#### Agenda
+* MGH updates
+* Iowa updates
+* BWH updates
+* Discussion: DCMTK and automated generation of SR template code
+* Discussion: Parametric maps in DICOM - timing and some of the issues
+
 ### Feb 17, 2014
 #### Agenda
 * TCIABrowser http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/TCIABrowser
