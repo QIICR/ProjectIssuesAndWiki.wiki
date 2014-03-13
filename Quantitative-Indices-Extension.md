@@ -30,6 +30,11 @@ Source code: https://github.com/QIICR/Slicer-QuantitativeIndicesExt
 * SAM - standardized added metabolic activity.  A background-corrected, partial volume independent version of MTV (SUV Images)
 * SAM Background - intermediate value for calculation of SAM.  Estimates local background around region of interest (SUV Images)
 
+Also consider encoding measures computed by the following ITK filters:
+* http://www.itk.org/Doxygen/html/classitk_1_1LabelStatisticsImageFilter.html
+* http://www.itk.org/Doxygen/html/classitk_1_1LabelGeometryImageFilter.html
+* http://www.itk.org/Doxygen/html/classitk_1_1ShapeLabelObject.html
+
 #### Uptake Regions
 * Primary tumor
 * Lymph nodes
