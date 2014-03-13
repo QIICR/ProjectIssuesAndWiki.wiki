@@ -1,6 +1,8 @@
 #### Objective
 Design a 3D Slicer extension for calculation of quantitative features within regions of interest.
 
+Source code: https://github.com/QIICR/Slicer-QuantitativeIndicesExt
+
 #### Specific Tasks
 * Develop tests and documentation.
 
