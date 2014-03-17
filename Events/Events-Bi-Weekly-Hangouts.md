@@ -5,11 +5,25 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 ### March 17, 2014
 #### Agenda
 * BWH updates
+* MGH updates
+* Discussion: Slicer/QIICR presentation at QIN face to face meeting
+
+#### Minutes
+Attended: Andrey, Ron, David, John, Karl
+* BWH updates
  * TID 1411 code updated to address feedback from David and Joerg
  * RWVM code added to Iowa SUV calculation tool 
  * DICOM CPs under development: discussed with Siemens, iCAD
 * MGH updates
-* Discussion: Slicer/QIICR presentation at QIN face to face meeting
+ * John is working on the debugging and validation of the population AIF
+
+* Action items:
+ * John/MGH
+  * add the summary of the population AIF (citation, parameters) to the wiki
+  * describe the process that was used for validation
+ * Andrey
+  * follow up with Ethan/Reinhard about the correctness of the SUV factors
+  * test John population AIF implementation on prostate DCE MRI data
 
 ### March 3, 2014
 #### Agenda
