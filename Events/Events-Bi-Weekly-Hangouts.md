@@ -2,6 +2,15 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
+### March 17, 2014
+#### Agenda
+* BWH updates
+ * TID 1411 code updated to address feedback from David and Joerg
+ * RWVM code added to Iowa SUV calculation tool 
+ * DICOM CPs under development: discussed with Siemens, iCAD
+* MGH updates
+* Discussion: Slicer/QIICR presentation at QIN face to face meeting
+
 ### March 3, 2014
 #### Agenda
 * MGH updates
