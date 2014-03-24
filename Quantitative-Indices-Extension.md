@@ -22,12 +22,12 @@ Source code: https://github.com/QIICR/Slicer-QuantitativeIndicesExt
 * Quarter 2 Distribution - percent of gray values that fall within the second quarter of the grayscale range within the region of interest
 * Quarter 3 Distribution - percent of gray values that fall within the third quarter of the grayscale range within the region of interest
 * Quarter 4 Distribution - percent of gray values that fall within the last quarter of the grayscale range within the region of interest
-* Metabolic Tumor Volume (MTV) - tumor volume X mean grayscale value (SUV images)
-* Glycolysis Quarter 1 - MTV that occurs within the first quarter of the grayscale range within the region of interest (SUV images)
-* Glycolysis Quarter 2 - MTV that occurs within the second quarter of the grayscale range within the region of interest (SUV images)
-* Glycolysis Quarter 3 - MTV that occurs within the third quarter of the grayscale range within the region of interest (SUV images)
-* Glycolysis Quarter 4 - MTV that occurs within the last quarter of the grayscale range within the region of interest (SUV images)
-* SAM - standardized added metabolic activity.  A background-corrected, partial volume independent version of MTV (SUV Images)
+* Total Lesion Glycolysis (TLG) - tumor volume X mean grayscale value (SUV images)
+* Glycolysis Quarter 1 - lesion glycolysis calculated from the first quarter of the grayscale range within the region of interest (SUV images)
+* Glycolysis Quarter 2 - lesion glycolysis calculated from the second quarter of the grayscale range within the region of interest (SUV images)
+* Glycolysis Quarter 3 - lesion glycolysis calculated from the third quarter of the grayscale range within the region of interest (SUV images)
+* Glycolysis Quarter 4 - lesion glycolysis calculated from the last quarter of the grayscale range within the region of interest (SUV images)
+* SAM - standardized added metabolic activity.  A background-corrected, partial volume independent version of TLG (SUV Images)
 * SAM Background - intermediate value for calculation of SAM.  Estimates local background around region of interest (SUV Images)
 
 Also consider encoding measures computed by the following ITK filters:
