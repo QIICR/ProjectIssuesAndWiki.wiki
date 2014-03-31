@@ -2,6 +2,13 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
+### March 31, 2014
+#### Agenda
+* Iowa updates
+* BWH updates
+* MGH updates
+* Discussion: Steve report from Germany
+
 ### March 17, 2014
 #### Agenda
 * BWH updates
