@@ -17,3 +17,11 @@ Design a 3D Slicer extension for calculation of PET Standardized Uptake Value (S
 * [Multi-vendor SUV calculation pseudo-code (from QIBA)](http://qibawiki.rsna.org/index.php?title=Standardized_Uptake_Value_%28SUV%29)
 * PET units from DICOM PS3.16
 ![PET units from DICOM PS3.16](http://slicer.kitware.com/midas3/download/item/128647/DICOM-3.16-PETunits.png)
+
+#### Validation
+* [Comparison of expected values and calculated values](http://slicer.kitware.com/midas3/item/133735)
+* [Report - SUVbw](http://slicer.kitware.com/midas3/item/133737)
+* [Report - SUVbsa](http://slicer.kitware.com/midas3/item/133736)
+* [Report - SUVibw](http://slicer.kitware.com/midas3/item/133738)
+* [Report - SUVlbm](http://slicer.kitware.com/midas3/item/133739)
+* [Digital Reference Object](http://depts.washington.edu/petctdro/)
