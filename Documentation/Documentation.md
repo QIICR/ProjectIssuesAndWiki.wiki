@@ -17,6 +17,10 @@ One of our goals is to establish best practices of data sharing and development 
 
 QIICR team Google group: https://groups.google.com/forum/#!forum/qiicr-team
 
+Learning git:
+* http://pcottle.github.io/learnGitBranching/
+* http://try.github.io/
+
 ### DICOM Corrections
 * Corrections related to TID 1411
  * Fix relationships for some content items http://slicer.kitware.com/midas3/download/item/128372/dac239_tid141x_relationships.pdf
