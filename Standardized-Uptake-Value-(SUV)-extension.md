@@ -19,8 +19,14 @@ Design a 3D Slicer extension for calculation of PET Standardized Uptake Value (S
 ![PET units from DICOM PS3.16](http://slicer.kitware.com/midas3/download/item/128647/DICOM-3.16-PETunits.png)
 
 #### Validation
-The calculated SUV conversion factors were validated using a [digital reference object](http://depts.washington.edu/petctdro/).  Regions of interest for calculation were 2D circles with radius 12.5, with the exception of region 6 being a sphere with radius 12.5.
-* [SUV Extension source on GitHub](https://github.com/QIICR/Slicer-SUVFactorCalculator)
+##### Executive Summary
+The calculated SUV conversion factors were validated using a [digital reference object](http://depts.washington.edu/petctdro/) (DRO). The [SUVFactorCalculator module](https://github.com/QIICR/Slicer-SUVFactorCalculator) was applied to the DRO to calculate the four SUV conversion factors (body weight, body surface area, ideal body weight, lean body mass).  Four SUV volumes were produced from the DICOM series using the formula
+`SUVPixelValue = (OriginalPixelValue + RescaleIntercept) x RescaleSlope x SUVConversionFactor`
+
+Regions of interest for SUV comparison were 2D circles with radius 12.5, with the exception of region 6 being a sphere with radius 12.5.  
+
+The absolute difference between the calculated maximum SUV and the expected maximum SUV in each region of interest was less than 0.0001 for all SUV types (due to binary-decimal conversion).  Rounded to 4 significant digits, the calculated maximum SUV is the same as the expected maximum SUV.
+##### Documents
 * [Comparison of expected values and calculated values](http://slicer.kitware.com/midas3/item/133735)
 * [Report - SUVbw](http://slicer.kitware.com/midas3/item/133737)
 * [Report - SUVbsa](http://slicer.kitware.com/midas3/item/133736)
