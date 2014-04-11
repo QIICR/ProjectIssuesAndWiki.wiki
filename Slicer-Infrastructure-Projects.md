@@ -5,16 +5,16 @@
 * ~~Hide advanced options for general users.~~
 * ~~Select individual studies to retrieve in PACS query.~~
  * Status: Merged in CTK and updated in Slicer(https://github.com/commontk/CTK/pull/437)
-*~~ Examine for loading button is disabled when clicking on a patient in the DICOM browser~~
+* ~~Examine for loading button is disabled when clicking on a patient in the DICOM browser~~
  * ~~Select all of the studies when a patient is selected~~
  * status: Merged in CTK and updated in Slicer (https://github.com/commontk/CTK/pull/443)
 * ~~"View Header" button work before "Examine Studies" is run~~.
-* metadata viewer improvements:
+* ~Metadata viewer improvements:~
  * ~~fix memory leak~~
  * ~~file spin box added~~
  * ~~file slider single step set to 1~~
  * ~~changed the order of columns in dicom table to: Tag, Attribute, value, VR, Length~~
- * ~~ search the tag in dicomlookup.com~~
+ * ~~search the tag in dicomlookup.com~~
  * ~~Add copy file path to the clipboard.~~
   * ~~User's wish: Provide a "Copy series directory" menu item in the context menu under the series view. In various cases we need to get the directory path to do operations in DicomToNRRD, or software other than Slice~~
  * Status: wait to merge in CTK and then Slicer (https://github.com/commontk/CTK/pull/448)
