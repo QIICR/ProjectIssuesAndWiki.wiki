@@ -1,6 +1,6 @@
 ### DICOM Browser Improvements
 * ~~Allow auto-examine in the DICOM browser~~
- * Status: Modifying default plugins behavior: https://github.com/Slicer/Slicer/pull/122
+ * Status: Modifying default plugins behavior: (https://github.com/Slicer/Slicer/pull/122)
 * ~~Efficient use of widget space.~~
 * ~~Hide advanced options for general users.~~
 * ~~Select individual studies to retrieve in PACS query.~~
