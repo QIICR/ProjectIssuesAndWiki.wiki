@@ -9,7 +9,7 @@
  * ~~Select all of the studies when a patient is selected~~
  * status: Merged in CTK and updated in Slicer (https://github.com/commontk/CTK/pull/443)
 * ~~"View Header" button work before "Examine Studies" is run~~.
-* ~Metadata viewer improvements:~
+* ~~Metadata viewer improvements:~~
  * ~~fix memory leak~~
  * ~~file spin box added~~
  * ~~file slider single step set to 1~~
