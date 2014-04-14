@@ -2,8 +2,15 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
+### April 28, 2014
+#### Agenda
+* Discuss software tool provenance in DICOM (followup on [earlier discussion](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR))
+
 ### April 14, 2014
 #### Agenda
+Attended: Ron, Andrey, Steve, Michael, Reinhard, John, Karl, Jayashree
+
+* Courtesy request from Ron: please try to use your camera while on the call!
 * MGH updates
 * Iowa updates
  * [Iowa use case workflow (single time point)](https://docs.google.com/drawings/d/1WxEA_t6Pbp-suYfh7ZHurS27uUXRzw07ECjqFVHJazY/edit?usp=sharing)
@@ -11,6 +18,22 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
  * SUV RWVM output should be completed, git hash provenance added
  * terminology for [Quantitative Indices](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension): check status with David and Reinhard
  * updates on Slicer infrastructure projects (Alireza) -- postponed
+
+Minutes:
+* MGH updates:
+ * issues related to converting intensity signal to concentration in DRO is resolved
+ * poor Ktrans/ve fitted values for certain combination of parameters in DRO - resolved (?? confirm with Jayashree)
+ * John confirmed the scale (peak) of the pAIF is not adjusted - should we consider doing this?
+ * comparison done only qualitatively, internal code does not produce the quality of fit maps
+ * next steps: implementation of the debugging features (see [PkModeling issue #3](https://github.com/QIICR/PkModeling/issues/3)), quantitative comparison with the internal tools
+* Iowa updates:
+ * discussed the use case workflow diagram
+ * next steps: confirm the quantitative indices terminology and template with David before implementing
+* BWH updates:
+ * John's pAIF tested on prostate dataset - poor fit voxels observed, further investigation needed
+ * infrastructure projects discussion
+ * will review Slicer DICOM module and related issues next meeting
+ * next steps: debugging PkModeling, discuss with David next steps re SR template and SUV quantitative indices
 
 ### March 31, 2014
 #### Agenda
