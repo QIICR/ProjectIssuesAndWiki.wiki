@@ -19,7 +19,7 @@ Attended: Ron, Andrey, Steve, Michael, Reinhard, John, Karl, Jayashree
  * terminology for [Quantitative Indices](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension): check status with David and Reinhard
  * updates on Slicer infrastructure projects (Alireza) -- postponed
 
-Minutes:
+#### Minutes
 * MGH updates:
  * issues related to converting intensity signal to concentration in DRO is resolved
  * poor Ktrans/ve fitted values for certain combination of parameters in DRO - resolved (?? confirm with Jayashree)
