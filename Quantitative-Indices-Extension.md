@@ -29,6 +29,7 @@ Source code: https://github.com/QIICR/Slicer-QuantitativeIndicesExt
 * Glycolysis Quarter 4 - lesion glycolysis calculated from the last quarter of the grayscale range within the region of interest (SUV images)
 * SAM - standardized added metabolic activity.  A background-corrected, partial volume independent version of TLG (SUV Images)
 * SAM Background - intermediate value for calculation of SAM.  Estimates local background around region of interest (SUV Images)
+* TODO: add i-th percentile?
 
 Also consider encoding measures computed by the following ITK filters:
 * http://www.itk.org/Doxygen/html/classitk_1_1LabelStatisticsImageFilter.html
