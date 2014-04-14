@@ -6,6 +6,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 #### Agenda
 * MGH updates
 * Iowa updates
+ * [Iowa use case workflow (single time point)](https://docs.google.com/drawings/d/1WxEA_t6Pbp-suYfh7ZHurS27uUXRzw07ECjqFVHJazY/edit?usp=sharing)
 * BWH updates
  * SUV RWVM output should be completed
  * terminology for Quantitative Indices: check status with David and Reinhard
