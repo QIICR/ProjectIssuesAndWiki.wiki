@@ -2,6 +2,15 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
+### April 14, 2014
+#### Agenda
+* MGH updates
+* Iowa updates
+* BWH updates
+ * SUV RWVM output should be completed
+ * terminology for Quantitative Indices: check status with David and Reinhard
+ * updates on Slicer infrastructure projects (Alireza)
+
 ### March 31, 2014
 #### Agenda
 * Iowa updates
