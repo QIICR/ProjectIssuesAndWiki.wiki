@@ -8,9 +8,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 * Iowa updates
  * [Iowa use case workflow (single time point)](https://docs.google.com/drawings/d/1WxEA_t6Pbp-suYfh7ZHurS27uUXRzw07ECjqFVHJazY/edit?usp=sharing)
 * BWH updates
- * SUV RWVM output should be completed
- * terminology for Quantitative Indices: check status with David and Reinhard
- * updates on Slicer infrastructure projects (Alireza)
+ * SUV RWVM output should be completed, git hash provenance added
+ * terminology for [Quantitative Indices https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension]: check status with David and Reinhard
+ * updates on Slicer infrastructure projects (Alireza) -- postponed
 
 ### March 31, 2014
 #### Agenda
