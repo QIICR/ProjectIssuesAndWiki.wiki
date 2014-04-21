@@ -39,8 +39,28 @@
  * Dialog box confirming import type: copy or link.
 
 ### 2D Slice Corner Annotations
-Git branch: https://github.com/mehrtash/Slicer/tree/Slice-Annotations
+Ideas considered:
+* web overlay annotations (as in [Editor ModelDraw effect](https://github.com/pieper/ModelDrawEffect/blob/master/ModelDrawEffect.py#L376-L465))
+* VTK annotations (already implemented in CTK); git branch: https://github.com/mehrtash/Slicer/tree/Slice-Annotations
+
+Current plan is to use VTK annotations approach. Progress:
+* performance tests done confirming no performance degradation is introduced
+* [discussed with the Slicer community](http://wiki.slicer.org/slicerWiki/index.php/Developer_Meetings/20140415)
+
+Next steps and considerations:
+* look at what is put in annotations in syngo.via and GE Centricity
+* add information from DICOM when possible
+* suggestion from Ron: give user flexibility to turn on/off annotations for Fr, Bg and Lb separately
+
 ### Color Bar
+Earlier developments by the SlicerRT team: http://www.na-mic.org/Bug/view.php?id=1918
+
+Wait until VTK 6 is integrated with Slicer and revisit.
+
 ### Scale Bar
+TODO: Look at how paintbrush size in mm is chosen in Editor PaintEffect, use the same approach to draw the scale bar.
+
 ### CTK wizard widget
+TODO: review existing CTK widgets.
+
 ### Direct editing of multivolume node in Slicer Editor
