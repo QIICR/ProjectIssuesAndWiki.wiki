@@ -3,10 +3,8 @@
 * ~~Efficient use of widget space.~~
 * ~~Hide advanced options for general users.~~
 * ~~Select individual studies to retrieve in PACS query.~~
- * Status: Merged in CTK and updated in Slicer(https://github.com/commontk/CTK/pull/437)
 * ~~Examine for loading button is disabled when clicking on a patient in the DICOM browser~~
  * ~~Select all of the studies when a patient is selected~~
- * status: Merged in CTK and updated in Slicer (https://github.com/commontk/CTK/pull/443)
 * ~~"View Header" button work before "Examine Studies" is run~~.
 * ~~Metadata viewer improvements:~~
  * ~~fix memory leak~~
