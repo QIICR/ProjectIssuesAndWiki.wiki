@@ -52,6 +52,7 @@ Next steps and considerations:
 * suggestion from Ron: give user flexibility to turn on/off annotations for Fr, Bg and Lb separately
 * add the number to reflect Bg/Fg opacity slider value?
 * allow modality plugins to define what content should be shown?
+* store annotations per corner in node attribute?
 
 ### Color Bar
 Earlier developments by the SlicerRT team: http://www.na-mic.org/Bug/view.php?id=1918
