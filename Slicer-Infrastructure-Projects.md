@@ -48,6 +48,7 @@ Next steps and considerations:
 * look at what is put in annotations in syngo.via and GE Centricity
 * add information from DICOM when possible
 * suggestion from Ron: give user flexibility to turn on/off annotations for Fr, Bg and Lb separately
+* add the number to reflect Bg/Fg opacity slider value?
 
 ### Color Bar
 Earlier developments by the SlicerRT team: http://www.na-mic.org/Bug/view.php?id=1918
