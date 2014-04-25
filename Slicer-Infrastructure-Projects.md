@@ -38,7 +38,9 @@
 ### 2D Slice Corner Annotations
 Ideas considered:
 * web overlay annotations (as in [Editor ModelDraw effect](https://github.com/pieper/ModelDrawEffect/blob/master/ModelDrawEffect.py#L376-L465))
-* VTK annotations (already implemented in CTK); git branch: https://github.com/mehrtash/Slicer/tree/Slice-Annotations
+* VTK annotations (already implemented in CTK)
+ * Slicer git branch: https://github.com/mehrtash/Slicer/tree/Slice-Annotations
+ * standalone module for testing: https://github.com/QIICR/DICOMAnnotations
 
 Current plan is to use VTK annotations approach. Progress:
 * performance tests done confirming no performance degradation is introduced
