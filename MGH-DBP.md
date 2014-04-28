@@ -3,8 +3,11 @@
 Here's the summary of the action items and responsible individual in parenthesis, for the remainder of the year (which ends Aug 30):
 
 1. PkModeling:
+
 1.1. Compare the analysis results with the internal code on the internal data - confirm direction of change is consistent, provide the summary of the results (John).
+
 1.2. Finish investigation of the problematic combinations of Ktrans/ve parameters in the GE DRO (Jayashree), investigate the role of BAT (Andrey)
+
 1.3. Clean up the pAIF code and integrate with PkModeling master (John/Andrey, then Jim)
 
 2. Image registration tasks: we agreed implementation of an open source alternative to the proprietary optimizer used in DRAMMS will be very helpful for integrating MGH registration tools with Slicer. Jayashree said Yangming will look into this as part of his QIICR activities. (Yangming)
