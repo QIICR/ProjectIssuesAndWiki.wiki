@@ -11,6 +11,9 @@ There is no support currently built into the module, which currently requires NR
 ### Automated AIF detection
 No progress.
 
+### Repository Management
+1. Rebased github repository on top of Jim Miller's upstream repository to get all change history into our repository.
+
 # Further Topics to Explore
 1. BAT detection could be improved. -
 - The bolus arrival time detection can be fooled by small spikes in the signal.  Using some sort of smoothing could help (Savitzky-Golay filtering is implied but not implemented in the current code base).
@@ -26,6 +29,3 @@ No progress.
 - this does fit into the extension of the PkModeling module.  This work should be accompanied by a discussion of how the architecture of PkModeling could be modified to allow registering new models as libraries, without having to modify the main extension. 
 7.  T1 maps - would like to incorporate the ability to use T1 maps
 - PkModeling has a separate filter for converting signal intensity into concentrations, this might be a good place to add this as an extra feature, and possibly also for the AIF concentration conversion.
-
-# Technical Details To Be Taken Care Of
-1. Rebase github repository on top of Jim Miller's upstream repository to get all change history into our repository.
