@@ -1,5 +1,22 @@
 # Q1 Progress Report 
 
+Here's the summary of the action items and responsible individual in parenthesis, for the remainder of the year (which ends Aug 30):
+
+1. PkModeling:
+1.1. Compare the analysis results with the internal code on the internal data - confirm direction of change is consistent, provide the summary of the results (John).
+1.2. Finish investigation of the problematic combinations of Ktrans/ve parameters in the GE DRO (Jayashree), investigate the role of BAT (Andrey)
+1.3. Clean up the pAIF code and integrate with PkModeling master (John/Andrey, then Jim)
+
+2. Image registration tasks: we agreed implementation of an open source alternative to the proprietary optimizer used in DRAMMS will be very helpful for integrating MGH registration tools with Slicer. Jayashree said Yangming will look into this as part of his QIICR activities. (Yangming)
+
+3. High-level chart for a subset of MGH use case, similar to Iowa (Andrey will take a first stab, then coordinate with Jayashree).
+
+4. MGH status/progress wiki pages to be updated with details (John).
+
+5. DWI processing: Slicer extension for bi-exponential DWI ADC fitting: will be useful both for BWH and MGH collaborations (Andrey).
+
+As general principles, we agreed to aim for no carry-forward in QIICR budget into the next year, acknowledgment of QIICR grant number in relevant publications, and coordination of co-authorship for relevant joint publications.
+
 ## DCE
 ### Completely automated DCE module with fixed T1 (in tissue and blood), population AIF
 Completed.  An AIF can be specified, computed through a region of interest, and now also via a population AIF based upon [Parker, 2006](http://www.ncbi.nlm.nih.gov/pubmed/17036301).  We have currently batch processed a clinical trial dataset which has 42 patients with anywhere from 5 to 35 visits (over 540 DCE datasets).
