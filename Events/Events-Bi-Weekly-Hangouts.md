@@ -2,11 +2,16 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
-### April 28, 2014
+### May 12, 2014
 #### Agenda
-* Slicer DICOM Module presentation: current status and ongoing improvements work (Alireza)
 * Discuss software tool provenance in DICOM (followup on [earlier discussion](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR))
 * [Boston NA-MIC project week, June 23-27](http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week)
+
+
+### April 28, 2014
+#### Agenda
+Attended: Ron, Andrey, Steve, Karl, Jayashree, David, John, Alireza
+* Slicer DICOM Module presentation: current status and ongoing improvements work (Alireza)
 
 ### April 14, 2014
 #### Agenda
