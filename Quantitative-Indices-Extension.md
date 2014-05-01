@@ -72,6 +72,17 @@ Also consider encoding measures computed by the following ITK filters:
  * aortic arch (part of it, something where reader has confidence in, independently on the motion); may need to look at CT data to perform the measurement, but segmentation is done on PET
  * in clinical practice opposite side can be used as reference (not used in Iowa project)
 
+Codes for uptake regions:
+
+Code | Coding scheme designator | Code meaning
+----|----|----
+T-62000 | SRT | Liver
+T-C4000 | SRT | Lymph node
+T-A6000 | SRT | Cerebellum
+T-42300 | SRT | Aortic arch
+111462 | DCM | Solid mass (a tumor or lesion)
+
+
 Information we might want / need to encode:
 * Reader information
 * Site of the lesion/lymph node: primary cancer location is encoded in the database, but not the locations of lymph nodes
