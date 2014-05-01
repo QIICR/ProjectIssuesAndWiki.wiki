@@ -97,4 +97,5 @@ Information we might want / need to encode:
 * Andrey Fedorov
 
 #### References
-Mertens J, Dobbeleir A, Ham H, D’Asseler Y, Goethals I, Van de Wiele C. Standardized added metabolic activity (SAM): a partial volume independent marker of total lesion glycolysis in liver metastases. Eur J Nucl Med Mol Imaging. 2012;39(9):1441–8 [PDF (private folder of the QIICR Midas community - login required)](http://slicer.kitware.com/midas3/item/129798)
+1. Mertens J, Dobbeleir A, Ham H, D’Asseler Y, Goethals I, Van de Wiele C. Standardized added metabolic activity (SAM): a partial volume independent marker of total lesion glycolysis in liver metastases. Eur J Nucl Med Mol Imaging. 2012;39(9):1441–8 [PDF (private folder of the QIICR Midas community - login required)](http://slicer.kitware.com/midas3/item/129798)
+2. Orlhac, F., Soussan, M., Maisonobe, J.-A., Garcia, C. a, Vanderlinden, B., & Buvat, I. (2014). Tumor Texture Analysis in 18F-FDG PET: Relationships Between Texture Parameters, Histogram Indices, Standardized Uptake Values, Metabolic Volumes, and Total Lesion Glycolysis. Journal of Nuclear Medicine : Official Publication, Society of Nuclear Medicine. doi:10.2967/jnumed.113.129858 (http://www.ncbi.nlm.nih.gov/pubmed/24549286)
