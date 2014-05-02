@@ -43,14 +43,14 @@ G-D705     |     SRT   |  Volume | volume
 C2347976    |    UMLS  |  RMS | rms
 250136     |     99PMP |  Peak Value Within ROI | peak
 R-00319    |     SRT   |  Median | median
-250137     |     99PMP |  25th Percentile Value | 
-250138     |     99PMP |  75th Percentile Value |
+250137     |     99PMP |  25th Percentile Value | quart1
+250138     |     99PMP |  75th Percentile Value | quart3
 250139     |     99PMP |  Upper Adjacent Value | adj
 250140     |     99PMP |  Percent Within First Quartile | q1
 250141     |     99PMP |  Percent Within Second Quartile | q2
 250142     |     99PMP |  Percent Within Third Quartile | q3
 250143     |     99PMP |  Percent Within Fourth Quartile | q4
-250144     |     99PMP |  Total Lesion Glycolysis (TLG) | 
+250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg
 250145     |     99PMP |  Glycolysis Within First Quartile | gly1
 250146      |    99PMP |  Glycolysis Within Second Quartile | gly2
 250147      |    99PMP |  Glycolysis Within Third Quartile | gly3
