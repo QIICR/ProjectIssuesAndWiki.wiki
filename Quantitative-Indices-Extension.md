@@ -33,30 +33,30 @@ Source code: https://github.com/QIICR/Slicer-QuantitativeIndicesExt
 
 * Codes provided by David:
 
-Code | Coding scheme designator | Code meaning
------|------|-----|
-R-00317    |     SRT   |  Mean
-C1711260    |    UMLS |   Variance
-R-404FB     |    SRT   |  Minimum
-G-A437     |     SRT   |  Maximum
-G-D705     |     SRT   |  Volume
-C2347976    |    UMLS  |  RMS
-250136     |     99PMP |  Peak Value Within ROI
-R-00319    |     SRT   |  Median
-250137     |     99PMP |  25th Percentile Value
-250138     |     99PMP |  75th Percentile Value
-250139     |     99PMP |  Upper Adjacent Value
-250140     |     99PMP |  Percent Within First Quartile
-250141     |     99PMP |  Percent Within Second Quartile
-250142     |     99PMP |  Percent Within Third Quartile
-250143     |     99PMP |  Percent Within Fourth Quartile
-250144     |     99PMP |  Total Lesion Glycolysis (TLG)
-250145     |     99PMP |  Glycolysis Within First Quartile
-250146      |    99PMP |  Glycolysis Within Second Quartile       
-250147      |    99PMP |  Glycolysis Within Third Quartile
-250148       |   99PMP  | Glycolysis Within Fourth Quartile
-250149      |    99PMP |  Standardized Added Metabolic Activity (SAM)
-250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background
+Code | Coding scheme designator | Code meaning | Flag used by CLI
+-----|------|-----|-----
+R-00317    |     SRT   |  Mean | mean
+C1711260    |    UMLS |   Variance | variance
+R-404FB     |    SRT   |  Minimum | min
+G-A437     |     SRT   |  Maximum | max
+G-D705     |     SRT   |  Volume | volume
+C2347976    |    UMLS  |  RMS | rms
+250136     |     99PMP |  Peak Value Within ROI | peak
+R-00319    |     SRT   |  Median | median
+250137     |     99PMP |  25th Percentile Value | 
+250138     |     99PMP |  75th Percentile Value |
+250139     |     99PMP |  Upper Adjacent Value | adj
+250140     |     99PMP |  Percent Within First Quartile | q1
+250141     |     99PMP |  Percent Within Second Quartile | q2
+250142     |     99PMP |  Percent Within Third Quartile | q3
+250143     |     99PMP |  Percent Within Fourth Quartile | q4
+250144     |     99PMP |  Total Lesion Glycolysis (TLG) | 
+250145     |     99PMP |  Glycolysis Within First Quartile | gly1
+250146      |    99PMP |  Glycolysis Within Second Quartile | gly2
+250147      |    99PMP |  Glycolysis Within Third Quartile | gly3
+250148       |   99PMP  | Glycolysis Within Fourth Quartile | gly4
+250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam
+250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background | sambg
 
 Also consider encoding measures computed by the following ITK filters:
 * http://www.itk.org/Doxygen/html/classitk_1_1LabelStatisticsImageFilter.html
