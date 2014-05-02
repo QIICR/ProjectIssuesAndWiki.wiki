@@ -50,7 +50,7 @@ R-00319    |     SRT   |  Median | median | Median_s | g/ml
 250141     |     99PMP |  Percent Within Second Quartile | q2 | Q2_Distribution_s | %
 250142     |     99PMP |  Percent Within Third Quartile | q3 | Q3_Distribution_s | %
 250143     |     99PMP |  Percent Within Fourth Quartile | q4 | Q4_Distribution_s | %
-250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg | TLG_s | Bq
+250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg | TLG_s | g
 250145     |     99PMP |  Glycolysis Within First Quartile | gly1 | Glycolisis_Q1_s | g
 250146      |    99PMP |  Glycolysis Within Second Quartile | gly2 | Glycolisis_Q2_s | g
 250147      |    99PMP |  Glycolysis Within Third Quartile | gly3 | Glycolisis_Q3_s | g
