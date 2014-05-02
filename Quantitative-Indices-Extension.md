@@ -31,32 +31,32 @@ Source code: https://github.com/QIICR/Slicer-QuantitativeIndicesExt
 * SAM Background - intermediate value for calculation of SAM.  Estimates local background around region of interest (SUV Images)
 * TODO: add i-th percentile?
 
-* Codes provided by David:
+Codes that are used to encode the SUVbw ROI quantitative measurements
 
-Code | Coding scheme designator | Code meaning | Flag used by CLI | Encoded in parameter file
------|------|-----|-----|-----
-R-00317    |     SRT   |  Mean | mean | Mean_s
-C1711260    |    UMLS |   Variance | variance | Variance_s
-R-404FB     |    SRT   |  Minimum | min | Min_s
-G-A437     |     SRT   |  Maximum | max | Max_s
-G-D705     |     SRT   |  Volume | volume | Volume_s
-C2347976    |    UMLS  |  RMS | rms | RMS_s
-250136     |     99PMP |  Peak Value Within ROI | peak | Peak_s
-R-00319    |     SRT   |  Median | median | Median_s
-250137     |     99PMP |  25th Percentile Value | quart1 | First_Quartile_s
-250138     |     99PMP |  75th Percentile Value | quart3 | Third_Quartile_s
-250139     |     99PMP |  Upper Adjacent Value | adj | Upper_Adjacent_s
-250140     |     99PMP |  Percent Within First Quartile | q1 | Q1_Distribution_s
-250141     |     99PMP |  Percent Within Second Quartile | q2 | Q2_Distribution_s
-250142     |     99PMP |  Percent Within Third Quartile | q3 | Q3_Distribution_s
-250143     |     99PMP |  Percent Within Fourth Quartile | q4 | Q4_Distribution_s
-250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg | TLG_s
-250145     |     99PMP |  Glycolysis Within First Quartile | gly1 | Glycolisis_Q1_s
-250146      |    99PMP |  Glycolysis Within Second Quartile | gly2 | Glycolisis_Q2_s
-250147      |    99PMP |  Glycolysis Within Third Quartile | gly3 | Glycolisis_Q3_s
-250148       |   99PMP  | Glycolysis Within Fourth Quartile | gly4 | Glycolisis_Q4_s
-250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam | SAM_s
-250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background | sambg | SAM_Background_s
+Code | Coding scheme designator | Code meaning | Flag used by CLI | Encoded in parameter file | Units
+-----|------|-----|-----|-----|-----
+R-00317    |     SRT   |  Mean | mean | Mean_s | g/ml
+C1711260    |    UMLS |   Variance | variance | Variance_s | (g/ml)^2 (but [the code](https://github.com/QIICR/Slicer-QuantitativeIndicesExt/blob/master/QuantitativeIndicesCLI/itkQuantitativeIndicesComputationFilter.cxx#L308) seems to be calculating STD)
+R-404FB     |    SRT   |  Minimum | min | Min_s | g/ml
+G-A437     |     SRT   |  Maximum | max | Max_s | g/ml
+G-D705     |     SRT   |  Volume | volume | Volume_s | mm^3 --> _should we use ml here for consistency?_
+C2347976    |    UMLS  |  RMS | rms | RMS_s | g/ml
+250136     |     99PMP |  Peak Value Within ROI | peak | Peak_s | g/ml
+R-00319    |     SRT   |  Median | median | Median_s | g/ml
+250137     |     99PMP |  25th Percentile Value | quart1 | First_Quartile_s | g/ml
+250138     |     99PMP |  75th Percentile Value | quart3 | Third_Quartile_s | g/ml
+250139     |     99PMP |  Upper Adjacent Value | adj | Upper_Adjacent_s | g/ml
+250140     |     99PMP |  Percent Within First Quartile | q1 | Q1_Distribution_s | %
+250141     |     99PMP |  Percent Within Second Quartile | q2 | Q2_Distribution_s | %
+250142     |     99PMP |  Percent Within Third Quartile | q3 | Q3_Distribution_s | %
+250143     |     99PMP |  Percent Within Fourth Quartile | q4 | Q4_Distribution_s | %
+250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg | TLG_s | Bq
+250145     |     99PMP |  Glycolysis Within First Quartile | gly1 | Glycolisis_Q1_s | Bq
+250146      |    99PMP |  Glycolysis Within Second Quartile | gly2 | Glycolisis_Q2_s | Bq
+250147      |    99PMP |  Glycolysis Within Third Quartile | gly3 | Glycolisis_Q3_s | Bq
+250148       |   99PMP  | Glycolysis Within Fourth Quartile | gly4 | Glycolisis_Q4_s | Bq
+250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam | SAM_s | Bq/ml
+250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background | sambg | SAM_Background_s | Bq/ml
 
 Also consider encoding measures computed by the following ITK filters:
 * http://www.itk.org/Doxygen/html/classitk_1_1LabelStatisticsImageFilter.html
