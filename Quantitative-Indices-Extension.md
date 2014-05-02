@@ -51,12 +51,12 @@ R-00319    |     SRT   |  Median | median | Median_s | g/ml
 250142     |     99PMP |  Percent Within Third Quartile | q3 | Q3_Distribution_s | %
 250143     |     99PMP |  Percent Within Fourth Quartile | q4 | Q4_Distribution_s | %
 250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg | TLG_s | Bq
-250145     |     99PMP |  Glycolysis Within First Quartile | gly1 | Glycolisis_Q1_s | Bq
-250146      |    99PMP |  Glycolysis Within Second Quartile | gly2 | Glycolisis_Q2_s | Bq
-250147      |    99PMP |  Glycolysis Within Third Quartile | gly3 | Glycolisis_Q3_s | Bq
-250148       |   99PMP  | Glycolysis Within Fourth Quartile | gly4 | Glycolisis_Q4_s | Bq
-250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam | SAM_s | Bq/ml
-250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background | sambg | SAM_Background_s | Bq/ml
+250145     |     99PMP |  Glycolysis Within First Quartile | gly1 | Glycolisis_Q1_s | g
+250146      |    99PMP |  Glycolysis Within Second Quartile | gly2 | Glycolisis_Q2_s | g
+250147      |    99PMP |  Glycolysis Within Third Quartile | gly3 | Glycolisis_Q3_s | g
+250148       |   99PMP  | Glycolysis Within Fourth Quartile | gly4 | Glycolisis_Q4_s | g
+250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam | SAM_s | g/ml
+250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background | sambg | SAM_Background_s | g/ml
 
 Also consider encoding measures computed by the following ITK filters:
 * http://www.itk.org/Doxygen/html/classitk_1_1LabelStatisticsImageFilter.html
