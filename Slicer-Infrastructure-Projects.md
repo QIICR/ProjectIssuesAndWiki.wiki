@@ -22,6 +22,7 @@
 * Remove from local database confirmation.
 * Add a verification (C-Echo ) tool.
 * Consider export option.
+ * http://na-mic.org/Mantis/view.php?id=3163
 * Very few patients, studies, series are visible in the DICOM browser
  * add combobox to change the density of table views
   * Received comments on pull request. Some modifications needed (https://github.com/commontk/CTK/pull/438)
