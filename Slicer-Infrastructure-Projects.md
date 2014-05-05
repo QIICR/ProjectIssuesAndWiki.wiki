@@ -19,7 +19,6 @@
 * Local database maintenance tool.
  * updating the tag cache.
  * generating thumbnails.
-* Remove from local database confirmation.
 * Add a verification (C-Echo ) tool.
 * Consider export option.
  * http://na-mic.org/Mantis/view.php?id=3163
@@ -32,9 +31,10 @@
  * http://na-mic.org/Mantis/view.php?id=2771
 * DICOM retrieve should start listener 
  * http://na-mic.org/Mantis/view.php?id=1976
-* Cannot delete data from DICOM database using context menu
- * http://na-mic.org/Mantis/view.php?id=3519
-* Add dialog box for confirming delete action.
+* DICOM browser remove action 
+ * Cannot delete data from DICOM database using context menu
+   * http://na-mic.org/Mantis/view.php?id=3519
+ * Add dialog box for confirming remove action.
 * make the 'copy on import' checkbox more obvious on dicom import dialog
  * http://na-mic.org/Mantis/view.php?id=3080
  * http://na-mic.org/Mantis/view.php?id=2818
