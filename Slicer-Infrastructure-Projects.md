@@ -15,7 +15,7 @@
  * ~~Add copy file path to the clipboard.~~
   * ~~User's wish: Provide a "Copy series directory" menu item in the context menu under the series view. In various cases we need to get the directory path to do operations in DicomToNRRD, or software other than Slice~~
  * Status: wait to merge in CTK and then Slicer (https://github.com/commontk/CTK/pull/448)
-  * CTK: Make a test application.
+   * CTK: Make a test application.
 * Local database maintenance tool.
  * updating the tag cache.
  * generating thumbnails.
