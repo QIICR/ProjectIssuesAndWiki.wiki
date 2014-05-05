@@ -25,10 +25,14 @@
 * Very few patients, studies, series are visible in the DICOM browser
  * add combobox to change the density of table views
   * Received comments on pull request. Some modifications needed (https://github.com/commontk/CTK/pull/438)
-*  Crash after query DICOM server with no filter 
+*  Crash after query DICOM server with no filter
+ * http://na-mic.org/Mantis/view.php?id=3580
 * Kill previous storescp processes when starting slicer 
+ * http://na-mic.org/Mantis/view.php?id=2771
 * DICOM retrieve should start listener 
+ * http://na-mic.org/Mantis/view.php?id=1976
 * Cannot delete data from DICOM database using context menu
+ * http://na-mic.org/Mantis/view.php?id=3519
 * Add dialog box for confirming delete action.
 * make the 'copy on import' checkbox more obvious on dicom import dialog
  * http://na-mic.org/Mantis/view.php?id=3080
