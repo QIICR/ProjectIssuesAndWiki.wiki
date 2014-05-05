@@ -18,7 +18,6 @@
 * Local database maintenance tool.
  * updating the tag cache.
  * generating thumbnails.
-* Copy/link options for import action.
 * Remove from local database confirmation.
 * Add a verification (C-Echo ) tool.
 * Consider export option.
@@ -32,9 +31,14 @@
 * Cannot delete data from DICOM database using context menu
 * Add dialog box for confirming delete action.
 * make the 'copy on import' checkbox more obvious on dicom import dialog
+ * http://na-mic.org/Mantis/view.php?id=3080
+ * http://na-mic.org/Mantis/view.php?id=2818
  * Copy/link options for import action.
  * Copy as default. 
  * Dialog box confirming import type: copy or link.
+* Import LocalDatabaseDirectory usability not clear.
+ * http://na-mic.org/Mantis/view.php?id=2498
+
 
 ### 2D Slice Corner Annotations
 Ideas considered:
