@@ -17,6 +17,7 @@
  * Status: wait to merge in CTK and then Slicer (https://github.com/commontk/CTK/pull/448)
    * CTK: Make a test application.
 * Local database maintenance tool.
+ * branch: https://github.com/mehrtash/CTK/tree/database-repair-tool
  * updating the tag cache.
  * generating thumbnails.
 * Add a verification (C-Echo ) tool.
