@@ -43,8 +43,8 @@
  * Copy/link options for import action.
  * Copy as default. 
  * Dialog box confirming import type: copy or link.
-* Import LocalDatabaseDirectory usability not clear.
- * http://na-mic.org/Mantis/view.php?id=2498
+* ~~Import LocalDatabaseDirectory usability not clear.~~
+ * ~~http://na-mic.org/Mantis/view.php?id=2498~~
 * Allow selection of subset of directories for dicom import
  * http://na-mic.org/Mantis/view.php?id=2014
 
