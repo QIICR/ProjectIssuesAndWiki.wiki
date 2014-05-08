@@ -14,18 +14,20 @@
  * ~~search the tag in dicomlookup.com~~
  * ~~Add copy file path to the clipboard.~~
   * ~~User's wish: Provide a "Copy series directory" menu item in the context menu under the series view. In various cases we need to get the directory path to do operations in DicomToNRRD, or software other than Slice~~
- * Status: wait to merge in CTK and then Slicer (https://github.com/commontk/CTK/pull/448)
+ * ~~Status: wait to merge in CTK and then Slicer (https://github.com/commontk/CTK/pull/448)~~
    * CTK: Make a test application.
+   * update Slicer
 * Local database maintenance tool.
  * branch: https://github.com/mehrtash/CTK/tree/database-repair-tool
  * updating the tag cache.
- * generating thumbnails.
-* Add a verification (C-Echo ) tool.
+ * generating thumbnails?
+* Add a verification (C-Echo) tool.
 * Consider export option.
  * http://na-mic.org/Mantis/view.php?id=3163
-* Very few patients, studies, series are visible in the DICOM browser
- * add combobox to change the density of table views
-  * Received comments on pull request. Some modifications needed (https://github.com/commontk/CTK/pull/438)
+* ~~Very few patients, studies, series are visible in the DICOM browser~~
+ * ~~add combobox to change the density of table views~~
+  * ~~merge (https://github.com/commontk/CTK/pull/438)~~
+  * CTK side is done. Add to Slicer.
 *  Crash after query DICOM server with no filter
  * http://na-mic.org/Mantis/view.php?id=3580
 * Kill previous storescp processes when starting slicer 
