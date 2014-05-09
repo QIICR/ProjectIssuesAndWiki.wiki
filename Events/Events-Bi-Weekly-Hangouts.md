@@ -20,7 +20,7 @@ Attended: Ron, Andrey, Steve, Michael, Reinhard, John, Karl, Jayashree
 * Courtesy request from Ron: please try to use your camera while on the call!
 * MGH updates
 * Iowa updates
- * [Iowa use case workflow (single time point)](https://docs.google.com/drawings/d/1WxEA_t6Pbp-suYfh7ZHurS27uUXRzw07ECjqFVHJazY/edit?usp=sharing)
+ * [Iowa use case workflow (single time point)](http://goo.gl/357Pjq)
 * BWH updates
  * SUV RWVM output should be completed, git hash provenance added
  * terminology for [Quantitative Indices](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension): check status with David and Reinhard
