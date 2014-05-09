@@ -3,6 +3,8 @@
 ### Objective
 Design, implement, and validate open source semi-automated quantitative PET-CT image analysis tools for tumor definition and quantitative metrics applicable to response assessment. 
 
+[A flowchart of the data processing and corresponding data elements](http://goo.gl/357Pjq) 
+
 ### Team
 * Reinhard R. Beichel
 * Milan Sonka
