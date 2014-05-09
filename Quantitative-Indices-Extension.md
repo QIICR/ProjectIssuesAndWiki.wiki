@@ -36,26 +36,26 @@ Codes that are used to encode the SUVbw ROI quantitative measurements
 Code | Coding scheme designator | Code meaning | Flag used by CLI | Encoded in parameter file | Units
 -----|------|-----|-----|-----|-----
 R-00317    |     SRT   |  Mean | mean | Mean_s | g/ml
-C1711260    |    UMLS |   Variance | variance | Variance_s | (g/ml)^2 (but [the code](https://github.com/QIICR/Slicer-QuantitativeIndicesExt/blob/master/QuantitativeIndicesCLI/itkQuantitativeIndicesComputationFilter.cxx#L308) seems to be calculating STD)
+C1711260    |    UMLS |   Variance | variance | Variance_s | (g/ml)^2
 R-404FB     |    SRT   |  Minimum | min | Min_s | g/ml
 G-A437     |     SRT   |  Maximum | max | Max_s | g/ml
-G-D705     |     SRT   |  Volume | volume | Volume_s | mm^3 --> _should we use ml here for consistency?_
+G-D705     |     SRT   |  Volume | volume | Volume_s | ml
 C2347976    |    UMLS  |  RMS | rms | RMS_s | g/ml
 250136     |     99PMP |  Peak Value Within ROI | peak | Peak_s | g/ml
 R-00319    |     SRT   |  Median | median | Median_s | g/ml
 250137     |     99PMP |  25th Percentile Value | quart1 | First_Quartile_s | g/ml
 250138     |     99PMP |  75th Percentile Value | quart3 | Third_Quartile_s | g/ml
 250139     |     99PMP |  Upper Adjacent Value | adj | Upper_Adjacent_s | g/ml
-250140     |     99PMP |  Percent Within First Quartile | q1 | Q1_Distribution_s | %
-250141     |     99PMP |  Percent Within Second Quartile | q2 | Q2_Distribution_s | %
-250142     |     99PMP |  Percent Within Third Quartile | q3 | Q3_Distribution_s | %
-250143     |     99PMP |  Percent Within Fourth Quartile | q4 | Q4_Distribution_s | %
+250140     |     99PMP |  Percent Within First Quarter of Intensity Range | q1 | Q1_Distribution_s | %
+250141     |     99PMP |  Percent Within Second Quarter of Intensity Range | q2 | Q2_Distribution_s | %
+250142     |     99PMP |  Percent Within Third Quarter of Intensity Range | q3 | Q3_Distribution_s | %
+250143     |     99PMP |  Percent Within Fourth Quarter of Intensity Range | q4 | Q4_Distribution_s | %
 250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg | TLG_s | g
-250145     |     99PMP |  Glycolysis Within First Quartile | gly1 | Glycolisis_Q1_s | g
-250146      |    99PMP |  Glycolysis Within Second Quartile | gly2 | Glycolisis_Q2_s | g
-250147      |    99PMP |  Glycolysis Within Third Quartile | gly3 | Glycolisis_Q3_s | g
-250148       |   99PMP  | Glycolysis Within Fourth Quartile | gly4 | Glycolisis_Q4_s | g
-250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam | SAM_s | g/ml
+250145     |     99PMP |  Glycolysis Within First Quarter of Intensity Range | gly1 | Glycolisis_Q1_s | g
+250146      |    99PMP |  Glycolysis Within Second Quarter of Intensity Range | gly2 | Glycolisis_Q2_s | g
+250147      |    99PMP |  Glycolysis Within Third Quarter of Intensity Range | gly3 | Glycolisis_Q3_s | g
+250148       |   99PMP  | Glycolysis Within Fourth Quarter of Intensity Range | gly4 | Glycolisis_Q4_s | g
+250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam | SAM_s | g
 250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background | sambg | SAM_Background_s | g/ml
 
 Also consider encoding measures computed by the following ITK filters:
