@@ -6,7 +6,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 #### Agenda
 * Discuss software tool provenance in DICOM (followup on [earlier discussion](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR))
 * [Boston NA-MIC project week, June 23-27](http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week)
-
+* Present results from [CTK Hackfest](http://www.commontk.org/index.php/CTK-Hackfest-May-2014)
+** Slicer/CTK DICOM module improvements by Alireza
+** (dcmjs.org)[dcmjs.org] by Steve and Jc is emscripten used to compile standard dcmtk into javascript
 
 ### April 28, 2014
 #### Agenda
