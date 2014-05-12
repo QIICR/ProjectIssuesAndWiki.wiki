@@ -37,11 +37,11 @@
  * Cannot delete data from DICOM database using context menu
    * http://na-mic.org/Mantis/view.php?id=3519
  * Add dialog box for confirming remove action.
-* ~~  make the 'copy on import' checkbox more obvious on dicom import dialog~~
+* ~~make the 'copy on import' checkbox more obvious on dicom import dialog~~
  * ~~http://na-mic.org/Mantis/view.php?id=3080~~
  * ~~http://na-mic.org/Mantis/view.php?id=2818~~
  * ~~Copy/link options for import action.~~
- * ~~Copy as default. ~~
+ * ~~Copy as default.~~
  * ~~Dialog box confirming import type: copy or link.~~
 * ~~Import LocalDatabaseDirectory usability not clear.~~
  * ~~http://na-mic.org/Mantis/view.php?id=2498~~
