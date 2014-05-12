@@ -10,6 +10,16 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
  * Slicer/CTK DICOM module improvements by Alireza
  * [dcmjs.org](http://dcmjs.org) by Steve and Jc is emscripten used to compile standard dcmtk into javascript
 
+Attended: Andrey, Ron, Steve, David, John, Karl, Alireza, Michael, Jayashree, Reinhard
+#### Minutes
+* DICOM provenance
+ * David will work on developing template for capturing information about the reader observer
+ * Steve and Andrey will review and generalize the software provenance information to not be Slicer-specific, then will iterate with David, and coordinate with WG23
+ * David suggested to add information about taxonomy of the analysis tool
+ * Provenance needs are present for the Iowa use case: multiple versions of software are used, multiple ROIs created using different software tools are encoded in the same SR, multiples readers
+* Project week: Ethan (Iowa) and John (MGH) will participate; Jayashree and Yangming may join; Reinhard may join
+* dcmjs: Steve demoed the functionality on his Android phone! Plans to implement a client-side JS anonymization tool are considered by CTK community
+
 ### April 28, 2014
 #### Agenda
 Attended: Ron, Andrey, Steve, Karl, Jayashree, David, John, Alireza
