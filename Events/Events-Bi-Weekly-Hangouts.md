@@ -17,8 +17,10 @@ Attended: Andrey, Ron, Steve, David, John, Karl, Alireza, Michael, Jayashree, Re
  * Steve and Andrey will review and generalize the software provenance information to not be Slicer-specific, then will iterate with David, and coordinate with WG23
  * David suggested to add information about taxonomy of the analysis tool
  * Provenance needs are present for the Iowa use case: multiple versions of software are used, multiple ROIs created using different software tools are encoded in the same SR, multiples readers
+ * PROV model from W3C pointed by Karl: http://www.w3.org/TR/prov-dm/
 * Project week: Ethan (Iowa) and John (MGH) will participate; Jayashree and Yangming may join; Reinhard may join
 * dcmjs: Steve demoed the functionality on his Android phone! Plans to implement a client-side JS anonymization tool are considered by CTK community
+ * related project pointed by David: https://github.com/chafey/dicomParser
 
 ### April 28, 2014
 #### Agenda
