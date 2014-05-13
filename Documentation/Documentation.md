@@ -21,7 +21,7 @@ Learning git:
 * http://pcottle.github.io/learnGitBranching/
 * http://try.github.io/
 
-[[http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide]](Code style guide, as defined by the Slicer community)
+[Code style guide defined by the Slicer community](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide)
 
 ### DICOM Corrections
 * Corrections related to TID 1411
