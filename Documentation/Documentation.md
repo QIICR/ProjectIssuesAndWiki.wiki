@@ -21,6 +21,8 @@ Learning git:
 * http://pcottle.github.io/learnGitBranching/
 * http://try.github.io/
 
+[[http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide#]](Code style guide (as defined by the Slicer community))
+
 ### DICOM Corrections
 * Corrections related to TID 1411
  * Fix relationships for some content items http://slicer.kitware.com/midas3/download/item/128372/dac239_tid141x_relationships.pdf
