@@ -49,6 +49,8 @@
  * http://na-mic.org/Mantis/view.php?id=2014
 
 ### 2D Slice Corner Annotations
+Slicer issue: http://www.na-mic.org/Bug/view.php?id=1256
+
 Ideas considered:
 * web overlay annotations (as in [Editor ModelDraw effect](https://github.com/pieper/ModelDrawEffect/blob/master/ModelDrawEffect.py#L376-L465))
 * VTK annotations (already implemented in CTK)
