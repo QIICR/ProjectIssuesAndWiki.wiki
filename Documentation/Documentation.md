@@ -37,6 +37,9 @@ Learning git:
 ### AIM related
 * [[AIM Templates etc]]
 
+### DICOM resources
+* [[DICOMSearch]]
+
 ### Links
 #### DICOM
 * [[(Informatics) standards for quantitative imaging, D.Clunie (RSNA 2012 talk)|http://www.dclunie.com/papers/rsna_2012_standardsforquantitativeimaging_clunie_16x9_Fixed.pdf]]
