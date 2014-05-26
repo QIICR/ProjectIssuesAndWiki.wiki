@@ -51,10 +51,10 @@ R-00319    |     SRT   |  Median | median | Median_s | g/ml
 250142     |     99PMP |  Percent Within Third Quarter of Intensity Range | q3 | Q3_Distribution_s | %
 250143     |     99PMP |  Percent Within Fourth Quarter of Intensity Range | q4 | Q4_Distribution_s | %
 250144     |     99PMP |  Total Lesion Glycolysis (TLG) | tlg | TLG_s | g
-250145     |     99PMP |  Glycolysis Within First Quarter of Intensity Range | gly1 | Glycolisis_Q1_s | g
-250146      |    99PMP |  Glycolysis Within Second Quarter of Intensity Range | gly2 | Glycolisis_Q2_s | g
-250147      |    99PMP |  Glycolysis Within Third Quarter of Intensity Range | gly3 | Glycolisis_Q3_s | g
-250148       |   99PMP  | Glycolysis Within Fourth Quarter of Intensity Range | gly4 | Glycolisis_Q4_s | g
+250145     |     99PMP |  Glycolysis Within First Quarter of Intensity Range | gly1 | Glycolysis_Q1_s | g
+250146      |    99PMP |  Glycolysis Within Second Quarter of Intensity Range | gly2 | Glycolysis_Q2_s | g
+250147      |    99PMP |  Glycolysis Within Third Quarter of Intensity Range | gly3 | Glycolysis_Q3_s | g
+250148       |   99PMP  | Glycolysis Within Fourth Quarter of Intensity Range | gly4 | Glycolysis_Q4_s | g
 250149      |    99PMP |  Standardized Added Metabolic Activity (SAM) | sam | SAM_s | g
 250150      |    99PMP  | Standardized Added Metabolic Activity (SAM) Background | sambg | SAM_Background_s | g/ml
 
