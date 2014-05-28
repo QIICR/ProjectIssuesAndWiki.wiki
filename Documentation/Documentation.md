@@ -39,7 +39,7 @@ Learning git:
 
 ### DICOM resources
 * [[DICOMSearch]]
-* [[DICOM coding schemes]]
+* [[Support of coding schemes]]
 
 ### Links
 #### DICOM
