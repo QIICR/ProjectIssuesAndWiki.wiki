@@ -16,3 +16,9 @@ Several existing resources are available for looking up codes:
 
 1. Code exists in DICOM, user needs to look up that code quickly, either constrained to a certain context, or not. We could probably support this by programmatic interaction with the existing repositories, and can also have a separate instance for just DICOM included terms (the set of those codes is rather small).
 2. Code does not exist in DICOM, suitable code needs to be located in the external resources. Possibly, this lookup should guide user to select the relationship/group for that code. A private coding scheme should be populated automatically on the background (Slicer default coding scheme, or under Slicer/QIICR UID), and it should be possible to export that coding scheme for sharing with other users / proposing amendments to the standard.
+
+### Resources
+* BioPortal
+ * http://www.bioontology.org/wiki/index.php/Main_Page
+ * http://data.bioontology.org/documentation
+ * http://sparql.bioontology.org/
