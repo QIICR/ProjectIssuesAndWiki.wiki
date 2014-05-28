@@ -2,6 +2,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 
 ## 2014
 
+### NEXT
+* decoupling of structure color and structure code
+
 ### May 12, 2014
 #### Agenda
 * Discuss software tool provenance in DICOM (followup on [earlier discussion](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR))
