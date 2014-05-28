@@ -26,7 +26,7 @@ Several existing resources are available for looking up codes:
 4. If one could generate such codes randomly, then the same Coding Scheme Designator ("99RANDOM160BITRADIX32") could be used by every instance following the same pattern.
 5. The generation should capture the Code Meaning to use (and check it is compliant length and character wise), as well as a plain text "definition", and for a future extension, +/ relationships to "component" codes (perhaps in other schemes, e.g., isA, partOf, etc.)
 6. A combination of both local (random) generation and a central registry (to which to optionally submit one's new code) might be the best of both worlds, allowing offline use, minimal dependencies, yet still allow for sharing.
-7. If these codes were ever to be hand transcribed, a check digit might be a good idea, to detect entry errors, and since a RADIX94 of a 96 bit code for representation takes 15 characters allowing space in the 16 characters for an extra digit (e.g., LOINC codes are nnnnn-x where x is a check digit, see http://loinc.org/faq/getting-started/structure-of-loinc-codes-and-names/#loinc-code-structure).
+7. If these codes were ever to be hand transcribed, a check digit might be a good idea, to detect entry errors and give immediate feedback, and since a RADIX94 of a 96 bit code for representation takes 15 characters, it would allow space in the 16 characters for an extra digit (e.g., LOINC codes are nnnnn-x where x is a check digit, see http://loinc.org/faq/getting-started/structure-of-loinc-codes-and-names/#loinc-code-structure).
  
 
 
