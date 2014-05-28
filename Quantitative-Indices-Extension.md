@@ -80,7 +80,7 @@ T-62000 | SRT | Liver
 T-C4000 | SRT | Lymph node
 T-A6000 | SRT | Cerebellum
 T-42300 | SRT | Aortic arch
-111462 | DCM | Solid mass (a tumor or lesion)
+M-8FFFF | SRT | Neoplasm
 
 
 Information we might want / need to encode:
