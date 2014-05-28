@@ -15,7 +15,16 @@ Several existing resources are available for looking up codes:
 ### Use cases we need to support
 
 1. Code exists in DICOM, user needs to look up that code quickly, either constrained to a certain context, or not. We could probably support this by programmatic interaction with the existing repositories, and can also have a separate instance for just DICOM included terms (the set of those codes is rather small).
-2. Code does not exist in DICOM, suitable code needs to be located in the external resources. Possibly, this lookup should guide user to select the relationship/group for that code. A private coding scheme should be populated automatically on the background (Slicer default coding scheme, or under Slicer/QIICR UID), and it should be possible to export that coding scheme for sharing with other users / proposing amendments to the standard.
+2. Code does not exist in DICOM, suitable code needs to be located in the external resources. Possibly, this lookup should guide user to select the relationship/group for that code.
+3. Code does not exist anywhere else either, a private coding scheme should be populated automatically on the background (Slicer default coding scheme, or under Slicer/QIICR UID), and it should be possible to save, reload, and export that coding scheme for sharing with other users / proposing amendments to the standard.
+
+### Considerations for generation of private codes
+
+1. A key issue is avoiding collisions of code value.
+2. A central service (e.g., registry) could be provided, but that assumes constant availability and willingness to share, as well as support for the resource.
+3. A random number based generations scheme with low probability of collision could work (e.g., a 20 byte (160 bit) FIPS 140-2 random number would probably be sufficient; see "http://docs.oracle.com/javase/7/docs/api/java/security/SecureRandom.html"). For encoding of such long binary values in DICOM 16 character Code Value strings at least a Radix 32 encoding is required (see "http://dclunie.blogspot.com/2013/09/youre-gonna-need-bigger-field-not-radix.html"). Then the same Coding Scheme Designator ("99RANDOM160BITRADIX32") could be used by every instance following the same pattern.
+4. The generation should capture the Code Meaning to use (and check it is compliant length and character wise), as well as a plain text "definition", and for a future extension, +/ relationships to "component" codes (perhaps in other schemes, e.g., isA, partOf, etc.)
+
 
 ### Resources
 * BioPortal
