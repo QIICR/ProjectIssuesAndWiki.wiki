@@ -43,26 +43,49 @@ This dataset does NOT contain:
 **List of possible primary sites**
 
 Oral Cavity
+
 Nasopharynx
+
 Maxillary Sinus
+
 Larynx
+
 Lip
+
 Supraglottis
+
 Pharyngeal Tonsils
+
 Hypopharynx
+
 Glottis
+
 Buccal Mucosa
+
 Retromolar Trigone
+
 Tonsil
+
 Base of Tongue
+
 Paranasal Sinus
+
 Oral Tongue
+
 Floor of Mouth
+
 Oropharynx
+
 Unknown Primary
+
 Nasal Cavity
+
 Paranasal Sinus
+
 Pyriform Sinus
+
 Uvula
+
 Lower Alveolar Ridge
+
 Salivary Gland
