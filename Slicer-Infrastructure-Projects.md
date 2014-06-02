@@ -18,8 +18,6 @@
    * CTK: Make a test application.
    * update Slicer
 * ~~Local database maintenance tool.~~
- * branch: https://github.com/mehrtash/CTK/tree/database-repair-tool
- * pushed the pull request: https://github.com/commontk/CTK/pull/459
 * Add a verification (C-Echo) tool.
 * Consider export option.
  * http://na-mic.org/Mantis/view.php?id=3163
