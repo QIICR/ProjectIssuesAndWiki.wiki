@@ -3,6 +3,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 
 ## 2014
 
 ### NEXT
+* progress reporting documents back to Rachana due tomorrow
 * decoupling of structure color and structure code
 
 ### May 12, 2014
