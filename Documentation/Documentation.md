@@ -1,6 +1,6 @@
 One of our goals is to establish best practices of data sharing and development of open source analysis tools.  This page will be used to organize documentation describing the clinical research analysis applications and the issues related to the use of DICOM for data organization.
 
-### DICOM Correction proposals and supplements contributed by QIICR
+### DICOM Correction proposals and supplements motivated/contributed by QIICR
 
 Correction proposals:
 * [CP 1386 Addition of Measurement Report Root Template for Planar and Volumetric ROIs - Work](http://www.dclunie.com/dicom-status/status.html#CP1386)
