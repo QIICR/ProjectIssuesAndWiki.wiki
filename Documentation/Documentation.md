@@ -1,9 +1,18 @@
 One of our goals is to establish best practices of data sharing and development of open source analysis tools.  This page will be used to organize documentation describing the clinical research analysis applications and the issues related to the use of DICOM for data organization.
 
-### DBP use cases
+### DICOM Correction proposals and supplements contributed by QIICR
 
-[[Exploration of relevant DICOM SR templates]]
+Correction proposals:
+* [CP 1386 Addition of Measurement Report Root Template for Planar and Volumetric ROIs - Work](http://www.dclunie.com/dicom-status/status.html#CP1386)
+* [CP 1387 Addition of Quantity Descriptors to Real World Value Maps - Work](http://www.dclunie.com/dicom-status/status.html#CP1387)
+* [CP 1388 Add Real World Value Map Reference to Measurements - Work](http://www.dclunie.com/dicom-status/status.html#CP1388)
+* [CP 1389 Factor Common Descriptions Out of Image Library Entries - Work](http://www.dclunie.com/dicom-status/status.html#CP1389)
+* [CP 1390 Generalize Concepts in Abstract Multi-dimensional Image Model Component Semantics - Work](http://www.dclunie.com/dicom-status/status.html#CP1390)
+* [CP 1391 Addition of Quantity Descriptors for Perfusion and Tracer Kinetic Modelling - Work](http://www.dclunie.com/dicom-status/status.html#CP1391)
+* [CP 1392 Addition of Quantity Descriptors and Measurements for PET - Work](http://www.dclunie.com/dicom-status/status.html#CP1391)
 
+Supplements:
+* [Supp 172 Parametric Map Storage - Work](http://www.dclunie.com/dicom-status/status.html#Supplement172)
 
 ### Day-to-day operational resources
 
@@ -22,17 +31,6 @@ Learning git:
 * http://try.github.io/
 
 [Code style guide defined by the Slicer community](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide)
-
-### DICOM Corrections
-* Corrections related to TID 1411
- * Fix relationships for some content items http://slicer.kitware.com/midas3/download/item/128372/dac239_tid141x_relationships.pdf
- * Add root template
- * Add specific reference to RWV
-* Corrections to support Iowa use case
- * Add missing measurement types
-* Corrections to support (DCE) MRI related measurements
- * need Rescale Type and codes for RWV output
- * for DCE-MRI, need units for concentration, T1 or R1 (time or 1/time), etc.
 
 ### AIM related
 * [[AIM Templates etc]]
