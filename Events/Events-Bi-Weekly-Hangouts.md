@@ -1,4 +1,4 @@
-_Bi-weekly QIICR hangouts are scheduled every even Monday of the month at 10:00 Eastern time_
+_Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:00 Eastern time_
 
 ## 2014
 
