@@ -8,6 +8,20 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 * Update on SR and SEG progress in DCMTK (the work of Michael and Jörg)
 * Site updates
 
+#### Notes: Steve, Reinhardt, David, Michael, Ron
+* Suggestions from David and Reinhardt on the syngo evaluation (consulting time on syngo is covered by Siemens budget to BWH not by QIICR)
+ * David suggested using [QIBA DRO](http://depts.washington.edu/petctdro/) for MM Oncology experiments
+ * Reinhardt provided data for physical phantom scanned at Iowa on Siemens
+ * David suggests taking care to avoid cross-talk when doing test-retest since syngo sometimes fails to forget some things
+* Michael reported on SR and SEG work he and Jörg are doing
+ * David says there is not (yet) a standard for SR XML, but he has a work item for that and for SR JSON
+* Discussed goal for vtkMRMLSegmentationNode in Slicer
+* Discussed next generation RT standard that will move more toward seg-like planning
+* Iowa progress report
+ * Working through custom SUV calculations
+ * Working on Slicer extensions (work on CLI and Editor Effect undo/redo...)
+ * Need to make SEG objects and will study from [work by Jayashree and Andrey from project week](http://www.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_DICOM_SEG_conversion_to_support_archival_of_QIN_Grand_challenges_results)
+
 ### June 9
 * progress reporting documents back to Rachana due tomorrow
 * moving phone call to Thursday 10am Eastern - confirm
