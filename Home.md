@@ -1,3 +1,6 @@
+# QIICR Links
+Public repository on MIDAS: [http://slicer.kitware.com/midas3/folder/1880](http://slicer.kitware.com/midas3/folder/1880)
+
 Our broad objective is to develop and disseminate interoperable image informatics platform for quantitative imaging biomarker discovery. This platform will enable archival, organization, retrieval, dissemination of the data produced by the novel analysis tools and performance evaluation of quantitative imaging based biomarkers of cancer and treatment response.
 
 QIICR functionality will be defined by the needs of the active research projects within the NCI Quantitative Imaging Network (QIN) in 3 driving biological projects (DBPs) studying quantitative imaging biomarker development for treatment response assessment in the following diseases:
