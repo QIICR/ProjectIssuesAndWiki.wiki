@@ -1,3 +1,5 @@
+[MGH DCE analysis use case diagram](https://docs.google.com/drawings/d/1LRJPHPkytn22yTOiMrgG0FlST6triUNVnyLCT4nxPUE/edit?usp=sharing)
+
 # Q1 Progress Report 
 
 Here's the summary of the action items and responsible individual in parenthesis, for the remainder of the year (which ends Aug 30):
