@@ -17,6 +17,7 @@
 * [[PCa analysis/review workflow|BWH-DBP-Processing-workflow]]
 * [[DICOM Segmentation objects support|DICOM-SEG]]
 * [[DICOM Registration objects support|DICOM-REG]]
+* [BWH DCE analysis use case (single time point)](https://docs.google.com/drawings/d/1mRsbz18qa8AD9FbnV-wIs8OJxx8aXssBGgxHMlGhtnY/edit?usp=sharing)
 
 
 ### Schedule
