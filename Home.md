@@ -1,6 +1,7 @@
 # QIICR Links
 * Public repository on MIDAS: [http://slicer.kitware.com/midas3/folder/1880](http://slicer.kitware.com/midas3/folder/1880)
 * Hangout minutes: [https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Events-Bi-Weekly-Hangouts](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Events-Bi-Weekly-Hangouts)
+
 # QIICR Overview
 
 Our broad objective is to develop and disseminate interoperable image informatics platform for quantitative imaging biomarker discovery. This platform will enable archival, organization, retrieval, dissemination of the data produced by the novel analysis tools and performance evaluation of quantitative imaging based biomarkers of cancer and treatment response.
