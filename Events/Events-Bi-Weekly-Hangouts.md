@@ -2,6 +2,16 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2014
 
+### July 14
+* Updates from BWH
+ * Andrey is working with Michael's API on SEG support
+ * Alireza is finishing Slicer infrastructure projects (corner annotations, color bar, slice orientation)
+ * DCE bolus arrival time estimation project
+ * TODO: arrange for time with Ethan to hand over Iowa SR conversion code
+* DCMTK FG/SEG API
+ * clarify API/plans for initialization of per-frame functional groups, dimension organization, derivation image/referenced series sequences
+ * discuss timeline/plans for merging with the DCMTK trunk and integration with Slicer
+
 ### July 10
 * Follow up on [NA-MIC Summer Project Week](http://www.na-mic.org/Wiki/index.php/2014_Summer_Project_Week)
 * Discussion of Siemens syngo.via collaboration with BWH and interface to QIICR (interoperability of SR and other objects)
