@@ -12,6 +12,25 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
  * clarify API/plans for initialization of per-frame functional groups, dimension organization, derivation image/referenced series sequences
  * discuss timeline/plans for merging with the DCMTK trunk and integration with Slicer
 
+Attended: Andrey, Ron, Steve, Michael, David, Yangming, Karl
+
+**Notes**
+* DCMTK SEG/FG API
+ * multi-frame bit-packing: padding should be taken care of at DCMTK level
+ * encoding SoftwareVersions (0018,1020): multivalue, but David suggests many tools do not use multivalue to improve compatibility; no convention how versions/repo should be encoded; decided to dedicate next QIICR hangout to this topic
+ * Michael estimates finishing the code and integration with DCMTK trunk by end of August
+ * once API/examples are ready, we should make them visible to engage other communities; discussed neuro community efforts on JSON extensions (?) of NIFTI (relevant links: http://nipy.org/nibabel/,
+http://nipy.org/nibabel/dicom/dicom.html#dicom)
+* Integration of annotations with Slicer
+ * would like to have it in the release (target end of July), but will depend on the level of maturity of code, will discuss with Alireza
+* Steve: integration of external/research applications with clinical systems (Centricity)
+ * relevant documents from IHE: http://wiki.ihe.net/index.php?title=Invoke_Image_Display,
+http://en.wikipedia.org/wiki/Invoke_Image_Display
+* MGH update (Yangming)
+ * joint estimation of DCE and motion correction work in progress; will be available in Slicer
+ * DRAMMS integration with Slicer is underway; Yanming is working to substitute FSL registration with Slicer BRAINSFit this and next week, once this is done will coordinate next steps with Steve to have the tool available as an extension
+* Need feedback from Jayashree re CPs covering the DCE and DSC use cases
+
 ### July 10
 * Follow up on [NA-MIC Summer Project Week](http://www.na-mic.org/Wiki/index.php/2014_Summer_Project_Week)
 * Discussion of Siemens syngo.via collaboration with BWH and interface to QIICR (interoperability of SR and other objects)
