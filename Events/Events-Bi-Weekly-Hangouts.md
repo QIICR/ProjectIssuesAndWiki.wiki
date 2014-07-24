@@ -17,7 +17,7 @@ Attended: Andrey, Ron, Steve, Michael, David, Yangming, Karl
 **Notes**
 * DCMTK SEG/FG API
  * multi-frame bit-packing: padding should be taken care of at DCMTK level
- * encoding SoftwareVersions (0018,1020): multivalue, but David suggests many tools do not use multivalue to improve compatibility; no convention how versions/repo should be encoded; decided to dedicate next QIICR hangout to this topic
+ * encoding SoftwareVersions (0018,1020): multivalue, but David suggests many tools do not use multivalue to improve compatibility; no convention how versions/repo should be encoded; decided to dedicate next QIICR hangout to this topic (also related link from Ron: http://www.w3.org/2005/Incubator/prov/wiki/W3C_Provenance_Incubator_Group_Wiki)
  * Michael estimates finishing the code and integration with DCMTK trunk by end of August
  * once API/examples are ready, we should make them visible to engage other communities; discussed neuro community efforts on JSON extensions (?) of NIFTI (relevant links: http://nipy.org/nibabel/,
 http://nipy.org/nibabel/dicom/dicom.html#dicom)
