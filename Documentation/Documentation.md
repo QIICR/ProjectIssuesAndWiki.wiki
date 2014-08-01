@@ -10,6 +10,7 @@ Correction proposals:
 * [CP 1390 Generalize Concepts in Abstract Multi-dimensional Image Model Component Semantics - Work](http://www.dclunie.com/dicom-status/status.html#CP1390)
 * [CP 1391 Addition of Quantity Descriptors for Perfusion and Tracer Kinetic Modelling - Work](http://www.dclunie.com/dicom-status/status.html#CP1391)
 * [CP 1392 Addition of Quantity Descriptors and Measurements for PET - Work](http://www.dclunie.com/dicom-status/status.html#CP1391)
+* [CP 1406 Add codes for tumor sites - Work](http://www.dclunie.com/dicom-status/status.html#CP1406)
 
 Supplements:
 * [Supp 172 Parametric Map Storage - Work](http://www.dclunie.com/dicom-status/status.html#Supplement172)
