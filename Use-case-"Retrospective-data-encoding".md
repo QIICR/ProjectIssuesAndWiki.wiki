@@ -42,6 +42,8 @@ This dataset does NOT contain:
 
 **List of possible primary sites**
 
+The codes for these sites have been defined in [CP 1406](ftp://medical.nema.org/medical/dicom/cp/cp1406_01_tumorsites.pdf)
+
 * Oral Cavity
 * Nasopharynx
 * Maxillary Sinus
