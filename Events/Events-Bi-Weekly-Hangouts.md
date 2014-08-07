@@ -2,6 +2,11 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2014
 
+### August 7
+**Agenda**
+* Discussion of how to handle software provenance in DICOM
+** see earlier notes https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR
+
 ### July 14
 * Updates from BWH
  * Andrey is working with Michael's API on SEG support
