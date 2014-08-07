@@ -44,8 +44,9 @@ Information currently recorded in TID 1004 Device observer identifying attribute
   * reference to experiment protocol under which the data was generated (if applicable)
 
 #### References and related materials
-* [Introduction to NI-DM (slides)](http://slideviewer.herokuapp.com/url/raw.github.com/ni-/notebooks/master/NIDMIntro.ipynb)
 * [PROV Model primer](http://www.w3.org/TR/2013/NOTE-prov-primer-20130430/)
 * [W3C Provenance incubator wiki](http://www.w3.org/2005/Incubator/prov/wiki/W3C_Provenance_Incubator_Group_Wiki)
 * [Provenance tracking in nipype based on PROV data model](https://github.com/nipy/nipype/blob/master/doc/devel/provenance.rst):
  * https://github.com/nipy/nipype/blob/master/nipype/interfaces/base.py#L947-L970
+* [NI-DM](http://nidm.nidash.org/)
+ * [Introduction to NI-DM (slides)](http://slideviewer.herokuapp.com/url/raw.github.com/ni-/notebooks/master/NIDMIntro.ipynb)
