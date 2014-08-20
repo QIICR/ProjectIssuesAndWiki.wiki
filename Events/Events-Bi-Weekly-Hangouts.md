@@ -2,6 +2,19 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2014
 
+### August 21
+**Agenda**
+* BWH updates
+ * Slicer slice annotations demo
+ * Segmentation converter update
+* Iowa & BWH joint work
+ * use case progress (DICOM RWV and SUV plugins, SR generation)
+  * https://github.com/QIICR/Iowa2DICOM/tree/master/SingleTimepoint
+  * https://github.com/ejulrich/Slicer-DICOMPETSUVPlugin
+  * https://github.com/ejulrich/Slicer-DICOMRWVMPlugin
+  * https://github.com/QIICR/Slicer-SUVFactorCalculator
+
+
 ### August 7
 **Agenda**
 * Discussion of how to handle software provenance in DICOM
