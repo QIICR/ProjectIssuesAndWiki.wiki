@@ -4,6 +4,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ### August 21
 **Agenda**
+* Administrative updates for 2nd year
 * BWH updates
  * Slicer slice annotations demo
  * Segmentation converter update
