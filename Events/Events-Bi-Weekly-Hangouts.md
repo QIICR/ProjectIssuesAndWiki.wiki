@@ -7,7 +7,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 * BWH updates
  * Slicer slice annotations demo
  * Segmentation converter update
-* Iowa & BWH joint work
+* Iowa & BWH joint work update
  * use case progress (DICOM RWV and SUV plugins, SR generation)
   * https://github.com/QIICR/Iowa2DICOM/tree/master/SingleTimepoint
   * https://github.com/ejulrich/Slicer-DICOMPETSUVPlugin
