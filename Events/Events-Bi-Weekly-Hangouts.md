@@ -7,7 +7,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 * Administrative updates for 2nd year
 * BWH updates
  * Slicer slice annotations demo
- * Segmentation converter update
+ * Segmentation converter update: [writer](https://github.com/QIICR/Iowa2DICOM/blob/master/ConvertSegmentations/EncodeSEG.cxx) and [reader](https://github.com/QIICR/Iowa2DICOM/blob/master/ConvertSegmentations/SEG2NRRD.cxx) work in progress
 * Iowa & BWH joint work update
  * use case progress (DICOM RWV and SUV plugins, SR generation)
   * https://github.com/QIICR/Iowa2DICOM/tree/master/SingleTimepoint
