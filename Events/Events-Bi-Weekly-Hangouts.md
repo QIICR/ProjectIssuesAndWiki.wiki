@@ -3,6 +3,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ## 2014
 
 ### August 21
+
+Attended: Andrey, Michael, Jayashree, Karl, Steve, Reinhard, Christian
+
 **Agenda**
 * Administrative updates for 2nd year
 * BWH updates
@@ -15,6 +18,10 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
   * https://github.com/ejulrich/Slicer-DICOMRWVMPlugin
   * https://github.com/QIICR/Slicer-SUVFactorCalculator
 
+**Notes**
+* David: add units to the DataProbe
+* David: SEG support requirements documents for ClearCanvas: http://slicer.kitware.com/midas3/folder/2352
+* Steve: can use QIICR generated objects to test capabilities of syngo.via
 
 ### August 7
 **Agenda**
