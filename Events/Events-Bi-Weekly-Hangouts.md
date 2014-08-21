@@ -22,6 +22,8 @@ Attended: Andrey, Michael, Jayashree, Karl, Steve, Reinhard, Christian
 * David: add units to the DataProbe
 * David: SEG support requirements documents for ClearCanvas: http://slicer.kitware.com/midas3/folder/2352
 * Steve: can use QIICR generated objects to test capabilities of syngo.via
+* Reinhard: handling dependencies on GPL libraries; Steve: cannot package these with Slicer, would need to ask user to download them separately
+* David: feedback on the perfusion CP is due Sept 8! [CP 1391 Addition of Quantity Descriptors for Perfusion and Tracer Kinetic Modelling - Work](http://www.dclunie.com/dicom-status/status.html#CP1391)
 
 ### August 7
 **Agenda**
