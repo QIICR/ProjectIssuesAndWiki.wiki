@@ -46,7 +46,15 @@
 * Allow selection of subset of directories for dicom import
  * http://na-mic.org/Mantis/view.php?id=2014
 
-### 2D Slice Corner Annotations
+### Slice annotations
+
+This functionality has been integrated in Slicer, see https://github.com/Slicer/Slicer/pull/170 and https://github.com/Slicer/Slicer/pull/173. Remaining issues to be resolved:
+* enabling annotations per individual slice, move control to slice view popup
+* control of individual annotations visibility using parameter node
+* integrate PV color bar capabilities with VTK color bar
+
+Earlier notes:
+
 Slicer issue: http://www.na-mic.org/Bug/view.php?id=1256
 
 Ideas considered:
@@ -67,12 +75,12 @@ Next steps and considerations:
 * allow modality plugins to define what content should be shown?
 * store annotations per corner in node attribute?
 
-### Color Bar
+#### Color Bar
 Earlier developments by the SlicerRT team: http://www.na-mic.org/Bug/view.php?id=1918
 
 Wait until VTK 6 is integrated with Slicer and revisit.
 
-### Scale Bar
+#### Scale Bar
 TODO: Look at how paintbrush size in mm is chosen in Editor PaintEffect, use the same approach to draw the scale bar.
 
 ### CTK wizard widget
