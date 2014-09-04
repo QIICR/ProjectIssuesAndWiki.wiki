@@ -2,6 +2,28 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2014
 
+### September 4
+
+Attended: Steve, Ron, David, Reinhard, Andrey, Yanming, Michael
+
+**Notes**
+* Iowa use case conversion
+** DCMTK API: converter round trip is working for Iowa use case, but not for SPL atlas dataset; Andrey thinks he knows what needs to be done! Michael provided the next update, the remaining issue of incorrect assignment of IPO group should be fixed
+** interoperability and testing of Iowa use case datasets: few products will be able to consume those; will look at ePAD and AIM ClearCanvas interoperability; will consider a connectathon for the next RSNA (can also try this RSNA, since both Daniel and Pat will likely be there)
+** David provided test datasets that were used in the ClearCanvas project: http://slicer.kitware.com/midas3/folder/2371
+** Steve will be working on some Siemens syngo.via interoperability aspects as part of the Siemens project at BWH; Steve shared Siemens project preliminary report with the group
+* DCMTK plans for the next year
+** Need to prioritize tasks: Andrey will follow up with Michael and all
+** Michael will suggest higher level API for DCMTK to handle segments/stacks etc, Andrey will try to help with the implementation
+* Iowa comments
+** max flow (?) optimizer is GPL; there seems to be an alternative in Boost, or can implement one from scratch (perhaps not as fast)
+** how to test? Slicer provides automated testing, there are many examples; can investigate those at the Winter project week and Iowa visit in November
+* BWH updates
+** demo of slice DICOM/corner/color bar annotations; David suggested providing higher level API for extracting DICOM information relevant for annotation display (Andrey will need to clarify a bit better)
+* Yanming MGH updates
+** Yanming is planning to work on DRAMMS integration with Slicer in September
+** Yanming will look into registration for prostate DWI distortion correction using DRAMMS
+
 ### August 21
 
 Attended: Andrey, Michael, Jayashree, Karl, Steve, Reinhard, Christian, David
