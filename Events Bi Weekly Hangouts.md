@@ -1,0 +1,388 @@
+_Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:00 Eastern time_
+
+## 2014
+
+### August 21
+
+Attended: Andrey, Michael, Jayashree, Karl, Steve, Reinhard, Christian, David
+
+**Agenda**
+* Administrative updates for 2nd year
+* BWH updates
+ * Slicer annotations: [pull request](https://github.com/Slicer/Slicer/pull/170), demo postponed due to general Slicer issues on Mac
+ * Segmentation converter update: [writer](https://github.com/QIICR/Iowa2DICOM/blob/master/ConvertSegmentations/EncodeSEG.cxx) and [reader](https://github.com/QIICR/Iowa2DICOM/blob/master/ConvertSegmentations/SEG2NRRD.cxx) work in progress
+* Iowa & BWH joint work update
+ * use case progress (DICOM RWV and SUV plugins, SR generation)
+  * https://github.com/QIICR/Iowa2DICOM/tree/master/SingleTimepoint
+  * https://github.com/ejulrich/Slicer-DICOMPETSUVPlugin
+  * https://github.com/ejulrich/Slicer-DICOMRWVMPlugin
+  * https://github.com/QIICR/Slicer-SUVFactorCalculator
+
+**Notes**
+* David: add units to the DataProbe
+* David: SEG support requirements documents for ClearCanvas: http://slicer.kitware.com/midas3/folder/2352
+* Steve: can use QIICR generated objects to test capabilities of syngo.via
+* Reinhard: handling dependencies on GPL libraries; Steve: cannot package these with Slicer, would need to ask user to download them separately
+* David: feedback on the perfusion CP is due Sept 8! [CP 1391 Addition of Quantity Descriptors for Perfusion and Tracer Kinetic Modelling - Work](http://www.dclunie.com/dicom-status/status.html#CP1391)
+
+### August 7
+**Agenda**
+* Discussion of how to handle software provenance in DICOM
+ * see earlier notes https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR
+
+### July 14
+* Updates from BWH
+ * Andrey is working with Michael's API on SEG support
+ * Alireza is finishing Slicer infrastructure projects (corner annotations, color bar, slice orientation)
+ * DCE bolus arrival time estimation project
+ * TODO: arrange for time with Ethan to hand over Iowa SR conversion code
+* DCMTK FG/SEG API
+ * clarify API/plans for initialization of per-frame functional groups, dimension organization, derivation image/referenced series sequences
+ * discuss timeline/plans for merging with the DCMTK trunk and integration with Slicer
+
+Attended: Andrey, Ron, Steve, Michael, David, Yangming, Karl
+
+**Notes**
+* DCMTK SEG/FG API
+ * multi-frame bit-packing: padding should be taken care of at DCMTK level
+ * encoding SoftwareVersions (0018,1020): multivalue, but David suggests many tools do not use multivalue to improve compatibility; no convention how versions/repo should be encoded; decided to dedicate next QIICR hangout to this topic (also related link from Ron: http://www.w3.org/2005/Incubator/prov/wiki/W3C_Provenance_Incubator_Group_Wiki)
+ * Michael estimates finishing the code and integration with DCMTK trunk by end of August
+ * once API/examples are ready, we should make them visible to engage other communities; discussed neuro community efforts on JSON extensions (?) of NIFTI (relevant links: http://nipy.org/nibabel/,
+http://nipy.org/nibabel/dicom/dicom.html#dicom)
+* Integration of annotations with Slicer
+ * would like to have it in the release (target end of July), but will depend on the level of maturity of code, will discuss with Alireza
+* Steve: integration of external/research applications with clinical systems (Centricity)
+ * relevant documents from IHE: http://wiki.ihe.net/index.php?title=Invoke_Image_Display,
+http://en.wikipedia.org/wiki/Invoke_Image_Display
+* MGH update (Yangming)
+ * joint estimation of DCE and motion correction work in progress; will be available in Slicer
+ * DRAMMS integration with Slicer is underway; Yanming is working to substitute FSL registration with Slicer BRAINSFit this and next week, once this is done will coordinate next steps with Steve to have the tool available as an extension
+* Need feedback from Jayashree re CPs covering the DCE and DSC use cases
+
+### July 10
+* Follow up on [NA-MIC Summer Project Week](http://www.na-mic.org/Wiki/index.php/2014_Summer_Project_Week)
+* Discussion of Siemens syngo.via collaboration with BWH and interface to QIICR (interoperability of SR and other objects)
+* Update on SR and SEG progress in DCMTK (the work of Michael and Jörg)
+* Site updates
+
+#### Notes: Steve, Reinhardt, David, Michael, Ron
+* Suggestions from David and Reinhardt on the syngo evaluation (consulting time on syngo is covered by Siemens budget to BWH not by QIICR)
+ * David suggested using [QIBA DRO](http://depts.washington.edu/petctdro/) for MM Oncology experiments
+ * Reinhardt provided data for physical phantom scanned at Iowa on Siemens
+ * David suggests taking care to avoid cross-talk when doing test-retest since syngo sometimes fails to forget some things
+* Michael reported on SR and SEG work he and Jörg are doing
+ * David says there is not (yet) a standard for SR XML, but he has a work item for that and for SR JSON
+* Discussed goal for vtkMRMLSegmentationNode in Slicer
+* Discussed next generation RT standard that will move more toward seg-like planning
+* Iowa progress report
+ * Working through custom SUV calculations
+ * Working on Slicer extensions (work on CLI and Editor Effect undo/redo...)
+ * Need to make SEG objects and will study from [work by Jayashree and Andrey from project week](http://www.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_DICOM_SEG_conversion_to_support_archival_of_QIN_Grand_challenges_results)
+
+### June 9
+* progress reporting documents back to Rachana due tomorrow
+* moving phone call to Thursday 10am Eastern - confirm
+* [MGH use case diagram](http://goo.gl/HoKNMI)
+* decoupling of structure color and structure code
+
+### May 12, 2014
+#### Agenda
+* Discuss software tool provenance in DICOM (followup on [earlier discussion](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR))
+* [Boston NA-MIC project week, June 23-27](http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week)
+* Present results from [CTK Hackfest](http://www.commontk.org/index.php/CTK-Hackfest-May-2014)
+ * Slicer/CTK DICOM module improvements by Alireza
+ * [dcmjs.org](http://dcmjs.org) by Steve and Jc is emscripten used to compile standard dcmtk into javascript
+
+Attended: Andrey, Ron, Steve, David, John, Karl, Alireza, Michael, Jayashree, Reinhard
+#### Minutes
+* DICOM provenance
+ * David will work on developing template for capturing information about the reader observer
+ * Steve and Andrey will review and generalize the software provenance information to not be Slicer-specific, then will iterate with David, and coordinate with WG23
+ * David suggested to add information about taxonomy of the analysis tool
+ * Provenance needs are present for the Iowa use case: multiple versions of software are used, multiple ROIs created using different software tools are encoded in the same SR, multiples readers
+ * PROV model from W3C pointed by Karl: http://www.w3.org/TR/prov-dm/
+* Project week: Ethan (Iowa) and John (MGH) will participate; Jayashree and Yangming may join; Reinhard may join
+* dcmjs: Steve demoed the functionality on his Android phone! Plans to implement a client-side JS anonymization tool are considered by CTK community
+ * related project pointed by David: https://github.com/chafey/dicomParser
+
+### April 28, 2014
+#### Agenda
+Attended: Ron, Andrey, Steve, Karl, Jayashree, David, John, Alireza
+* Slicer DICOM Module presentation: current status and ongoing improvements work (Alireza)
+
+### April 14, 2014
+#### Agenda
+Attended: Ron, Andrey, Steve, Michael, Reinhard, John, Karl, Jayashree
+
+* Courtesy request from Ron: please try to use your camera while on the call!
+* MGH updates
+* Iowa updates
+ * [Iowa use case workflow (single time point)](http://goo.gl/357Pjq)
+* BWH updates
+ * SUV RWVM output should be completed, git hash provenance added
+ * terminology for [Quantitative Indices](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension): check status with David and Reinhard
+ * updates on Slicer infrastructure projects (Alireza) -- postponed
+
+#### Minutes
+* MGH updates:
+ * issues related to converting intensity signal to concentration in DRO is resolved
+ * poor Ktrans/ve fitted values for certain combination of parameters in DRO - resolved (?? confirm with Jayashree)
+ * John confirmed the scale (peak) of the pAIF is not adjusted - should we consider doing this?
+ * comparison done only qualitatively, internal code does not produce the quality of fit maps
+ * next steps: implementation of the debugging features (see [PkModeling issue #3](https://github.com/QIICR/PkModeling/issues/3)), quantitative comparison with the internal tools
+* Iowa updates:
+ * discussed the use case workflow diagram
+ * next steps: confirm the quantitative indices terminology and template with David before implementing
+* BWH updates:
+ * John's pAIF tested on prostate dataset - poor fit voxels observed, further investigation needed
+ * infrastructure projects discussion
+ * will review Slicer DICOM module and related issues next meeting
+ * next steps: debugging PkModeling, discuss with David next steps re SR template and SUV quantitative indices
+
+### March 31, 2014
+#### Agenda
+* Iowa updates
+* BWH updates
+* MGH updates
+* Michael/DCMTK updates
+* Discussion: Steve report from Germany
+
+### March 17, 2014
+#### Agenda
+* BWH updates
+* MGH updates
+* Discussion: Slicer/QIICR presentation at QIN face to face meeting
+
+#### Minutes
+Attended: Andrey, Ron, David, John, Karl
+* BWH updates
+ * TID 1411 code updated to address feedback from David and Joerg
+ * RWVM code added to Iowa SUV calculation tool 
+ * DICOM CPs under development: discussed with Siemens, iCAD
+* MGH updates
+ * John is working on the debugging and validation of the population AIF
+
+* Action items:
+ * John/MGH
+  * add the summary of the population AIF (citation, parameters) to the wiki
+  * describe the process that was used for validation
+ * Andrey
+  * follow up with Ethan/Reinhard about the correctness of the SUV factors
+  * test John population AIF implementation on prostate DCE MRI data
+
+### March 3, 2014
+#### Agenda
+* MGH updates
+* Iowa updates
+* BWH updates
+* Discussion: DCMTK and automated generation of SR template code
+* Discussion: Parametric maps in DICOM - timing and some of the issues
+
+#### Minutes
+Attended: Andrey, Ron, David, Steve, Michael, Jayashree, John, Karl, Reinhard, Ethan
+* MGH updates
+ * Parker population AIF implementation in PkModeling: work in progress, expect completion including validation within the next 1-2 weeks (https://github.com/QIICR/PkModeling)
+ * specifics regarding the implementation strategy for the DCE processing components at MGH will be discussed upon completion of AIF implementation; Ron suggested to keep the scope limited to address the use case of QIICR, not answer all research questions
+* Iowa
+ * SUV factor calculation: initial version done by Ethan (https://github.com/QIICR/Slicer-SUVFactorCalculator)
+ * serialization as RWV next (Andrey will work on this initially, will report at next call and coordinate with Ethan as necessary)
+ * David noted that the current RWV IE does not describe the quantity being measured directly, only the units (the quantity measured can be "sneaked in", but this may be sub-optimal); we may need to fix this in the future
+ * discussed the level of detail needed to record in the process of image annotation; Reinhard will discuss the appropriate level of detail with the U01 team
+* BWH
+ * [code](https://github.com/fedorov/SR-sandbox) to save a measurement as SR following TID1411 (modified to be a root template) is re-factored, coordinated with David, Michael and Jörg Riesmeier (DCMTK)
+ * TCIABrowser updated to support downloads in the background
+* DCMTK automated code generation from XML of SR templates
+ * Michael: Jan Schlamelcher will finish the thesis in about 4 weeks, will present a summary to QIICR group
+ * code most likely will be published in public domain (pending confirmation with OFFIS); plans for integration with DCMTK are not certain, it may be a standalone tool
+* Parametric maps supplement: work in progress, initiated by David
+ * discussed the issue of encoding "what is being measured" explicitly in addition to the units of the entity being measured - agreed this is probably necessary
+ * this supplement as well as the correction proposal for TID1411 are very likely interesting in the scope of work for BWH-Siemens collaboration; Andrey will communicate relevant documents to the Siemens collaborators in preparation to the meeting on Wed; David will try to join remotely
+
+### Feb 17, 2014
+#### Agenda
+* TCIABrowser http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/TCIABrowser
+ * status update and next steps
+ * conversion of AIM into DICOM SR (see [[discussion on comp.protocols.dicom|https://groups.google.com/forum/#!topic/comp.protocols.dicom/4_6T_STxMAk]]) - not discussed
+
+#### Minutes
+* Attended: Ron, Andrey, Steve, Michael, David, Reinhard, Ethan
+* TCIABrowser
+ * David: compare performance of the Java application vs REST API
+* Iowa use case
+ * discussed the PET -> RWVM path, separate call w/ Iowa team to follow
+* SR experiments
+ * David identified issues: wrong nesting level, need to keep information about the human observer (should probably be propagated from SEG)
+ * correction proposals: will work on this once Iowa use case is formalized and we proceed with the SRs
+ * provenance record for device observer: need to extend the level of detail currently captured in DICOM SR [this page](https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Software-provenance-for-SR)
+
+### Feb 3, 2014
+#### Agenda/minutes
+* Items not discussed in the previous call
+ * NCIP Hub updates 
+ * concerns related to longevity of the government-funded infrastructure, federal compliance such as 508k (?) have been raised
+ * it was decided to keep the usage of NCIP Hub at the level of experimentation, at least for now
+* Iowa project and related infrastructure issues
+ * scripted module that wraps CLI quantitative index calculation has been developed (Ethan); source code on QIICR github page
+ * DICOM PET conversion ideas: conversion into SUV on import? generation of RWV mapping objects? (how to handle those in Slicer?)
+   * see Digital Reference Object (http://depts.washington.edu/petctdro/)
+   * see also QIBA wiki re. SUV calculation (http://qibawiki.rsna.org/index.php?title=Standardized_Uptake_Value_%28SUV%29)
+ * RWV-related question to David: MRI Units for RWV not present in the standard?
+   * need Rescale Type and codes for RWV output
+    * for DCE-MRI, need units for concentration, T1 or R1 (time or 1/time), etc.
+ * right now we only have DICOM plugins that interpret the data on load; does it make sense to have "DICOM import plugins", which would generate enhanced storage, RWV mapping objects, for recognized modalities?
+ * Implementation strategy: 
+  * consider single time point, do SUV conversion in a standalone module producing one (or several) RWV objects, add handling of RWV objects as DICOM plugins in Slicer, store the result in a scalar volume; keep reference to RWV UID, explore what other improvements to scalar volume are needed; reference RWV from SR
+* Updates on SR TID 1411 (ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
+ * Example of encoding of mean over SEG-defined ROI [[on Midas|http://slicer.kitware.com/midas3/item/128215]], created using DCMTK SR
+ * how to report measurements that are based on RVW-modified values?
+ * correction proposals for TID 1411: fix relationships, root template
+   * also probably need to add specific reference to RWV from SR template
+ * measurement types, anatomical structures, equations for PET-related calculations: check for overlap with existing context groups, create new as need, based on Iowa requirements, see [[Iowa project page|https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension]]
+   * consider multiple single lesions plus total
+    * future work: across time, including splits and merges
+ * next steps
+* For information/discussion: Brad Erikson and Dan Blezek of Mayo have released a research PACS called Notion under a BSD license.
+ * Written in Java, it uses DCM4CHE and CTP and has a REST API to support a Single Page Application javascript web-based interface.
+ * NITRIC: http://www.nitrc.org/projects/notion/
+ * GitHub: https://github.com/dblezek/Notion
+
+#### Minutes/Notes
+* NCIP Hub
+ * concerns related to longevity of the government-funded infrastructure, federal compliance such as 508k (?) have been raised
+ * it was decided to keep the usage of NCIP Hub at the level of experimentation, at least for now
+* Iowa use case
+ * agreed upon strategy: consider single time point use case, do SUV conversion in a standalone module producing one (or several) RWV objects, add handling of RWV objects as DICOM plugins in Slicer, store the result in a scalar volume; keep reference to RWV UID, explore what other improvements to scalar volume are needed
+ * 
+
+### Jan 20, 2014
+#### Agenda
+* Updates from the project week
+ * DCMTK/CMake fixes: discuss timeline for integration into DCMTK trunk
+ * Enhanced vs Legacy converted enhanced: proposed approach: convert into "true" enhanced when possible (for example, heuristics for DCE), legacy enhanced as a fallback? - discuss
+ * [[TCIA Browser|http://wiki.na-mic.org/Wiki/index.php/2014_Project_Week:TCIA_Browser_Extension_in_Slicer]]: plan to release as Slicer extension this week
+ * [[Quantitative index computation|http://wiki.na-mic.org/Wiki/index.php/2014_Project_Week:Quantitative_Index_Computation]] module from Iowa: discuss in relation to Label statistics module, image modalities concept in Slicer (also relevant for PK modeling support)
+* Fixes to SEG support in Slicer: need help with warnings, see here http://slicer.kitware.com/midas3/folder/2033; coordinate with Michael
+* Implementation of TID1411 using dcmsr in progress; question to David re Source Image for Segmentation - mandatory in template, but Derivation image sequence is not mandatory in SEG?
+* DICOM docbook reference initial experience, future plans
+* NCIP Hub updates, http://nciphub.org/groups/qiicr
+
+#### Minutes
+* Attended: Andrey, Ron, Steve, Jayashree, David, Reinhard
+* Multiframe: agreed it is reasonable to create "true" enhanced objects even if they are not technically accurate because they have the desired encoding of attributes like diffusion gradient direction which is more likely to make them compatible with other tools.  We may need to fall back to legacy in other cases. Advantages of legacy enhanced objects vs non-multiframe objects: single instance, can be archived to PACS, improved organization of attributes.
+* Iowa QI module: need access to DICOM database, not possible from CLI; it was not immediately clear there is a consensus that Slicer internal data model should be improved to represent at least some of the DICOM information (such as modality) directly.
+* Some of the other issues discussed:
+ * SR template builder, browser of terminology vocabularies (eg http://bioportal.bioontology.org/)
+ * all OK with switching to every other week for the bi-weekly call
+
+
+
+#### Action items:
+* Steve: follow up with TCIA folks (Justin) re WADO/QIDO rest API to TCIA -- DONE
+* Andrey
+ * w/ Alireza demo TCIABrowser to Justin and John, discuss limitations of REST interface
+ * w/ Reinhard discuss next steps for QI calculation extension and related issues
+ * send TID1411 SR object to David when ready
+* David: review seg object produced by Slicer re warnings -- DONE
+* Jayashree: send to David cc Andrey the requirements and AIM templates used by the MGH project
+* Steve: mark DICOMSearch demo as containing a draft version of the standard -- DONE
+* Steve: add David and Andrey to DICOMSearch and DICOMStandard github projects -- DONE
+
+## 2013
+
+### Dec 16, 2013
+#### Agenda
+* Go over action items from the last call
+* Group update from RSNA QIICR meeting discussions (if necessary)
+* Group update from NCIP PI monthly call: discuss NCIP Hub as a possible platform for hosting project activities (http://nciphub.org, https://nciphub.org/projects/slicer)
+* NA-MIC SLC QIICR projects review
+* Near-term DICOM infrastructure projects:
+ * enhanced DICOM storage objects (multiframe) for 3d and 4d (DCE MRI). Preliminary work by Alireza here: https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Multiframe-DICOM-for-data-exchange
+ * pilot evaluation of SR TID1411 to support communication of segmentation ROI derived measurements (DICOM CP 1112 ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf)
+ * improved support for SEG: multiple labels, remove dependency on the original series, improve command line conversion
+
+#### Minutes
+* Attended: Andrey, Steve, David, Jayashree, Reinhard, John, Karl
+* Multi-frame support
+ * Link to IHE Diffusi on Profile: http://wiki.ihe.net/index.php?title=MR_Diffusion_Imaging
+ * Link to IHE Perfusion Profile: http://wiki.ihe.net/index.php?title=CT/MR_Perfusion_Imaging
+ * Proposed changes to IHE Perfusion Profile (affects organization 3D/4D, currently out for ballot, will be adopted): https://groups.google.com/group/ihe-rad-tech/attach/d47c347a0b5c5b7c/CP-RAD-221-PC.zip?part=8
+
+ * RSNA QIBA-RIC Data Warehouse (yet another place to store/share images): MIDAS-based warehouse: http://50.57.51.183/midas/ background: http://qibawiki.rsna.org/index.php?title=QIBA/RIC_ctte
+
+ * more sample enhanced MF objects - new Toshiba CT brain perfusion (not 100% DICOM compliant, but pretty close, has each time slice in separate instance/file i.e., set of 3D objects rather than 1 4D object) - ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG21/Toshiba/Toshiba_EnhancedCT_PerfusionBrain.tar.bz2
+
+* Discussed support of floating point in DICOM, David has specific ideas, will reactivate the discussion towards implementation
+
+* NCIP Hub
+ * Demo by Jayashree
+ * no objections for trying out for QIICR project
+
+#### Action items
+* Andrey and Jayashree to schedule a project week planning call after Dec 18
+* Andrey will email Jerry Li re our intent to try out NCIP hub
+* Multiframe sample data: Reinhard has phantom PET dataset, will look into sharing it after returning from vacation; Jayashree has some MF data from a multi-site trial, will look into sharing
+* David suggested a phone call to discuss specifics about using pixelmed tools for MF conversion; Andrey will get in touch after compiling and getting started with it
+* Reinhard: Iowa project page on the NA-MIC wiki (not discussed at the call)
+* Andrey: BWH project page(s) on the NA-MIC wiki (not discussed at the call)
+
+### Nov 18, 2013: Hangout 2
+* Go over action items from last call
+* Discuss ideas for site-specific DBP implementation/use case work
+* Discuss general use case template structure, with David's Clinical trial results template ([[pdf|http://slicer.kitware.com/midas3/download/item/123767/ClinicalTrialResults_20111123_QIBA.pdf]] and [[doc|http://slicer.kitware.com/midas3/download/item/123768/ClinicalTrialResults_20111123_QIBA.doc]]) as a starting point. Abbreviated version/notes compiled by @fedorov are [[here|https://docs.google.com/document/d/11HzN_nCgtU-EgvAiOD8A2gujjW50Npt7NegydrzE1MY/edit?usp=sharing]]
+
+#### Questions:
+* The DICOM-2013-03-19 Minutes document topic 9 refers to XML encoded versions of Parts 3 and 16.  Where are those files posted?
+* Does an XML or other computable version of the tables in ClinicalTrialsResults_20111123_QIBA exist?
+* Are SR Templates expressible as [[XML Schemas|http://www.w3.org/XML/Schema]] or [[Schematron|http://en.wikipedia.org/wiki/Schematron]]?
+
+#### Minutes
+* Attended: Andrey, Ron, Steve, Karl, Reinhard, John, Michael
+* discussed MGH sample datasets: Karl will coordinate with Jayashree to identify a suitable dataset, and will update the group at the next meeting
+* reviewed proposed deliverables from each DBP in sharing methods and data:
+ * MGH
+  * Tools: some of the possible projects considered (all related to PK processing) are listed [[at the MGH DBP page|https://github.com/QIICR/ProjectIssuesAndWiki/wiki/MGH-DBP]]. Need to have a better understanding of the dependencies, implementation platform, to pick the method to be transitioned. Steve suggested registration toolkit (DRAMMS) from Yangming Ou can also be a nice deliverable, considering it can be cleaned from the dependencies, and Yanming will be working with Jayashree.
+  * Data: to be finalized depending on the dataset selected for sharing.
+ * Iowa
+  * Tools: a module for computing various SUV-based metrics. Some of these can be computationally intensive, depending on the ROI size. Related classes in ITK: [[itkLabelStatisticsImageFilter|http://www.itk.org/Doxygen42/html/classitk_1_1LabelStatisticsImageFilter.html]] and [[itkLabelGeometryImageFilter|http://www.itk.org/Doxygen42/html/classitk_1_1LabelGeometryImageFilter.html]]. Need better idea how various metrics can be exchanged between CLI and Slicer, or implemented in a scripted module. [[Label statistics|http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/LabelStatistics]] module in Slicer. SUV calculation CLI from Markus [[here|https://github.com/mvantol/PETSUVImageMaker]]
+  * Data: Image data shared in QIN-HEADNECK collection. Metadata exchange can augment these imaging datasets 
+with the segmentation results and the quantitative indices calculated from those segmentations. Also related DICOM templates defined in DICOM CP 1112 ftp://medical.nema.org/medical/dicom/final/cp1112_ft.pdf. 
+ * BWH
+  * Tools: interactive module to assist user in applying [[PkModeling|http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/PkModeling]] extension (guide through the parameter selection steps, define ROIs, calculate summary statistics based on ROIs).
+  * Data: augment the QIN-PROSTATE collection with the structured reports that will include ROI segmentations and computed indices.
+* Steve and Michael discussed XML versions of the DICOM spec and concluded that any existing files we know of are old and out of date with the spec.
+* Reviewed the possibility of using XML-Schema and Michael reported that Jorg has explored this and says that it is insufficiently expressive to handle SR templates, but that Schematron might work.  Further investigation is required to know for sure.  JSON-Schema should also be investigated.
+
+#### Action items
+* @fedorov will arrange for one-on-one calls with Iowa and MGH
+* MGH to discuss and finalize the dataset to share and submit request to TCIA. Include more details (implementation language/platform, dependencies on proprietary libraries) for the tools considered for sharing.
+* Iowa and MGH to join one of the planning calls for project week in Salt Lake City (@fedorov will send TCON access information). Please let @fedorov know the meeting you are planning to join.
+* All: review the Clinical trial results structured reporting document discussed at the hangout and comment on what you think is relevant and what is missing.
+
+### Nov 4, 2013: Hangout 1
+#### Agenda
+* all team members to review the kick-off meeting materials and the standing issues and be ready to discuss the deadlines
+* establish tentative deliverables for year 1 for all participants
+* review the structure of the wiki
+
+Proposed 1st year deliverables:
+
+1. Site-specific workflow development: (1) in collaboration with the clinical user, develop a mock design of the workflow as it should be implemented in Slicer; (2) document describing the organization of the data produced by the workflow/analysis pipeline to drive the structured report development.
+
+2. Identify a small data exchange use case (a subset of the data captured: a segmentation, parametric map, QA support) and implement a DICOM compliant solution in 3D Slicer to support it.
+
+3. Identify an analysis component of the workflow and contribute as an extension to 3D Slicer.
+
+#### Results
+* 1st year deliverables agreed upon
+ * mock design: each DBP develops independently, review initial designs at SLC project week (Jan 6-11 2014)?
+ * data organization document: @fedorov to work on the initial outline, will review at the next call
+ * data exchange use case: will need support in Slicer/DCMTK; @michaelonken will need to know the details of the use case to estimate the work, DICOM Segmentation object support in DCMTK will definitely be needed
+ * will update industry contacts as development progresses to stimulate support in commercial tools
+* Data sharing
+ * ideally, would prefer to share data using TCIA as it undergoes rigorous curation procedure
+ * can use [[XNAT Central|http://central.xnat.org]] for reduced delays in sharing data (easier submission process, no fees, Slicer interface is available)
+
+#### Action items
+* BWH, MGH and Iowa: populate DBP wiki pages with initial content (follow BWH outline); prepare specific ideas about data exchange use case and processing step use case
+* @fedorov: prepare high-level outline for DBP use case description document; setup mailing list; fix links to the presentations on the kickoff event page; try to clarify the details about TCIA paid storage services; coordinate with Tina Kapur a QIICR dedicated phone call for SLC planning
+* @pieper: work on integrating DICOM header viewer into CTK/Slicer at CTK Hackfest in London
