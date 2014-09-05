@@ -47,3 +47,4 @@ Learning git:
 * [[Encoding of Oncology Clinical Trial Read Results in DICOM SR (QIBA VolCT, contributed by David Clunie)|http://qibawiki.rsna.org/index.php?title=Image:ClinicalTrialResults_20111123_QIBA.doc]]
 * [[De-identification knowledge base @ TCIA wiki|https://wiki.cancerimagingarchive.net/display/Public/De-identification+Knowledge+Base]]
 * [[TCIA lookup service for DICOM private elements (very comprehensive)|https://queries.cancerimagingarchive.net/PrivateElementKnowledgeBase/faces/index.xhtml]]
+* DICOM REG support in ITK (WIP): https://github.com/KitwareMedical/ITKIOTransformDCMTK, https://github.com/KitwareMedical/ITKIOTransformDCMTKDoc
