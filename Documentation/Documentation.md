@@ -11,6 +11,7 @@ Correction proposals:
 * [CP 1391 Addition of Quantity Descriptors for Perfusion and Tracer Kinetic Modelling - Ballot](http://www.dclunie.com/dicom-status/status.html#CP1391)
 * [CP 1392 Addition of Quantity Descriptors and Measurements for PET - Ballot](http://www.dclunie.com/dicom-status/status.html#CP1391)
 * [CP 1406 Add codes for tumor sites - Work](http://www.dclunie.com/dicom-status/status.html#CP1406)
+* [CP 1426 Correct condition in Pixel Measures, Plane Position and Orientation Functional Groups for Segmentation - Work](http://www.dclunie.com/dicom-status/status.html#CP1426)
 
 Supplements:
 * [Supp 172 Parametric Map Storage - Ballot](http://www.dclunie.com/dicom-status/status.html#Supplement172)
