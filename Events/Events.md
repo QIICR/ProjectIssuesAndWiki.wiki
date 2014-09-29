@@ -2,9 +2,18 @@
 * [[Bi-weekly project calls (via Google Hangouts)|Events-Bi-Weekly-Hangouts]]
 
 ## Upcoming events
+* October 17-18: [[Slicer/QIICR workshop in Iowa City, IA|http://wiki.na-mic.org/Wiki/index.php/Iowa2014]]
+* November: QIICR informal meeting at RSNA'2014 (date TBD)
 
 ## Past events
 ### 2014
+* June 23-27: [[NA-MIC Project week|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week]], Boston, MA. QIICR projects:
+ * [[DICOM RWVM support|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_RWV_mapping_support]]
+ * [[Formatting of DICOM derived data|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_CLI_Derived_DICOM_Data]]
+ * [[DICOM SEG conversion for QIN grand challenges|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_DICOM_SEG_conversion_to_support_archival_of_QIN_Grand_challenges_results]]
+ * [[Color bar support in 3D Slicer slice views|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_ColorBar_support]]
+ * [[3D Slicer DICOM browser improvements|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_Slicer_DICOM]]
+* June 12: QIICR Year 1 progress [[presentation|http://slicer.kitware.com/midas3/download/item/150017/2014_Progress_report-ITCR-Fedorov-QIICR_Slicer.pdf]] at the ITCR Annual meeting, NCI, Rocville, MD
 * March 28: [[Slicer/QIICR presentation|http://slicer.kitware.com/midas3/download/item/133719/2014-QIN_F2F-Fedorov-QIICR_Slicer.pdf]] at the annual Face to face meeting of the Quantitative Imaging Network, NCI, Rockville, MD
 * Jan 6-10: [[2014 NA-MIC Winter Project Week, Salt Lake City|Events-2014-SLC-Project-Week]]
 
