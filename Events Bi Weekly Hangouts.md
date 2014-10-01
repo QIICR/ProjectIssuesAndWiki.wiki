@@ -1,6 +1,12 @@
 _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:00 Eastern time_
 
 ## 2014
+### October 2
+**Agenda**
+* Iowa workshop preparations
+ * event planning page http://wiki.na-mic.org/Wiki/index.php/Iowa2014
+ * registration form
+* QIN segmentation challenge data conversion: discussion of outstanding issues
 
 ### September 4
 
