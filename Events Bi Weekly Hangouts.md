@@ -7,6 +7,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
  * event planning page http://wiki.na-mic.org/Wiki/index.php/Iowa2014
  * registration form
 * QIN segmentation challenge data conversion: discussion of outstanding issues
+* Discuss sufficient data needed to recover volumetric information from segmentation images
+ * http://dclunie.blogspot.com/2013/10/how-thick-am-i-sad-story-of-lonely-slice.html
+ * [CP-1427](ftp://medical.nema.org/medical/dicom/cp/cp1427_01_3ddimensionequalspacing.pdf)
 
 ### September 4
 
