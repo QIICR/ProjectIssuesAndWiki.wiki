@@ -2,11 +2,30 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2014
 ### October 2
-**Agenda**
+
+Attended: Andrey, Ron, Jayashree, Reinhard, Ethan
+
+**Minutes**
 * Iowa workshop preparations
  * event planning page http://wiki.na-mic.org/Wiki/index.php/Iowa2014
  * registration form
+ * TODO: prepare a flyer
+ * QIICR part: support for DICOM/advanced DICOM objects
+ * Jayashree programmer may join
+ * email David to book the time for this event
+  * plan a hangout with Jayashree
+ * TODO: segmentation code in October
+ * Event OS: Linux
 * QIN segmentation challenge data conversion: discussion of outstanding issues
+ * updates to the script and GUI behavior
+ * tutorial on how to do the conversion for QIN
+ * need input from users
+ * different ways to save the same segmentation, which one?
+ * support in Matlab
+* DCE validation
+ * consider writing white (or non-white) validation paper, share validation results
+ * comparison with other packages - maybe
+ * Jayashree to update the group next hangout
 * Discuss sufficient data needed to recover volumetric information from segmentation images
  * http://dclunie.blogspot.com/2013/10/how-thick-am-i-sad-story-of-lonely-slice.html
  * [CP-1427](ftp://medical.nema.org/medical/dicom/cp/cp1427_01_3ddimensionequalspacing.pdf)
