@@ -1,6 +1,13 @@
 _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:00 Eastern time_
 
 ## 2014
+
+### October 16
+**Agenda**
+* Jayashree: summary of PkModeling evaluation
+* Iowa sample segmentation encoded using DCMTK: http://slicer.kitware.com/midas3/folder/2420: discuss segmentation encoding options: skip empty frames, crop bounding box, compression
+* Iowa Slicer event http://wiki.na-mic.org/Wiki/index.php/Iowa2014
+
 ### October 2
 
 Attended: Andrey, Ron, Jayashree, Reinhard, Ethan
