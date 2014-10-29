@@ -2,7 +2,14 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2014
 
+### October 30
+**Agenda**
+* Iowa: discuss status and progress of the SEG conversion process
+
 ### October 16
+
+Attended: Andrey, Steve, David, Reinhard, Michael, Jayashree
+
 **Agenda**
 * Jayashree: summary of PkModeling evaluation
 * Iowa sample segmentation encoded using DCMTK: http://slicer.kitware.com/midas3/folder/2420: discuss segmentation encoding options: skip empty frames, crop bounding box, compression
