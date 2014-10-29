@@ -5,6 +5,13 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ### October 30
 **Agenda**
 * Iowa: discuss status and progress of the SEG conversion process
+* Handling of geometric inconsistencies while converting segmentations; example:
+ * Iowa "cerebellum": 
+  space directions: (3.5379999999999998,0,0) (0,3.5379999999999998,0) (0,0,3.3750000000000004)
+  space origin: (-226.20900000000003,-426.16300000000001,-1554.9370000000004)
+ * Iowa "tumor":
+  space directions: (3.5378181934356694,0,0) (0,3.5378181934356694,0) (0,0,3.3750000000000013)
+  space origin: (-226.20890808105486,-426.16290283203136,-1554.9370117187507)
 
 ### October 16
 
