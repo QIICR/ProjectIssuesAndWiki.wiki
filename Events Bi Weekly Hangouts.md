@@ -8,7 +8,7 @@ Attended: Andrey, Steve, Ethan, Karl
 **Agenda**
 * Iowa: discuss status and progress of the SEG conversion process
  * Ethan compiled DCMTK seg branch, making progress
- * discussed the situation where SliceThickness is present and is not equal to the computed spacing (ePAD lung segmentation example: SliceThickness carried from CT, which is 1.25, but computed is 1mm); unresolved situation: frames encoding a segmentation are not consecutive (this may not be detectable, inter-frame distances can still be consistent), and SliceThickness is present -- no right answer what to do. Warn if SpacingBetweenSlices (Type 3) is not present, and ask the user what to pick? Example: differences in prescribed segmentation slice thickness are not obvious as erroneous, left 1.25mm, right 1mm.
+ * discussed the situation where SliceThickness is present and is not equal to the computed spacing (ePAD lung segmentation example: SliceThickness carried from CT, which is 1.25, but computed is 1mm); unresolved situation: frames encoding a segmentation are not consecutive (this may not be detectable, inter-frame distances can still be consistent), and SliceThickness is present -- no right answer what to do. Warn if SpacingBetweenSlices (Type 3) is not present, and ask the user what to pick? Example: differences in prescribed segmentation slice thickness are not obvious as erroneous, left 1.25mm, right 1mm. http://slicer.kitware.com/midas3/download/item/162714/CT_seg_thickness_example.png
 
 [[http://slicer.kitware.com/midas3/download/item/162714/CT_seg_thickness_example.png|width=150px]]
 
