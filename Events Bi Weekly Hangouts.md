@@ -3,20 +3,19 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ## 2014
 
 ### October 30
+Attended: Andrey, Steve, Ethan, Karl
+
 **Agenda**
 * Iowa: discuss status and progress of the SEG conversion process
-* Handling of geometric inconsistencies while converting segmentations; example:
- * Iowa "cerebellum": 
+ * Ethan compiled DCMTK seg branch, making progress
+ * discussed the situation where SliceThickness is present and is not equal to the computed spacing (ePAD lung segmentation example: SliceThickness carried from CT, which is 1.25, but computed is 1mm); unresolved situation: frames encoding a segmentation are not consecutive (this may not be detectable, inter-frame distances can still be consistent), and SliceThickness is present -- no right answer what to do. Warn if SpacingBetweenSlices (Type 3) is not present, and ask the user what to pick? Example: differences in prescribed segmentation slice thickness are not obvious as erroneous, left 1.25mm, right 1mm.
 
-  space directions: (3.5379999999999998,0,0) (0,3.5379999999999998,0) (0,0,3.3750000000000004)
+![example](http://slicer.kitware.com/midas3/download/item/162714/CT_seg_thickness_example.png)
 
-  space origin: (-226.20900000000003,-426.16300000000001,-1554.9370000000004)
+ * Handling of geometric inconsistencies while converting segmentations into SEG: by default, agreed it makes sense follow the prescribed geometry by default, give extra options to "cleanup" by resampling, rounding based on prescribed tolerance
 
- * Iowa "tumor":
-
-  space directions: (3.5378181934356694,0,0) (0,3.5378181934356694,0) (0,0,3.3750000000000013)
-
-  space origin: (-226.20890808105486,-426.16290283203136,-1554.9370117187507)
+* Handling RLE encoding for SEG: added to the agenda of CTK hackfest: http://www.commontk.org/index.php/CTK-Hackfest-Nov-2014#DICOM
+* DICOM Search: investigated the problem with delayed loading of images, this is due to modifications to image URLs after page load, need to add special handler to scroll after load is done.
 
 ### October 16
 
