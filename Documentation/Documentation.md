@@ -14,7 +14,7 @@ Correction proposals:
 * [CP 1426 Correct condition in Pixel Measures, Plane Position and Orientation Functional Groups for Segmentation - Work](http://www.dclunie.com/dicom-status/status.html#CP1426)
 
 Supplements:
-* [Supp 172 Parametric Map Storage - Final Text](http://www.dclunie.com/dicom-status/status.html#Supplement172)
+* [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
 
 ### Day-to-day operational resources
 
