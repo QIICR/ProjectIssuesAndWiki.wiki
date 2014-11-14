@@ -9,3 +9,5 @@ https://github.com/QIICR/ProjectIssuesAndWiki/wiki/PresentationResources/QIICR_h
 
 https://github.com/QIICR/ProjectIssuesAndWiki/wiki/PresentationResources/QIICR_square_path.svg
 https://github.com/QIICR/ProjectIssuesAndWiki/wiki/PresentationResources/QIICR_square_path.pdf
+
+Color scheme: http://colorschemedesigner.com/csd-3.5/#3Hb2msOsOK-K-
