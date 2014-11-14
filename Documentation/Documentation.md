@@ -9,7 +9,7 @@ Correction proposals:
 * [CP 1389 Factor Common Descriptions Out of Image Library Entries - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1389)
 * [CP 1390 Generalize Concepts in Abstract Multi-dimensional Image Model Component Semantics - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1390)
 * [CP 1391 Addition of Quantity Descriptors for Perfusion and Tracer Kinetic Modelling - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1391)
-* [CP 1392 Addition of Quantity Descriptors and Measurements for PET - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1391)
+* [CP 1392 Addition of Quantity Descriptors and Measurements for PET - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1392)
 * [CP 1406 Add codes for tumor sites - Ballot](http://www.dclunie.com/dicom-status/status.html#CP1406)
 * [CP 1426 Correct condition in Pixel Measures, Plane Position and Orientation Functional Groups for Segmentation - Work](http://www.dclunie.com/dicom-status/status.html#CP1426)
 
