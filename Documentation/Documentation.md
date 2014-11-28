@@ -36,6 +36,7 @@ Learning git:
 
 ### AIM related
 * [[AIM Templates etc]]
+* [ClearCanvas AIM workstation](https://wiki.nci.nih.gov/display/AIM/Annotation+and+Image+Markup+-+AIM#AnnotationandImageMarkup-AIM-AIMonClearCanvas%C2%AEWorkstation)
 
 ### DICOM resources
 * [[DICOMSearch]]
