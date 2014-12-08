@@ -2,11 +2,15 @@
 * [[Bi-weekly project calls (via Google Hangouts)|Events-Bi-Weekly-Hangouts]]
 
 ## Upcoming events
-* October 17-18: [[Slicer/QIICR workshop in Iowa City, IA|http://wiki.na-mic.org/Wiki/index.php/Iowa2014]]
-* November: QIICR informal meeting at RSNA'2014 (date TBD)
+### 2014
+* Dec 16-17: Slicer/QIICR workshop at Moffitt Cancer Center
+### 2015
+* Jan 5-9: [[Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
 
 ## Past events
 ### 2014
+* October 17-18: [[Slicer/QIICR workshop in Iowa City, IA|http://wiki.na-mic.org/Wiki/index.php/Iowa2014]]
+* November 30 - Dec 3: Several of QIICR investigators are at RSNA'2014
 * June 23-27: [[NA-MIC Project week|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week]], Boston, MA. QIICR projects:
  * [[DICOM RWVM support|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_RWV_mapping_support]]
  * [[Formatting of DICOM derived data|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_CLI_Derived_DICOM_Data]]
