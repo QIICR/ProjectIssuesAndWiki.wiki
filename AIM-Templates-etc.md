@@ -1,5 +1,6 @@
 ### Relevance
 * AIM is not used in QIICR, in preference to using DICOM SR standard templates as an encoding mechanism
+* QIICR is interested in learning about the use cases of AIM that in your opinion cannot be satisfied by DICOM SR: please contact Andrey Fedorov, fedorov AT bwh.harvard.edu to describe your use case
 * The material on this page is of background interest for assuring coverage of the use cases
 
 ### AIM Templates: examples
