@@ -21,6 +21,8 @@ Learning git:
 
 [Code style guide defined by the Slicer community](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide)
 
+[[QIICR Developer Orientation]]
+
 ### AIM related
 * [[AIM Templates etc]]
 * [ClearCanvas AIM workstation](https://wiki.nci.nih.gov/display/AIM/Annotation+and+Image+Markup+-+AIM#AnnotationandImageMarkup-AIM-AIMonClearCanvas%C2%AEWorkstation)
