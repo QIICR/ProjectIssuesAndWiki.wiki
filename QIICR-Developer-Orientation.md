@@ -2,10 +2,10 @@
 
 Make sure you do the following:
 * join http://github.com, send your user name to Andrey so you can be added to the QIICR team
-* send your [Google+](http://plus.google.com) account email to Andrey to be added to QIICR community
+* send your [Google+](http://plus.google.com) account email to Andrey to be added to [QIICR Google+ organization](https://plus.google.com/+QiicrOrg)
 * send your email to Andrey to be added to QIICR team mailing list
 * subscribe to slicer-users and slicer-devel mailing lists (see http://wiki.slicer.org/slicerWiki/index.php?title=Documentation/Nightly and http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers)
-* join 3D Slicer Google+ community to receive notifications about weekly developer meetings - you should join to ask questions and get advice when you need help!
+* join [3D Slicer Google+ community](https://plus.google.com/communities/105715968666294296532) to receive notifications about weekly developer meetings - you should join to ask questions and get advice when you need help!
 
 **Skills**
 
