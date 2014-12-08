@@ -9,8 +9,10 @@ Make sure you do the following:
 **Skills**
 You will need to develop new functionality in 3D Slicer and related tools/toolkits.
 
-Make sure you are familiar with 3D Slicer from the **user perspective** first. (3D Slicer General Introduction tutorials)[http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Training#General_Introduction] **and practice** make a good start.
+Make sure you are familiar with 3D Slicer from the **user perspective** first. [3D Slicer General Introduction tutorials](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Training#General_Introduction) **and practice** make a good start.
 
-Once you are familiar with the Slicer user interface, get started with the **development aspects**. (3D Slicer Developer tutorials)[http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Training#Tutorials_for_software_developers] **and a lot of practice** should help. Hint: complete the challenges listed in the end of (this tutorial)[http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Training#Developing_and_contributing_extensions_for_3D_Slicer] to convince yourself you are on your path to becoming a Slicer hacker! Tell us at the bi-weekly QIICR hangout about the progress and challenges you encountered!
+Once you are familiar with the Slicer user interface ...
+* build Slicer on your platform (you may not need it if you do all the development in Python, but it's a good practice, and most likely you will need C++ for some things in QIICR)
+* get started with the **development aspects**. [3D Slicer Developer tutorials](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Training#Tutorials_for_software_developers) **and a lot of practice** should help. Hint: complete the challenges listed in the end of [this tutorial](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Training#Developing_and_contributing_extensions_for_3D_Slicer) to convince yourself you are on your path to becoming a Slicer hacker! Tell us at the bi-weekly QIICR hangout about the progress and challenges you encountered!
 
-Once you are done with the tutorials, explore the (Developers manual)[http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers], look at the examples of (existing Slicer modules)[https://github.com/Slicer/Slicer] and (Slicer extensions)[https://github.com/Slicer/ExtensionsIndex].
+Once you are done with the tutorials, explore the [Developers manual](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers), look at the examples of (existing Slicer modules)[https://github.com/Slicer/Slicer] and [Slicer extensions](https://github.com/Slicer/ExtensionsIndex).
