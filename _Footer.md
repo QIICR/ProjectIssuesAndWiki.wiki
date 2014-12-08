@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td>[[Home]] / [[Events]] / [[Driving Biological Projects]] / [[Free open source Software|Software]] / [[Publicly available Datasets|Data]] / [[Documents|Documentation]]  / [[qiicr.org|http://qiicr.org]]</td>
+    <td>[[Home]] / [[ QIICR Events |Events]] / [[Driving Biological Projects]] / [[Free open source Software|Software]] / [[Publicly available Datasets|Data]] / [[Documents|Documentation]]  / [[qiicr.org|http://qiicr.org]]</td>
     <td rowspan="2">  [[http://slicer.kitware.com/midas3/download/item/121583/QIICR_horizontal.png]] </td>
   </tr>
   <tr>
