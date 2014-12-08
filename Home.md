@@ -21,7 +21,7 @@ The specific goals of Quantitative Image Informatics for Cancer Research (QIICR)
 
 -----
 
-[[Events]]
+[[QIICR Events|Events]]
 
 [[Driving Biological Projects]]
 
