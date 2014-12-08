@@ -3,9 +3,6 @@ One of our goals is to establish best practices of data sharing and development 
 ### DICOM Correction proposals and supplements motivated/contributed by QIICR
 [[DICOM CPs and Supplements for QIICR]]
 
-Supplements:
-* [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
-
 ### Day-to-day operational resources
 
 [[Presentation resources and logos]]
