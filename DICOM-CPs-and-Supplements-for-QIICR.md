@@ -1,0 +1,19 @@
+One of our goals is to reuse as much of the existing DICOM standard as possible, but augment it
+with new features, templates and codes to support the use cases.
+
+### DICOM Correction proposals and supplements motivated/contributed by QIICR
+
+Correction proposals:
+* [CP 1386 Addition of Measurement Report Root Template for Planar and Volumetric ROIs - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1386)
+* [CP 1387 Addition of Quantity Descriptors to Real World Value Maps - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1387)
+* [CP 1388 Add Real World Value Map Reference to Measurements - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1388)
+* [CP 1389 Factor Common Descriptions Out of Image Library Entries - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1389)
+* [CP 1390 Generalize Concepts in Abstract Multi-dimensional Image Model Component Semantics - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1390)
+* [CP 1391 Addition of Quantity Descriptors for Perfusion and Tracer Kinetic Modelling - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1391)
+* [CP 1392 Addition of Quantity Descriptors and Measurements for PET - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1392)
+* [CP 1406 Add codes for tumor sites - Ballot](http://www.dclunie.com/dicom-status/status.html#CP1406)
+* [CP 1426 Correct condition in Pixel Measures, Plane Position and Orientation Functional Groups for Segmentation - Work](http://www.dclunie.com/dicom-status/status.html#CP1426)
+
+Supplements:
+* [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
+
