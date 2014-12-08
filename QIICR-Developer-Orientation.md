@@ -1,7 +1,7 @@
 **Accounts and lists**
 
 Make sure you do the following:
-* join github.com, send your user name to Andrey so you can be added to the QIICR team
+* join http://github.com, send your user name to Andrey so you can be added to the QIICR team
 * send your google+ account email to Andrey to be added to QIICR community
 * send your email to Andrey to be added to QIICR team mailing list
 * subscribe to slicer-users and slicer-devel mailing lists (see http://wiki.slicer.org/slicerWiki/index.php?title=Documentation/Nightly and http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers)
