@@ -1,3 +1,7 @@
+### Relevance
+* AIM is not used in QIICR, in preference to using DICOM SR standard templates as an encoding mechanism
+* The material on this page is of background interest for assuring coverage of the use cases
+
 ### AIM Templates: examples
 * Templates used by NCI CIP are available here: http://imaging.fsm.northwestern.edu/ (login as guest)
 ![AIM templates from http://imaging.fsm.northwestern.edu/](http://slicer.kitware.com/midas3/download/item/128651/AIM_templates_from_ATS.png)
