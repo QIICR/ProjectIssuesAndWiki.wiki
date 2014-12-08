@@ -4,6 +4,7 @@
 ## Upcoming events
 ### 2014
 * Dec 16-17: Slicer/QIICR workshop at Moffitt Cancer Center
+
 ### 2015
 * Jan 5-9: [[Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
 
