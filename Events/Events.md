@@ -11,7 +11,7 @@
 ## Past events
 ### 2014
 * October 17-18: [[Slicer/QIICR workshop in Iowa City, IA|http://wiki.na-mic.org/Wiki/index.php/Iowa2014]]
-* November 30 - Dec 3: Several of QIICR investigators are at RSNA'2014
+* November 30 - Dec 3: Several of QIICR investigators are at [[RSNA'2014|http://rsna2014.rsna.org/]]
 * June 23-27: [[NA-MIC Project week|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week]], Boston, MA. QIICR projects:
  * [[DICOM RWVM support|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_RWV_mapping_support]]
  * [[Formatting of DICOM derived data|http://wiki.na-mic.org/Wiki/index.php/2014_Summer_Project_Week:_CLI_Derived_DICOM_Data]]
