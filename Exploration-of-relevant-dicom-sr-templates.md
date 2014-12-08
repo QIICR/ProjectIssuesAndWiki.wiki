@@ -1,3 +1,6 @@
+## Relevance
+* Of historical interest - specific templates have now been identified and standardized and are summarized at [[DICOM CPs and Supplements for QIICR]]
+
 ## Objective
 Identify previous work in DICOM SR templates (existing templates that are/are not part of the standard) that is relevant in the context of encoding analysis results for DBPs.
 
