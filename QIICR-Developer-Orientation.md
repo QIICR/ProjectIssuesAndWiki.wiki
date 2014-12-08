@@ -1,4 +1,5 @@
 **Accounts and lists**
+
 Make sure you do the following:
 * join github.com, send your user name to Andrey so you can be added to the QIICR team
 * send your google+ account email to Andrey to be added to QIICR community
@@ -7,6 +8,7 @@ Make sure you do the following:
 * join 3D Slicer Google+ community to receive notifications about weekly developer meetings - you should join to ask questions and get advice when you need help!
 
 **Skills**
+
 You will need to develop new functionality in 3D Slicer and related tools/toolkits.
 
 Make sure you are familiar with 3D Slicer from the **user perspective** first. [3D Slicer General Introduction tutorials](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Training#General_Introduction) **and practice** make a good start.
