@@ -2,9 +2,6 @@
 * [[Bi-weekly project calls (via Google Hangouts)|Events-Bi-Weekly-Hangouts]]
 
 ## Upcoming events
-### 2014
-
-
 ### 2015
 * Jan 5-9: [[Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
 
