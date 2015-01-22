@@ -12,6 +12,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 * Public sharing of SPL Atlas MR multiframe and SEG (Andrey/David)
 * Branding of the DBP tools developed with participation of QIICR (Andrey)
 * Standing issues in dcmtk/seg (Andrey/Michael, if Michael is present)
+* Mathis from Siemens syngo team will be in Germany early February and will try to set up DICOM interoperability discussion (SEG, SR, etc) (Steve, David, Michael, Andrey)
+* Quick question: DICOM for tracker coordinates?  Should it be registration object with multiple matrices? (Steve, David)
 
 ## 2014
 
