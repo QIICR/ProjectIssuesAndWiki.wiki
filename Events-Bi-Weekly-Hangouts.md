@@ -3,17 +3,35 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ## 2015
 
 ### January 22
+Attended: Andrey, David, Steve, Reinhard, Jayashree, Artem, Xiao, Karl
 
-**Topics to discuss**
+**Agenda**
 * Progress with the Iowa clinical data encoding (Reinhard/David)
- * Clinical terms used by BWH
+ * David: very close to completion, required huge effort, need to think if we want to do this for all clinical projects, and whether harmonization across clinical projects is worthwhile; template documentation will be prepared before data is publicly released
+ * NCI CDE Browser can be helpful: https://cdebrowser.nci.nih.gov/CDEBrowser/, but not well structured and difficult to use
+ * Encoding clinical data of BWH and MGH: will be investigated based on Iowa use case once it is completed
+ * Conversion using XSLT is a sensible approach that we will use for the Iowa data, no C++ converters will be developed, at least for now
 * Standing issues with the Iowa tumor segmentation extension (Christian/Andrey)
-* Next steps for Iowa data encoding (add handling of longitudinal data, refine encoding of tumor segmentations)
+ * all resolved - extension is fully functional - great job Christian! https://plus.google.com/103730364707811819340/posts/Hew3eAo1LaA
+* Next steps for Iowa data encoding 
+ * open issues in DCMTK need to be fixed, Andrey will test converter once done, and then pass to Ethan to add handling of longitudinal data, refine encoding of tumor segmentations
+ * Reinhard will organize a meeting about remaining issues about clinical data encoding
+ * data will be released in steps - clinical first, then quantitative SR/SEG
 * Public sharing of SPL Atlas MR multiframe and SEG (Andrey/David)
+ * David is fine
+ * Andrey will do few more checks, and coordinate with David if any issues are identified
 * Branding of the DBP tools developed with participation of QIICR (Andrey)
+ * Agreed QIICR grant is acknowledged, even though a different grant can be primary contributor (eg, PET segmentation primary contributor is Iowa QIN grant)
 * Standing issues in dcmtk/seg (Andrey/Michael, if Michael is present)
+ * discussed with Michael; Michael will try to fix bugs identified shortly
 * Mathis from Siemens syngo team will be in Germany early February and will try to set up DICOM interoperability discussion (SEG, SR, etc) (Steve, David, Michael, Andrey)
+ * Steve will coordinate meeting arrangements with Andrey and David
 * Quick question: DICOM for tracker coordinates?  Should it be registration object with multiple matrices? (Steve, David)
+ * David: can consider fiducials, surface objects (was considered as the starting point by the DTI folks); no ideal representation exists
+* Encoding of parametric maps
+ * Steve and Jayashree will discuss and work on a solution using pydicom; Andrey is interested in participating in discussions and staying in the loop on how this is going
+* MGH updates
+ * Jayashree will coordinate scheduling of a meeting to discuss integration of T1 mapping and PkModeling modules
 
 ## 2014
 
