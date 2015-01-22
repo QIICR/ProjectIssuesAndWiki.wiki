@@ -6,9 +6,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 **Topics to discuss**
 * Progress with the Iowa clinical data encoding (Reinhard/David)
+ * Clinical terms used by BWH
 * Standing issues with the Iowa tumor segmentation extension (Christian/Andrey)
 * Next steps for Iowa data encoding (add handling of longitudinal data, refine encoding of tumor segmentations)
- * Clinical terms used by BWH
 * Public sharing of SPL Atlas MR multiframe and SEG (Andrey/David)
 * Branding of the DBP tools developed with participation of QIICR (Andrey)
 * Standing issues in dcmtk/seg (Andrey/Michael, if Michael is present)
