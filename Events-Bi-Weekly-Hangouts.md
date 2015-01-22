@@ -31,7 +31,8 @@ Attended: Andrey, David, Steve, Reinhard, Jayashree, Artem, Xiao, Karl
 * Encoding of parametric maps
  * Steve and Jayashree will discuss and work on a solution using pydicom; Andrey is interested in participating in discussions and staying in the loop on how this is going
 * MGH updates
- * Jayashree will coordinate scheduling of a meeting to discuss integration of T1 mapping and PkModeling modules
+ * Jayashree will coordinate scheduling of a meeting to discuss integration of T1 mapping and PkModeling modules (Andrey and Steve to join)
+ * Artem wants to use scipy in Slicer: Steve mentioned project by Jorge on packaging Anaconda python with Slicer - this is in the stage of experiment, status will be discussed when MGH team visits BWH
 
 ## 2014
 
