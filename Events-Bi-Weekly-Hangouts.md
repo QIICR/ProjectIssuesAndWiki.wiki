@@ -4,9 +4,9 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ### February 6
 
-Questions to be discusssed:
-
-* David: encoding of the categories for segments that belong to multiple categories
+* BWH updates
+ * DCMTK issues resolved, SEG converted code updated, updates communicated to Ethan
+ * SPL atlas MR DICOM encoding sharing: MultiframeGrayscaleWordSecondaryCaptureImageStorage
 
 ### January 22
 Attended: Andrey, David, Steve, Reinhard, Jayashree, Artem, Xiao, Karl
