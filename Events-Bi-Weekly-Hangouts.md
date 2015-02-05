@@ -2,6 +2,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### February 6
+
 Questions to be discusssed:
 
 * David: encoding of the categories for segments that belong to multiple categories
