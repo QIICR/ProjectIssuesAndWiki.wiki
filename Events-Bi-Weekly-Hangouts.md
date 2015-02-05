@@ -7,6 +7,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 * BWH updates
  * DCMTK issues resolved, SEG converted code updated, updates communicated to Ethan
  * SPL atlas MR DICOM encoding sharing: MultiframeGrayscaleWordSecondaryCaptureImageStorage
+ * Adding support for loading referenced DICOM data in Slicer (e.g., offer user to load MR referenced by SEG) (joint work with SlicerRT group)
 
 ### January 22
 Attended: Andrey, David, Steve, Reinhard, Jayashree, Artem, Xiao, Karl
