@@ -109,6 +109,14 @@ Whereas, for background target for liver, cerebellum, etc., send:
 * Segmented Property Category = (T-D000A, SRT, "Anatomical Structure")
 * Segmented Property Type = (T-62000, SRT, "Liver") (from CID 4030 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_4030.html or similar)
 
+Alternatively, for background target for normalization of quantitative indices, one could use the same pattern as the primary and the nodes, with the anatomy separate, and a Category of (R-42018, SRT, "Spatial and Relational Concept") and Type of (C94970, NCIt, "Reference Region") (this is not in CID 7165 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7165.html, so we should probably add it) but do NOT use (125040, DCM, "Background"), which means something else (ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/chapter_D.html#DCM_125040)). E.g.,:
+
+* Segmented Property Category = (R-42018, SRT, "Spatial and Relational Concept")
+* Segmented Property Type = (C94970, NCIt, "Reference Region")
+* Anatomic Region = (T-62000, SRT, "Liver")
+
+This is probably the only way to convey the notion that this is a reference region in the SEG object.
+
 #### SR Object - in content tree rather than top level data set
 * **reader:** in content tree (minimal use of Observation Context) <- _from DB, as above_
 ```
