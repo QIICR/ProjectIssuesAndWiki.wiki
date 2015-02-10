@@ -95,25 +95,32 @@ Segment allows one to specify either anatomy in the property type when there is 
 * Segmented Property Type Code Sequence (0062,000F) (CID 7151 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html)
 
 For primary tumor, send:
-* Segmented Property Category = (M-01000, SRT, "Morphologically Altered Structure")
-* Segmented Property Type = (M-80003, SRT, "Neoplasm, Primary") (from CID 7159 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7159.html
-* Anatomic Region = (T-53131, SRT, "base of tongue")
+```
+Segmented Property Category = (M-01000, SRT, "Morphologically Altered Structure")
+Segmented Property Type = (M-80003, SRT, "Neoplasm, Primary") (from CID 7159 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7159.html
+Anatomic Region = (T-53131, SRT, "base of tongue")
+```
 
 For lymph node, send:
-* Segmented Property Category = (M-01000, SRT, "Morphologically Altered Structure")
-* Segmented Property Type = (M-80006, SRT, "Neoplasm, Secondary") (from CID 7159 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7159.html
-* Anatomic Region = (T-C4140, SRT, "parotid lymph node")
-* >Anatomic Region Modifier = (G-A100, SRT, "Right")
+```
+Segmented Property Category = (M-01000, SRT, "Morphologically Altered Structure")
+Segmented Property Type = (M-80006, SRT, "Neoplasm, Secondary") (from CID 7159 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7159.html
+Anatomic Region = (T-C4140, SRT, "parotid lymph node")
+>Anatomic Region Modifier = (G-A100, SRT, "Right")
+```
 
 Whereas, for background target for liver, cerebellum, etc., send:
-* Segmented Property Category = (T-D000A, SRT, "Anatomical Structure")
-* Segmented Property Type = (T-62000, SRT, "Liver") (from CID 4030 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_4030.html or similar)
+```
+Segmented Property Category = (T-D000A, SRT, "Anatomical Structure")
+Segmented Property Type = (T-62000, SRT, "Liver") (from CID 4030 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_4030.html or similar)
+```
 
 Alternatively, for background target for normalization of quantitative indices, one could use the same pattern as the primary and the nodes, with the anatomy separate, and a Category of (R-42018, SRT, "Spatial and Relational Concept") and Type of (C94970, NCIt, "Reference Region") (this is not in CID 7165 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7165.html, so we should probably add it) but do NOT use (125040, DCM, "Background"), which means something else (ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/chapter_D.html#DCM_125040)). E.g.,:
-
-* Segmented Property Category = (R-42018, SRT, "Spatial and Relational Concept")
-* Segmented Property Type = (C94970, NCIt, "Reference Region")
-* Anatomic Region = (T-62000, SRT, "Liver")
+```
+Segmented Property Category = (R-42018, SRT, "Spatial and Relational Concept")
+Segmented Property Type = (C94970, NCIt, "Reference Region")
+Anatomic Region = (T-62000, SRT, "Liver")
+```
 
 This is probably the only way to convey the notion that this is a reference region in the SEG object.
 
