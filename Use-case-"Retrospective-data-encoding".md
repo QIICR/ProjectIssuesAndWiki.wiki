@@ -85,17 +85,27 @@ Algorithm encoding: per segment:
 * Segment Algorithm Name (0062,0009) - required if type is not MANUAL
 * more details can be encoded if needed: Segment Surface Generation Algorithm Identification Sequence (0062,002D) - see http://medical.nema.org/medical/dicom/2014a/output/chtml/part03/sect_10.16.html#table_10-19 and ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7162.html
 
-##### Open question: how to encode anatomical location of the tumor?
+##### Question: how to encode anatomical location of the tumor?
 
-Segment allows to specify 
-* Segment Property Category (0062,0003) (CID 7150 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7150.html)
-* Segment Property Type sequences (0062,000F) (CID 7151 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html)
-* also see ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7601.html for H&N tumor location codes
+Segment allows one to specify either anatomy in the property type when there is no need for any other property type (e.g., to say that the segment is "liver"), or if the property type needs to be something other than anatomy, then the Anatomic Region Sequence can be sent (e.g., to say that the segment is "primary tumor" or "tumor involvement of lymph node", and the anatomy is "base of tongue" or "parotid lymph node") (ftp://medical.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.4.html#table_C.8.20-4).
 
-But don't we need to encode both of the following:
-* Category = (SRT;R-42018;Spatial and Relational Concept) Type = location from CID 7601 ??
-* Category = (SRT;M-01000;Morphologically Altered Structure) Type = (SRT;M-80003;Neoplasm, Primary)
+* Anatomic Region Sequence (0008,2218) (CID 7601 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7601.html or CID 7600 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7600.html)
+* Segmented Property Category Code Sequence (0062,0003) (CID 7150 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7150.html)
+* Segmented Property Type Code Sequence (0062,000F) (CID 7151 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html)
 
+For primary tumor, send:
+* Segmented Property Category = (M-01000, SRT, "Morphologically Altered Structure")
+* Segmented Property Type = (M-80003, SRT, "Neoplasm, Primary") (from CID 7159 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7159.html
+* Anatomic Region = (T-53131, SRT, "base of tongue")
+
+For lymph node, send:
+* Segmented Property Category = (M-01000, SRT, "Morphologically Altered Structure")
+* Segmented Property Type = (M-80006, SRT, "Neoplasm, Secondary") (from CID 7159 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7159.html
+* Anatomic Region = (T-C4140, SRT, "parotid lymph node")
+
+Whereas, for background target for liver, cerebellum, etc., send:
+* Segmented Property Category = (T-D000A, SRT, "Anatomical Structure")
+* Segmented Property Type = (T-62000, SRT, "Liver") (from CID 4030 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_4030.html or similar)
 
 #### SR Object - in content tree rather than top level data set
 * **reader:** in content tree (minimal use of Observation Context) <- _from DB, as above_
