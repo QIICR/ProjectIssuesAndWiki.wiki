@@ -90,7 +90,7 @@ Algorithm encoding: per segment:
 Segment allows one to specify either anatomy in the property type when there is no need for any other property type (e.g., to say that the segment is "liver"), or if the property type needs to be something other than anatomy, then the Anatomic Region Sequence can be sent (e.g., to say that the segment is "primary tumor" or "tumor involvement of lymph node", and the anatomy is "base of tongue" or "parotid lymph node") (ftp://medical.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.4.html#table_C.8.20-4).
 
 * Anatomic Region Sequence (0008,2218) (CID 7601 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7601.html or CID 7600 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7600.html)
-* Anatomic Region Modifier (0008,2220) (nested within (0008,2218)) (CID 244 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_244.html)
+* Anatomic Region Modifier (0008,2220) (if needed; nested within (0008,2218)) (CID 244 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_244.html)
 * Segmented Property Category Code Sequence (0062,0003) (CID 7150 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7150.html)
 * Segmented Property Type Code Sequence (0062,000F) (CID 7151 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html)
 
@@ -103,7 +103,7 @@ For lymph node, send:
 * Segmented Property Category = (M-01000, SRT, "Morphologically Altered Structure")
 * Segmented Property Type = (M-80006, SRT, "Neoplasm, Secondary") (from CID 7159 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7159.html
 * Anatomic Region = (T-C4140, SRT, "parotid lymph node")
-* Anatomic Region Modifier = (G-A100, SRT, "Right")
+* >Anatomic Region Modifier = (G-A100, SRT, "Right")
 
 Whereas, for background target for liver, cerebellum, etc., send:
 * Segmented Property Category = (T-D000A, SRT, "Anatomical Structure")
