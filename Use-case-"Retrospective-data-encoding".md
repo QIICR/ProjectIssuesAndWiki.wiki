@@ -156,6 +156,7 @@ This is a bit of a gap in our measurement SR templates, and we should probably a
 So:
 
 For primary tumor, send:
+```
   ... CONTAINER Measurement Group (TID 1411 row 1)
   ... > TEXT Tracking Identifier (TID 1419 row 2)
   ...
@@ -165,8 +166,10 @@ For primary tumor, send:
   ... > CODE Finding Site = (T-53131, SRT, "base of tongue") (TID 1419 row 2)
   ... > NUM ...
   ...
+```
 
 For lymph node, send:
+```
   ... CONTAINER Measurement Group (TID 1411 row 1)
   ... > TEXT Tracking Identifier (TID 1419 row 2)
   ...
@@ -177,9 +180,11 @@ For lymph node, send:
   ... >> CODE Laterality = (G-A100, SRT, "Right")
   ... > NUM ...
   ...
+```
 
 
 For background target for liver, cerebellum, etc., send:
+```
   ... CONTAINER Measurement Group (TID 1411 row 1)
   ... > TEXT Tracking Identifier (TID 1419 row 2)
   ...
@@ -189,4 +194,5 @@ For background target for liver, cerebellum, etc., send:
   ... > CODE Finding Site = (T-62000, SRT, "Liver")
   ... > NUM ...
   ...
+```
 
