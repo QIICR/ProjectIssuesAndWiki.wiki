@@ -42,8 +42,7 @@ This dataset does NOT contain:
 
 **List of possible primary sites**
 
-The codes for these sites have been defined in [CP 1406](ftp://medical.nema.org/medical/dicom/cp/cp1406_01_tumorsites.pdf)
-
+The codes for these sites have been defined in CID 7601 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7601.html
 * Oral Cavity
 * Nasopharynx
 * Maxillary Sinus
@@ -80,6 +79,23 @@ For all objects generated: check for the consistency of the various dates/times 
 * **session**: Clinical Trial Series ID (0012,0071) (NB. Must be same for all instances in SERIES, which is a reminder that the Series Date/Time should be that of when the segmentation (series) was created) <- _session needs to be fetched from the DB_
 
 The definition is "An identifier of the series in the context of a clinical trial", which is very non-specific, but since we are not using it for anything else ...
+
+Algorithm encoding: per segment:
+* Segment Algorithm Type (0062,0008) - AUTOMATIC, SEMIAUTOMATIC or MANUAL
+* Segment Algorithm Name (0062,0009) - required if type is not MANUAL
+* more details can be encoded if needed: Segment Surface Generation Algorithm Identification Sequence (0062,002D) - see http://medical.nema.org/medical/dicom/2014a/output/chtml/part03/sect_10.16.html#table_10-19 and ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7162.html
+
+##### Open question: how to encode anatomical location of the tumor?
+
+Segment allows to specify 
+* Segment Property Category (0062,0003) (CID 7150 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7150.html)
+* Segment Property Type sequences (0062,000F) (CID 7151 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html)
+* also see 
+
+In a way, we need to encode both:
+* Category = (SRT;R-42018;Spatial and Relational Concept) Type = location from CID 7601 ??
+* Category = (SRT;M-01000;Morphologically Altered Structure) Type = (SRT;M-80003;Neoplasm, Primary)
+
 
 #### SR Object - in content tree rather than top level data set
 * **reader:** in content tree (minimal use of Observation Context) <- _from DB, as above_
