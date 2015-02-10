@@ -68,3 +68,42 @@ The codes for these sites have been defined in [CP 1406](ftp://medical.nema.org/
 * Uvula
 * Lower Alveolar Ridge
 * Salivary Gland
+
+### Remaining todo items as of Feb 10, 2015, as suggested by David
+
+#### SEG object
+ SEG object - in attributes in top level data set
+
+* reader: Content Creator's Name (0070,0084)
+* time point: Clinical Trial Time Point ID (0012,0050) (LO) (NB. must be same for all instances in same STUDY, which is a reminder that Study Date/Time should be of that of images that are segmented and not that of when SEG was made)
+* session: Clinical Trial Series ID (0012,0071) (NB. Must be same for all instances in SERIES, which is a reminder that the Series Date/Time should be that of when the segmentation (series) was created)
+
+The definition is "An identifier of the series in the context of a clinical trial", which is very non-specific, but since we are not using it for anything else ...
+
+#### SR Object - in content tree rather than top level data set
+* reader: in content tree (minimal use of Observation Context)
+```
+  CONTAINER Imaging Measurement Report (TID 1500 row 1)
+  > CODE Observer Type = Person (t 1500 r 3; t 1001 r 1; t 1002 r 1)
+  > PNAME Person Observer Name = "" (t 1500 r 3; t 1001 r 1; t 1002 r 2; t 1003 r 1)
+```
+* time point: in content tree is encoded with each measurement (not top level, since cross-time comparisons can be in same report)
+```
+  ... CONTAINER Measurement Group (TID 1410 or 1411 row 1)
+  ... > TEXT Time Point = "" (t 1410/1411 r 4; t 1502 r 3)
+```
+* session: no good standard place in templates (we should do a CP). Suggest using a private code, and do it at measurement rather than entire report level (so that in future can have cross-session comparisons in same report), e.g.:
+```
+  ... CONTAINER Measurement Group (TID 1410 or 1411 row 1)
+  ... > TEXT (C67447, NCIt, "Activity Session") = "" (after t 1410/1411 r 4)
+```
+"NCIt" (yes, the t is lowercase) is the NCI Thesaurus coding scheme (this is the best match I could find for the concept in the UMLS, though it is not specific to a "reporting session"); we could define a more specific private code; the definition is "Time, period or term devoted to some activity""
+
+Alternatively (or additionally) we could add it at the report rather than measurement level (i.e., factored out when common), e.g.:
+```
+  CONTAINER Imaging Measurement Report (TID 1500 row 1)
+  > TEXT (C67447, NCIt, "Activity Session") = "" (after t 1500 r 3 perhaps)
+```
+Not sure if we should also send the same attributes in the SR that are used in the SEG too, which would be redundant with the content tree, but I definitely think they should be in the tree. The Content Creator's Name is not in the standard SR IOD, but it would be harmless to add it; I do not think we should bother with adding Verifying Observer Sequence, Author Observer Sequence, Participant Sequence, at this late stage.
+
+Also, we need to decide what date to use for the "Study" that the SR applies too ... if each SR is about only one time point, then the SR too (like the SEG) can use the Study Date of the images. If it contained cross-time point stuff that would not be the case.
