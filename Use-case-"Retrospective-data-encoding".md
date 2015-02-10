@@ -90,7 +90,7 @@ Algorithm encoding: per segment:
 Segment allows to specify 
 * Segment Property Category (0062,0003) (CID 7150 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7150.html)
 * Segment Property Type sequences (0062,000F) (CID 7151 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html)
-* also see 
+* also see ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7601.html for H&N tumor location codes
 
 But don't we need to encode both of the following:
 * Category = (SRT;R-42018;Spatial and Relational Concept) Type = location from CID 7601 ??
