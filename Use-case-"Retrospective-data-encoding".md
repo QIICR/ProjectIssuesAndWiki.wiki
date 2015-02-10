@@ -92,7 +92,7 @@ Segment allows to specify
 * Segment Property Type sequences (0062,000F) (CID 7151 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html)
 * also see 
 
-In a way, we need to encode both:
+But don't we need to encode both of the following:
 * Category = (SRT;R-42018;Spatial and Relational Concept) Type = location from CID 7601 ??
 * Category = (SRT;M-01000;Morphologically Altered Structure) Type = (SRT;M-80003;Neoplasm, Primary)
 
