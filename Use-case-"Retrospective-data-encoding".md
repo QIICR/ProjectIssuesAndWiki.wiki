@@ -144,3 +144,49 @@ Alternatively (or additionally) we could add it at the report rather than measur
 Not sure if we should also send the same attributes in the SR that are used in the SEG too, which would be redundant with the content tree, but I definitely think they should be in the tree. The Content Creator's Name is not in the standard SR IOD, but it would be harmless to add it; I do not think we should bother with adding Verifying Observer Sequence, Author Observer Sequence, Participant Sequence, at this late stage.
 
 Also, we need to decide what date to use for the "Study" that the SR applies too ... if each SR is about only one time point, then the SR too (like the SEG) can use the Study Date of the images. If it contained cross-time point stuff that would not be the case. <- indeed the current measurements we are encoding are for a single time point
+
+As for anatomy in the SR, this is conveyed either with each measurement, or factored out into each measurement group, and encoded in (G-C0E3, SRT, "Finding Site") (+/- the (G-C171, SRT, "Laterality") modifier) (see TID 1419 ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/chapter_A.html#sect_TID_1419).
+
+To convey whether the measurement is of a primary or secondary tumor or a reference region, we could use a modifier of the NUM Measurement itself (TID 1419 row 6), though this is not ideal, since really we want to modify the lesion itself (i.e., the item of the Measurement Group that has a Tracking Identifier).
+
+Another less palatable option would be to use the modifier of Finding Site, (G-A1F8, SRT, "Topographical modifier"), but this is intended to be used for things like proximal and distal, etc., i.e., to refine the description of the anatomy (not the intended use or other property).
+
+This is a bit of a gap in our measurement SR templates, and we should probably add a CP to add some sort of "finding type" as a sibling of the Tracking Identifier; I suggest we reuse (121071, DCM, "Finding") for this.
+
+So:
+
+For primary tumor, send:
+  ... CONTAINER Measurement Group (TID 1411 row 1)
+  ... > TEXT Tracking Identifier (TID 1419 row 2)
+  ...
+  ... > CODE Finding = (M-80003, SRT, "Neoplasm, Primary")  (new; needs CP to add)
+  ...
+  ... > CODE Measurement Method (TID 1419 row 1)
+  ... > CODE Finding Site = (T-53131, SRT, "base of tongue") (TID 1419 row 2)
+  ... > NUM ...
+  ...
+
+For lymph node, send:
+  ... CONTAINER Measurement Group (TID 1411 row 1)
+  ... > TEXT Tracking Identifier (TID 1419 row 2)
+  ...
+  ... > CODE Finding = (M-80006, SRT, "Neoplasm, Secondary")  (new; needs CP to add)
+  ...
+  ... > CODE Measurement Method (TID 1419 row 1)
+  ... > CODE Finding Site = (T-C4140, SRT, "parotid lymph node") (TID 1419 row 2)
+  ... >> CODE Laterality = (G-A100, SRT, "Right")
+  ... > NUM ...
+  ...
+
+
+For background target for liver, cerebellum, etc., send:
+  ... CONTAINER Measurement Group (TID 1411 row 1)
+  ... > TEXT Tracking Identifier (TID 1419 row 2)
+  ...
+  ... > CODE Finding = (C94970, NCIt, "Reference Region")  (new; needs CP to add)
+  ...
+  ... > CODE Measurement Method (TID 1419 row 1)
+  ... > CODE Finding Site = (T-62000, SRT, "Liver")
+  ... > NUM ...
+  ...
+
