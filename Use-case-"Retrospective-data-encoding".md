@@ -70,29 +70,30 @@ The codes for these sites have been defined in [CP 1406](ftp://medical.nema.org/
 * Salivary Gland
 
 ### Remaining todo items as of Feb 10, 2015, as suggested by David
+For all objects generated: check for the consistency of the various dates/times for the new instances.
 
 #### SEG object
  SEG object - in attributes in top level data set
 
-* reader: Content Creator's Name (0070,0084)
-* time point: Clinical Trial Time Point ID (0012,0050) (LO) (NB. must be same for all instances in same STUDY, which is a reminder that Study Date/Time should be of that of images that are segmented and not that of when SEG was made)
-* session: Clinical Trial Series ID (0012,0071) (NB. Must be same for all instances in SERIES, which is a reminder that the Series Date/Time should be that of when the segmentation (series) was created)
+* **reader**: Content Creator's Name (0070,0084) <- _need to get from DB_
+* **time point**: Clinical Trial Time Point ID (0012,0050) (LO) (NB. must be same for all instances in same STUDY, which is a reminder that Study Date/Time should be of that of images that are segmented and not that of when SEG was made) <- _deduce from the directory structure - sequential number of timepoint_
+* **session**: Clinical Trial Series ID (0012,0071) (NB. Must be same for all instances in SERIES, which is a reminder that the Series Date/Time should be that of when the segmentation (series) was created) <- _session needs to be fetched from the DB_
 
 The definition is "An identifier of the series in the context of a clinical trial", which is very non-specific, but since we are not using it for anything else ...
 
 #### SR Object - in content tree rather than top level data set
-* reader: in content tree (minimal use of Observation Context)
+* **reader:** in content tree (minimal use of Observation Context) <- _from DB, as above_
 ```
   CONTAINER Imaging Measurement Report (TID 1500 row 1)
   > CODE Observer Type = Person (t 1500 r 3; t 1001 r 1; t 1002 r 1)
   > PNAME Person Observer Name = "" (t 1500 r 3; t 1001 r 1; t 1002 r 2; t 1003 r 1)
 ```
-* time point: in content tree is encoded with each measurement (not top level, since cross-time comparisons can be in same report)
+* **time point**: in content tree is encoded with each measurement (not top level, since cross-time comparisons can be in same report) <- _sequential number, as above_
 ```
   ... CONTAINER Measurement Group (TID 1410 or 1411 row 1)
   ... > TEXT Time Point = "" (t 1410/1411 r 4; t 1502 r 3)
 ```
-* session: no good standard place in templates (we should do a CP). Suggest using a private code, and do it at measurement rather than entire report level (so that in future can have cross-session comparisons in same report), e.g.:
+* **session**: no good standard place in templates (we should do a CP). Suggest using a private code, and do it at measurement rather than entire report level (so that in future can have cross-session comparisons in same report), e.g.:
 ```
   ... CONTAINER Measurement Group (TID 1410 or 1411 row 1)
   ... > TEXT (C67447, NCIt, "Activity Session") = "" (after t 1410/1411 r 4)
@@ -106,4 +107,4 @@ Alternatively (or additionally) we could add it at the report rather than measur
 ```
 Not sure if we should also send the same attributes in the SR that are used in the SEG too, which would be redundant with the content tree, but I definitely think they should be in the tree. The Content Creator's Name is not in the standard SR IOD, but it would be harmless to add it; I do not think we should bother with adding Verifying Observer Sequence, Author Observer Sequence, Participant Sequence, at this late stage.
 
-Also, we need to decide what date to use for the "Study" that the SR applies too ... if each SR is about only one time point, then the SR too (like the SEG) can use the Study Date of the images. If it contained cross-time point stuff that would not be the case.
+Also, we need to decide what date to use for the "Study" that the SR applies too ... if each SR is about only one time point, then the SR too (like the SEG) can use the Study Date of the images. If it contained cross-time point stuff that would not be the case. <- indeed the current measurements we are encoding are for a single time point
