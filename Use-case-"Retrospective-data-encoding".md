@@ -141,7 +141,7 @@ This is probably the only way to convey the notion that this is a reference regi
   ... CONTAINER Measurement Group (TID 1410 or 1411 row 1)
   ... > TEXT (C67447, NCIt, "Activity Session") = "" (after t 1410/1411 r 4)
 ```
-"NCIt" (yes, the t is lowercase) is the NCI Thesaurus coding scheme (this is the best match I could find for the concept in the UMLS, though it is not specific to a "reporting session"); we could define a more specific private code; the definition is "Time, period or term devoted to some activity""
+"NCIt" (yes, the t is lowercase) is the NCI Thesaurus coding scheme (this is the best match I could find for the concept in the UMLS, though it is not specific to a "reporting session"); we could define a more specific private code; the definition is "Time, period or term devoted to some activity"
 
 Alternatively (or additionally) we could add it at the report rather than measurement level (i.e., factored out when common), e.g.:
 ```
