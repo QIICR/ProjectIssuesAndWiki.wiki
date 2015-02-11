@@ -83,7 +83,7 @@ The definition is "An identifier of the series in the context of a clinical tria
 Algorithm encoding: per segment:
 * Segment Algorithm Type (0062,0008) - AUTOMATIC, SEMIAUTOMATIC or MANUAL
 * Segment Algorithm Name (0062,0009) - required if type is not MANUAL
-* more details can be encoded if needed: Segment Surface Generation Algorithm Identification Sequence (0062,002D) - see http://medical.nema.org/medical/dicom/2014a/output/chtml/part03/sect_10.16.html#table_10-19 and ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7162.html
+* more details can be encoded if needed: Segment Surface Generation Algorithm Identification Sequence (0062,002D) - see http://medical.nema.org/medical/dicom/current/output/chtml/part03/sect_10.16.html#table_10-19 and ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7162.html
 
 ##### Question: how to encode anatomical location of the tumor?
 
