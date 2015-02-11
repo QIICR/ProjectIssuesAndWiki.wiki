@@ -8,7 +8,9 @@ To use DICOM to fully represent the datasets collected at Iowa sites.
 
 #### Description of the sample dataset used for the development
 
-This example dataset consists of data for 3 patients with head/neck cancer:
+[Use case diagram](http://slicer.kitware.com/midas3/download/item/176436/QIICR_Iowa_v2.pdf)
+
+An example dataset consists of data for 3 patients with head/neck cancer:
 
 Each of the patients has a pre-treatment PET/CT scan (scan1) and one or several post-treatment scans (scan2, scan3, ...). In each of the scans the tumors and hot lymph nodes were traced manually in the PET scans by a radiation oncologist and stored as a labeled volume dataset. As a convention, label 1 was used for the primary tumor, label 2 for the hottest lymph node, label 3, 4, 5 etc. for other uptake regions:
   - Patient 62: Had initially a primary tumor and 1 hot node. Nothing was identified in scan 2 and 3. In scan 4 one hot node is present.
