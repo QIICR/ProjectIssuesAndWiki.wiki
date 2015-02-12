@@ -3,9 +3,12 @@
 
 ## Upcoming events
 ### 2015
-* Jan 5-9: [[Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
+* Feb 18: Invited lecture and 3D Slicer workshop, Stanford University
 
 ## Past events
+### 2015
+* Jan 5-9: [[Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
+
 ### 2014
 * Dec 16-17: [[Slicer/QIICR workshop at Moffitt Cancer Center|http://wiki.na-mic.org/Wiki/index.php/Moffitt_2014]]
 * November 30 - Dec 3: Several of QIICR investigators are at [[RSNA'2014|http://rsna2014.rsna.org/]]
