@@ -2,6 +2,10 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### February 19
+
+* Update on discussion with Siemens reporting group (Steve)
+
 ### February 6
 
 * BWH updates
