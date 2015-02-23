@@ -111,6 +111,11 @@ Anatomic Region = (T-C4140, SRT, "parotid lymph node")
 >Anatomic Region Modifier = (G-A100, SRT, "Right")
 ```
 
+Note that different level of detail can be afforded using ftp://medical.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7600.html. Specifically, the following are of interest, if the level of detail in the example above is not available:
+* SRT, T-C4000, lymph node
+* SRT, T-C4100, lymph node of head
+* SRT, T-C4004, lymph node of head and neck
+
 Whereas, for background target for liver, cerebellum, etc., send:
 ```
 Segmented Property Category = (T-D000A, SRT, "Anatomical Structure")
