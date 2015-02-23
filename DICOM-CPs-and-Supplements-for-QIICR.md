@@ -17,3 +17,5 @@ Correction proposals:
 Supplements:
 * [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
 
+TODO:
+* Add SegmentUID at the Segment level to cross-reference with the TrackingUID in SR
