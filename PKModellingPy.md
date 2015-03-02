@@ -1,11 +1,14 @@
-[PKModellingPy](https://github.com/mehrtash/PKModellingPy) is a software tool written in [Python](https://www.python.org/) that provides pharmacokinetic (PK) modeling (based on Tofts Model) for dynamic contrast enhanced MRI (DCE MRI)[1][2]. IPython provides a rich architecture for interactive PK Modelling:
+[PKModellingPy](https://github.com/mehrtash/PKModellingPy) is a software tool written in [Python](https://www.python.org/) for pharmacokinetic (PK) modeling of dynamic contrast enhanced MRI (DCE MRI) based on Tofts Model [1][2]. The software is similar to the opensource [3D Slicer](http://slicer.org/) CLI extension [PkModeling](http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/PkModeling).<br>
 
-![](https://www.dropbox.com/s/4o3emhmy2c74mru/PKModellingPY_Interactive.gif?raw=1)
-
+While 3D Slicer PKModelling extension is a powerful tool which have access to several visualization and image processing tools in Slicer, PKModellingPy can be useful for fast prototyping of new algorithms in Python. PK Modelling internals can be investigated easily with PKModellingPy specifically in the interactive enviornment of [IPython](http://ipython.org/). This provides a valuable tool for troubleshooting and fast implementation of new methods and algorithms. The useful tools that has been tested in PKModellingPy will be eventually ported to the 3D Slicer PKModelling extension.
 
 # PKModellingPY Notebooks
 * [01 PKModellingPy QIN DRO](http://qiicr.org/PyNotebooks/PKModelingPy/01_PKModellingPy_QIN_DRO.html)
 * [02 PKModellingPy BAT Effect](http://qiicr.org/PyNotebooks/PKModelingPy/02_PKModellingPy_BAT_Effect.html)
+
+# Example Usage and Screenshots
+![](https://www.dropbox.com/s/4o3emhmy2c74mru/PKModellingPY_Interactive.gif?raw=1)
+
 
 # References
 ## DCE-MRI Data
