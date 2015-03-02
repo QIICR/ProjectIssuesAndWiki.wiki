@@ -76,9 +76,9 @@ For all objects generated: check for the consistency of the various dates/times 
 #### SEG object
  SEG object - in attributes in top level data set
 
-* **reader**: Content Creator's Name (0070,0084) <- _need to get from DB_
-* **time point**: Clinical Trial Time Point ID (0012,0050) (LO) (NB. must be same for all instances in same STUDY, which is a reminder that Study Date/Time should be of that of images that are segmented and not that of when SEG was made) <- _deduce from the directory structure - sequential number of timepoint_
-* **session**: Clinical Trial Series ID (0012,0071) (NB. Must be same for all instances in SERIES, which is a reminder that the Series Date/Time should be that of when the segmentation (series) was created) <- _session needs to be fetched from the DB_
+* **reader**: Content Creator's Name (0070,0084)
+* **time point**: Clinical Trial Time Point ID (0012,0050) (LO) (NB. must be same for all instances in same STUDY, which is a reminder that Study Date/Time should be of that of images that are segmented and not that of when SEG was made)
+* **session**: Clinical Trial Series ID (0012,0071) (NB. Must be same for all instances in SERIES, which is a reminder that the Series Date/Time should be that of when the segmentation (series) was created)
 
 The definition is "An identifier of the series in the context of a clinical trial", which is very non-specific, but since we are not using it for anything else ...
 
