@@ -17,6 +17,8 @@
 * 3D Slicer PKModelling Extensions [Documentation Page]() [Source Code]()
 
 ## Literature 
+[1] Paul S. Tofts, PhD. "[T1-weighted DCE Imaging Concepts: Modelling, Acquisition and Analysis](http://www.paul-tofts-phd.org.uk/DCE-MRI_siemens.pdf)". paul-tofts-phd.org.uk. Retrieved 22 June 2013. 
+
 [1]: Knopp MV, Giesel FL, Marcos H et al. "Dynamic contrast-enhanced magnetic resonance imaging in oncology." Top Magn Reson Imaging, 2001; 12:301-308.
 
 [2]: Rijpkema M, Kaanders JHAM, Joosten FBM et al. "Method for quantitative mapping of dynamic MRI contrast agent uptake in human tumors." J Magn Reson Imaging 2001; 14:457-463.
