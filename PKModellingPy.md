@@ -1,4 +1,4 @@
-[PKModellingPy](https://github.com/mehrtash/PKModellingPy) is a software tool written in Python that provides pharmacokinetic (PK) modeling (based on Tofts Model) for dynamic contrast enhanced MRI (DCE MRI)[1][2]. IPython provides a rich architecture for interactive PK Modelling:
+[PKModellingPy](https://github.com/mehrtash/PKModellingPy) is a software tool written in [Python](https://www.python.org/) that provides pharmacokinetic (PK) modeling (based on Tofts Model) for dynamic contrast enhanced MRI (DCE MRI)[1][2]. IPython provides a rich architecture for interactive PK Modelling:
 
 ![](https://www.dropbox.com/s/4o3emhmy2c74mru/PKModellingPY_Interactive.gif?raw=1)
 
