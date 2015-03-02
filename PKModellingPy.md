@@ -1,6 +1,6 @@
 [PKModellingPy](https://github.com/mehrtash/PKModellingPy) is a software tool written in [Python](https://www.python.org/) for pharmacokinetic (PK) modeling of dynamic contrast enhanced MRI (DCE MRI) based on Tofts Model [1][2]. The software is similar to the opensource [3D Slicer](http://slicer.org/) CLI extension [PkModeling](http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/PkModeling).<br>
 
-While 3D Slicer PKModelling extension is a powerful software which have access to several visualization and image processing tools in Slicer, PKModellingPy can be useful for fast prototyping of new algorithms in Python. PK Modelling internals can be investigated easily with PKModellingPy specifically in the interactive enviornment of [IPython](http://ipython.org/). This provides a valuable tool for troubleshooting and fast implementation of new methods and algorithms. The useful tools that has been tested in PKModellingPy will be eventually ported to the 3D Slicer PKModelling extension.
+While 3D Slicer PKModelling extension is a powerful software which have access to several visualization and image processing tools in Slicer, PKModellingPy can be useful for fast prototyping of new algorithms in Python. PK Modelling internals can be investigated easily with PKModellingPy specifically in the interactive enviornment of [IPython](http://ipython.org/). This provides a valuable tool for troubleshooting and fast implementation of new methods and algorithms. The functional tools that has been tested in PKModellingPy will be eventually ported to the 3D Slicer PKModelling extension.
 
 # PKModellingPY Notebooks
 * [01 PKModellingPy QIN DRO](http://qiicr.org/PyNotebooks/PKModelingPy/01_PKModellingPy_QIN_DRO.html)
@@ -13,11 +13,9 @@ While 3D Slicer PKModelling extension is a powerful software which have access t
 # References
 ## DCE-MRI Data
 * Prostate: [QIN Prostate Data set at The Cancer Imaging Archive(TCIA)](https://wiki.cancerimagingarchive.net/display/Public/QIN+PROSTATE)
-* Breast: [ QIN Breast Data set at TCIA] (https://wiki.cancerimagingarchive.net/display/Public/QIN-Breast)
+* Breast: [ QIN Breast Data set at TCIA] (https://wiki.cancerimagingarchive.net/display/Public/QIN-Breast) and [DCE-MRI Challenge Website](http://michallenges.org/dceChallenge2/clinical.html)
 * Digital Phantom [QIBA Digital Reference Object (DRO)](https://dblab.duhs.duke.edu/modules/QIBAcontent/index.php?id=1)
 
-## Other Open Source PK Modelling Tools
-* 3D Slicer PKModelling Extensions [Documentation Page]() [Source Code]()
 
 ## Literature 
 **DCE-MRI PK Modelling**
