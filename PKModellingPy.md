@@ -6,7 +6,7 @@ While 3D Slicer PKModelling extension is a powerful software which have access t
 * [01 PKModellingPy QIN DRO](http://qiicr.org/PyNotebooks/PKModelingPy/01_PKModellingPy_QIN_DRO.html)
 * [02 PKModellingPy BAT Effect](http://qiicr.org/PyNotebooks/PKModelingPy/02_PKModellingPy_BAT_Effect.html)
 
-# Example Usage and Screenshots
+# Usage Examples and Screenshots
 ![](https://www.dropbox.com/s/4o3emhmy2c74mru/PKModellingPY_Interactive.gif?raw=1)
 
 
