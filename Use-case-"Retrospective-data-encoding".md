@@ -132,13 +132,13 @@ Anatomic Region = (T-62000, SRT, "Liver")
 This is probably the only way to convey the notion that this is a reference region in the SEG object.
 
 #### SR Object - in content tree rather than top level data set
-* **reader:** in content tree (minimal use of Observation Context) <- _from DB, as above_
+* **reader:** in content tree (minimal use of Observation Context)
 ```
   CONTAINER Imaging Measurement Report (TID 1500 row 1)
   > CODE Observer Type = Person (t 1500 r 3; t 1001 r 1; t 1002 r 1)
   > PNAME Person Observer Name = "" (t 1500 r 3; t 1001 r 1; t 1002 r 2; t 1003 r 1)
 ```
-* **time point**: in content tree is encoded with each measurement (not top level, since cross-time comparisons can be in same report) <- _sequential number, as above_
+* **time point**: in content tree is encoded with each measurement (not top level, since cross-time comparisons can be in same report)
 ```
   ... CONTAINER Measurement Group (TID 1410 or 1411 row 1)
   ... > TEXT Time Point = "" (t 1410/1411 r 4; t 1502 r 3)
