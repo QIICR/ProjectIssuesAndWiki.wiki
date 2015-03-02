@@ -210,3 +210,11 @@ For background target for liver, cerebellum, etc., send:
   ...
 ```
 
+### UIDs
+
+2.25-style UIDs can be easily generated with [pydicom](https://code.google.com/p/pydicom/source/browse/source/dicom/UID.py?r=a32142ebef169e6a53ff614f64c1a2028cc95900#160):
+
+```
+      >>> dicom.UID.generate_uid(None)
+        2.25.31215762025423160614120088028604965760
+```
