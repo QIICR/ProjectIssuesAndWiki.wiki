@@ -4,6 +4,7 @@ with new features, templates and codes to support the use cases.
 ### DICOM Correction proposals and supplements motivated/contributed by QIICR
 
 Correction proposals:
+* [CP 1366 - Correction of Relationships in Planar and Volumetric ROI Templates - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1366)
 * [CP 1386 Addition of Measurement Report Root Template for Planar and Volumetric ROIs - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1386)
 * [CP 1387 Addition of Quantity Descriptors to Real World Value Maps - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1387)
 * [CP 1388 Add Real World Value Map Reference to Measurements - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1388)
