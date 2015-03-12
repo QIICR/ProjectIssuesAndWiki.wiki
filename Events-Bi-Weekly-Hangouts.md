@@ -10,6 +10,8 @@ Attended: Andrey, Ron, Steve, Michael, Reinhard, Ethan, David, Xiao
  * need to initialize Image library (Andrey)
  * verification (David)
  * Ethan will prepare a complete set of objects for testing of code functionality and verification of consistency of the objects
+* We should add DCMTK command line tools for SR to Slicer distribution
+* RSNA connectathon discussion
 * MGH update
  * Xiao is working on T1 mapping, will be checking with Jayashree about credits
 
