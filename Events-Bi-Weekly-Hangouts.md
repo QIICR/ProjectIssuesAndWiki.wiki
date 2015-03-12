@@ -2,6 +2,17 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### March 5
+Attended: Andrey, Ron, Steve, Michael, Reinhard, Ethan, David, Xiao
+
+* Iowa use case conversion update
+ * derivation image sequence is not populated (Michael)
+ * need to initialize Image library (Andrey)
+ * verification (David)
+ * Ethan will prepare a complete set of objects for testing of code functionality and verification of consistency of the objects
+* MGH update
+ * Xiao is working on T1 mapping, will be checking with Jayashree about credits
+
 ### February 19
 
 * Update on discussion with Siemens reporting group (Steve)
