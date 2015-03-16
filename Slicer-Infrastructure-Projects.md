@@ -18,17 +18,15 @@
    * CTK: Make a test application.
    * update Slicer
 * ~~Local database maintenance tool.~~
-* Add a verification (C-Echo) tool.
-* Consider export option.
- * http://na-mic.org/Mantis/view.php?id=3163
+* ~~Consider export option.~~
 * ~~Very few patients, studies, series are visible in the DICOM browser~~
  * ~~add combobox to change the density of table views~~
   * ~~merge (https://github.com/commontk/CTK/pull/438)~~
-  * CTK side is done. Add to Slicer.
+  * ~~CTK side is done. Add to Slicer.~~
 *  Crash after query DICOM server with no filter
  * http://na-mic.org/Mantis/view.php?id=3580
-* Kill previous storescp processes when starting slicer 
- * http://na-mic.org/Mantis/view.php?id=2771
+* ~~Kill previous storescp processes when starting slicer~~ 
+ * ~~http://na-mic.org/Mantis/view.php?id=2771~~
 * DICOM retrieve should start listener 
  * http://na-mic.org/Mantis/view.php?id=1976
 * DICOM browser remove action 
