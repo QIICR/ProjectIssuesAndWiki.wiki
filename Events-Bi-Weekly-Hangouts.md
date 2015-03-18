@@ -2,6 +2,12 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### March 19
+
+Agenda
+
+* planning of the QIRR exhibit: handling industry interactions
+
 ### March 5
 Attended: Andrey, Ron, Steve, Michael, Reinhard, Ethan, David, Xiao
 
