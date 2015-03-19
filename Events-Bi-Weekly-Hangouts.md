@@ -3,10 +3,22 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ## 2015
 
 ### March 19
+Attended: David, Andrey, Steve, Ethan, Xiao, Ron
 
-Agenda
-
-* planning of the QIRR exhibit: handling industry interactions
+* Iowa use case encoding
+ * David reviewed the dataset and provided suggestions for corrections
+ * Ethan will generate another dataset with 1/more than 2 tumor sites, multiple timepoints
+* Planning of the QIRR submission: handling industry interactions
+ * David: ideally should have hands-on with each platform
+ * consider using Parallels
+ * will discuss details with confirmed participants next week
+ * Steve: matrix showing level of support for different platforms
+ * need to find RSNA rules for scientific exhibits
+* DICOM and SNOMED discussion
+* MGH
+ * Xiao contributed source code to QIICR community
+ * Will work on studying the documentation, then will follow up with Andrey about meeting
+ * Barcelona project week
 
 ### March 5
 Attended: Andrey, Ron, Steve, Michael, Reinhard, Ethan, David, Xiao
