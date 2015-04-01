@@ -2,7 +2,9 @@
 
 ### Objective
 
-To use DICOM to fully represent the datasets collected at Iowa sites.
+To use DICOM to fully represent the datasets collected at Iowa sites, as outlined in the diagram below:
+
+![](http://slicer.kitware.com/midas3/download/item/186923/QIICR_Iowa_v3_100dpi.png)
 
 ### Details
 
