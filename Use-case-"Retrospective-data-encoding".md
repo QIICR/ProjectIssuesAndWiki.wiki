@@ -37,6 +37,10 @@ This dataset does NOT contain:
   - RECIST based measurements, SUV_peak location, etc.
   - co-registered contrast-enhanced CT scan with segmentations
 
+#### Quantitative indices
+
+See [https://github.com/QIICR/ProjectIssuesAndWiki/wiki/Quantitative-Indices-Extension](Quantitative indices page)
+
 #### Locations of the tumors
 
 **Specific locations for the 3 cases**
