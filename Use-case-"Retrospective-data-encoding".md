@@ -76,7 +76,10 @@ The codes for these sites have been defined in CID 7601 ftp://medical.nema.org/m
 * Lower Alveolar Ridge
 * Salivary Gland
 
-### Remaining todo items as of Feb 10, 2015, as suggested by David
+### Notes from David
+
+All suggestions implemented in https://github.com/QIICR/Iowa2DICOM as of March 2015.
+
 For all objects generated: check for the consistency of the various dates/times for the new instances.
 
 #### SEG object
