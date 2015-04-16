@@ -2,6 +2,18 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### April 16
+
+Agenda
+
+* BWH updates
+ * RSNA QIRR abstract submitted; participants: Slicer, ePAD, ClearCanvas AIM, BrainLab, Hermes Medical, Eigen
+ * OpenConnections contract is established
+* Iowa updates
+ * posting video materials online
+* MGH updates
+ * T1 mapping ...
+
 ### March 19
 Attended: David, Andrey, Steve, Ethan, Xiao, Ron
 
