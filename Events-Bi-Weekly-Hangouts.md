@@ -4,6 +4,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ### April 16
 
+Attended: Andrey, Ron, Steve, Xiao, Jayashree, Michael
+
 Agenda
 
 * BWH updates
