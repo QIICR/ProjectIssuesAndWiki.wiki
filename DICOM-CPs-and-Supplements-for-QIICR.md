@@ -14,6 +14,11 @@ Correction proposals:
 * [CP 1392 Addition of Quantity Descriptors and Measurements for PET - Final Text](http://www.dclunie.com/dicom-status/status.html#CP1392)
 * [CP 1406 Add codes for tumor sites - Ballot](http://www.dclunie.com/dicom-status/status.html#CP1406)
 * [CP 1426 Correct condition in Pixel Measures, Plane Position and Orientation Functional Groups for Segmentation - Work](http://www.dclunie.com/dicom-status/status.html#CP1426)
+* [CP 1464 Add reference region segmentation property type - Work](http://www.dclunie.com/dicom-status/status.html#CP1464)
+* [CP 1465 Add type of finding to measurement SR templates - Work](http://www.dclunie.com/dicom-status/status.html#CP1465)
+* [CP 1465 Add type of finding to measurement SR templates - Work](http://www.dclunie.com/dicom-status/status.html#CP1465)
+* [CP 1466 Add session to measurements group - Work](http://www.dclunie.com/dicom-status/status.html#CP1466)
+* [CP 1467 Correct time point context relationship - Work](http://www.dclunie.com/dicom-status/status.html#CP1467)
 
 Supplements:
 * [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
