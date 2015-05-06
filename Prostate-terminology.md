@@ -1,6 +1,6 @@
 # Goal
 
-To support consistent encoding of the finding location for prostate MRI review, we need to be able to support various schemes for prostate gland subdivision and for encoding types of ROIs.
+To support consistent encoding of the finding location for prostate MRI review, we need to be able to support various schemes for prostate gland subdivision and for encoding types of ROIs in DICOM.
 
 # Background
 
