@@ -18,6 +18,7 @@ QIICR team Google group: https://groups.google.com/forum/#!forum/qiicr-team
 Learning git:
 * http://pcottle.github.io/learnGitBranching/
 * http://try.github.io/
+* http://nuclearsquid.com/writings/subtree-merging-and-you/
 
 [Code style guide defined by the Slicer community](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide)
 
