@@ -4,7 +4,8 @@
 ## Upcoming events
 ### 2015
 * May 27-28: ITCR annual face-to-face meeting, Sand Diego, CA
-* Une 21-24: [[Summer Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Summer_Project_Week]]
+* June 21-24: [[Summer Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Summer_Project_Week]]
+
 ## Past events
 ### 2015
 * Mar 30-31: Invited demonstrations at [[Cancer Informatics for Cancer Centers (CI4CC) Spring 2015 Symposium & Genomics Workshop|http://www.ci4cc.org/events/spring2015]], Bethesda, MD
