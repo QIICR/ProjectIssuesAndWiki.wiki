@@ -4,12 +4,12 @@
 ## Upcoming events
 ### 2015
 * May 27-28: ITCR annual face-to-face meeting, Sand Diego, CA
-
+* Une 21-24: [[Summer Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Summer_Project_Week]]
 ## Past events
 ### 2015
 * Mar 30-31: Invited demonstrations at [[Cancer Informatics for Cancer Centers (CI4CC) Spring 2015 Symposium & Genomics Workshop|http://www.ci4cc.org/events/spring2015]], Bethesda, MD
 * Feb 18: Invited lecture and 3D Slicer workshop, Stanford University
-* Jan 5-9: [[Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
+* Jan 5-9: [[Winter Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
 
 ### 2014
 * Dec 16-17: [[Slicer/QIICR workshop at Moffitt Cancer Center|http://wiki.na-mic.org/Wiki/index.php/Moffitt_2014]]
