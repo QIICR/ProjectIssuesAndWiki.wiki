@@ -15,3 +15,4 @@
 * Heuristics to help with discarding invalid BAT values
  * account for AIF BAT in the search process
  * consider the use of averaged ROI curve after discarding voxels with low uptake to constraint the search
+ * add the option to prescribe S0 map and output S0 map generated
