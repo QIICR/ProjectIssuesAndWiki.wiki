@@ -2,7 +2,7 @@
 * later (while at UBC?): revisit python code to improve
 
 ### 2. DWModeling 
-* R^2 for subset of b-values: https://github.com/SlicerProstate/SlicerProstate/issues/2
+* ~~R^2 for subset of b-values: https://github.com/SlicerProstate/SlicerProstate/issues/2~~ DONE 22 May
 
 ### 3. Prostate segmenter
 * resolve the issue related to ordering of split directions in patient space
