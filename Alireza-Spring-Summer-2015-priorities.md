@@ -5,7 +5,7 @@
 * ~~R^2 for subset of b-values: https://github.com/SlicerProstate/SlicerProstate/issues/2~~ DONE 22 May
 
 ### 3. Prostate segmenter
-* resolve the issue related to ordering of split directions in patient space
+* ~~resolve the issue related to ordering of split directions in patient space~~ DONE 28 May
 * https://github.com/mehrtash/ProstateSegmenter
 
 ### 4. Slicer annotations
