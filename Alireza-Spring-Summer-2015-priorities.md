@@ -1,5 +1,6 @@
 ### 1. Submit BAT paper
 * later (while at UBC?): revisit python code to improve
+* Status: get edits from Nina - June 5, send to all co-authors week after
 
 ### 2. DWModeling 
 * ~~R^2 for subset of b-values: https://github.com/SlicerProstate/SlicerProstate/issues/2~~ DONE 22 May
