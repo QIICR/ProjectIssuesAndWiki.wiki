@@ -7,6 +7,7 @@
 
 ### 3. Prostate segmenter
 * ~~resolve the issue related to ordering of split directions in patient space~~ DONE 28 May
+* Initialize IS axis as the vector through centroids of first/last segmentations on axial slices?
 * https://github.com/mehrtash/ProstateSegmenter
 
 ### 4. Slicer annotations
