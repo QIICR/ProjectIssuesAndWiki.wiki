@@ -23,3 +23,4 @@
 ### 6. DICOM browser issues
 * Delete series capability and popup menu: http://www.na-mic.org/Bug/view.php?id=3792 - effort: moderate, priority: high
 * Warn the user about the warnings for loadable in Simple mode: http://www.na-mic.org/Bug/view.php?id=3726 - effort: moderate
+* See https://github.com/commontk/CTK/blob/master/Libs/DICOM/Core/ctkDICOMDatabase.h
