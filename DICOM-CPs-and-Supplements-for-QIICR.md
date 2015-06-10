@@ -16,7 +16,6 @@ Correction proposals:
 * [CP 1426 Correct condition in Pixel Measures, Plane Position and Orientation Functional Groups for Segmentation - Final text](http://www.dclunie.com/dicom-status/status.html#CP1426)
 * [CP 1464 Add reference region segmentation property type - Work](http://www.dclunie.com/dicom-status/status.html#CP1464)
 * [CP 1465 Add type of finding to measurement SR templates - Work](http://www.dclunie.com/dicom-status/status.html#CP1465)
-* [CP 1465 Add type of finding to measurement SR templates - Work](http://www.dclunie.com/dicom-status/status.html#CP1465)
 * [CP 1466 Add session to measurements group - Work](http://www.dclunie.com/dicom-status/status.html#CP1466)
 * [CP 1467 Correct time point context relationship - Work](http://www.dclunie.com/dicom-status/status.html#CP1467)
 * [CP 1496 Add Tracking Identifier and UID to Segmentation Instances - Work](http://www.dclunie.com/dicom-status/status.html#CP1496)
