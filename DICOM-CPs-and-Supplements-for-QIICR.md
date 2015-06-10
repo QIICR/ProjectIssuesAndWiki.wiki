@@ -20,5 +20,6 @@ Correction proposals:
 * [CP 1466 Add session to measurements group - Work](http://www.dclunie.com/dicom-status/status.html#CP1466)
 * [CP 1467 Correct time point context relationship - Work](http://www.dclunie.com/dicom-status/status.html#CP1467)
 * [CP 1496 Add Tracking Identifier and UID to Segmentation Instances - Work](http://www.dclunie.com/dicom-status/status.html#CP1496)
+
 Supplements:
 * [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
