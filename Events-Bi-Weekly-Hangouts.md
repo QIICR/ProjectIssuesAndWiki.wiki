@@ -2,6 +2,16 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### June 11
+
+Items to discuss:
+* any outstanding issues for the progress report from subs
+* clarify DSC data format
+* coordinate Iowa final dataset verification strategy
+* DCMTK 
+ * review integration updates, if any
+ * private dictionary
+
 ### April 16
 
 Attended: Andrey, Ron, Steve, Xiao, Jayashree, Michael
