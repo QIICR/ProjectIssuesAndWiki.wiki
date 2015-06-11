@@ -11,6 +11,7 @@ Items to discuss:
 * DCMTK 
  * review integration updates, if any
  * private dictionary
+* Dockers demo from Artem?
 
 ### April 16
 
