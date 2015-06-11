@@ -4,14 +4,19 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ### June 11
 
-Items to discuss:
-* any outstanding issues for the progress report from subs
+Attended: Andrey, Jayashree, Michael, Steve, Xiao
+
+Minutes:
+* DCMTK private dictionary handling
+ * need to set DCMDICTPATH, can also set programmatically - can consider adding to CTK, Michael will follow up
 * clarify DSC data format
-* coordinate Iowa final dataset verification strategy
-* DCMTK 
- * review integration updates, if any
- * private dictionary
-* Dockers demo from Artem?
+ * Xiao and Jayashree will follow up on the tag to be used for parsing for the "simple" case 
+ * Xiao will test Slicer DWIConvert on a Mosaic dataset, will coordinate with Steve if help is needed
+ * Steve will investigate putting together a "proper format" using legacy enhanced multiframe MR object
+* Dockers discussion
+ * Steve demonstrated some work done by Australia collaborators: Slicer running from a Docker container/virtual machine/VNC with the interface streaming into web browser
+ * Jayashree will plan a demo of MGH Dockers work in the future
+* We will need to cancel the next hangout since people will be in Barcelona for the project week
 
 ### April 16
 
