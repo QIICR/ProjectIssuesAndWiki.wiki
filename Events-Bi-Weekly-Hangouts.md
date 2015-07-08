@@ -2,6 +2,11 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### July 9
+Agenda:
+* discuss the topic of encoding measurements using TID 1419 https://groups.google.com/forum/#!topic/qiicr-team/Fct9g3mE6YI
+* finalize standing issues for Iowa use case (3 issues identified by David in email)
+
 ### June 11
 
 Attended: Andrey, Jayashree, Michael, Steve, Xiao
