@@ -3,9 +3,17 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ## 2015
 
 ### July 9
-Agenda:
+Attended: Steve, David, Andrey, Reinhard, Jayashree, Karl, Ron, Michael
+
+Minutes:
 * discuss the topic of encoding measurements using TID 1419 https://groups.google.com/forum/#!topic/qiicr-team/Fct9g3mE6YI
+ * David: there will be 2 types of users: those who use/slightly modify established tools like Slicer, and those that start from scratch; the first should be able to follow the examples and code, it would be hard to support the second group
+ * Reinhard: how will this data be actually used? Could consider converters to CSV, utilize Chronicle to explore this data, can be used for challenges that include clinical data
 * finalize standing issues for Iowa use case (3 issues identified by David in email)
+ * discussed and the updated plan has already been sent to Andrey by David
+* Slicer DCMTK private dictionary integration
+ * Michael identified behavior that was not quite expected (dicom.dic is not read from file), will work to provide a fix that would enable to build in both standard and private dictionaries
+ * integration of dcmtk/seg is in progress
 
 ### June 11
 
