@@ -2,6 +2,12 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### July 23
+Agenda
+* Iowa multiple time points dataset - discuss
+* Experiments with SR conversion and visualization
+* Updates on DCMTK dictionary handling
+
 ### July 9
 Attended: Steve, David, Andrey, Reinhard, Jayashree, Karl, Ron, Michael
 
