@@ -3,10 +3,15 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ## 2015
 
 ### July 23
+Attended: Steve, Reinhard, Andrey, Ron, Jayashree, Xiao
+
 Agenda
-* Iowa multiple time points dataset - discuss
+* Iowa multiple time points dataset
+ * relatively few patients (22?) had followup scans
+ * can add the previously shared cases with ~4 followup scans
+ * plan to push the data to TCIA as soon as possible, processing of clinical SRs may require extra time as TCIA staff needs to consider extra patient data issues
 * Experiments with SR conversion and visualization
-* Updates on DCMTK dictionary handling
+ * Looked interesting to Reinhard, will discuss with the Iowa group
 
 ### July 9
 Attended: Steve, David, Andrey, Reinhard, Jayashree, Karl, Ron, Michael
