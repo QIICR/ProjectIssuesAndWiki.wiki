@@ -2,6 +2,14 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### Aug 20
+
+Agenda
+* Software provenance
+* DCMTK status
+* TCIA data submission updates
+* other updates
+
 ### July 23
 Attended: Steve, Reinhard, Andrey, Ron, Jayashree, Xiao
 
