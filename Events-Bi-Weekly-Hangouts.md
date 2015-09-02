@@ -2,6 +2,18 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### Sep 3
+
+Agenda
+* MGH updates
+* DCMTK integration updates - integrated!
+ * any follow up on the multiframe call we had on Monday, if needed
+* Software provenance
+ * PROV diagram
+ * discuss application of TID xxx21 to the Iowa use case
+* TCIA Iowa data sharing updates/status
+* Iowa conversion scripts (follow up with Ethan)
+
 ### Aug 20
 
 Agenda
