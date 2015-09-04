@@ -4,15 +4,24 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ### Sep 3
 
-Agenda
+Attended: Andrey, Reinhard, David, Steve, Michael, Jayashree, Karl, Xiao
+
+Minutes
 * MGH updates
+ * code for T1 mapping CPP, PkModeling + T1 mapping and DSC modeling is posted under Xiao's github account
+ * agreed python version of T1 mapping should be removed and replaced by the CPP version, Xiao will make a pull request
+ * discussed procedures for working with the code: agreed as a general principle code should be hosted under QIICR organization, commits should follow Slicer rules, and should be done regularly
 * DCMTK integration updates - integrated!
- * any follow up on the multiframe call we had on Monday, if needed
+ * Integration of the new DCMTK with Slicer is on the way
 * Software provenance
- * PROV diagram
- * discuss application of TID xxx21 to the Iowa use case
+ * discussed PROV diagram experiments
+ * discussed application of TID xxx21 to the Iowa use case: David prepared a new iteration of the supplement, need to update instantiation, coordinate with a smaller group that should probably include Satra, Karl, Joerg
+ * Steve will work on software package provenance SR for Slicer
 * TCIA Iowa data sharing updates/status
+ * clinical data is limited access available (need to supply TCIA user ID to access)
+ * SEG/RWVM/SR are on the way, small delay since they need to go over a different route while submitting
 * Iowa conversion scripts (follow up with Ethan)
+ * agreed it makes sense to upload the scripts to github
 
 ### Aug 20
 
