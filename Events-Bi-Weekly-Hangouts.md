@@ -2,6 +2,12 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### Oct 15
+
+Agenda
+* site updates
+* discuss publishing venue for the Iowa article
+
 ### Sep 3
 
 Attended: Andrey, Reinhard, David, Steve, Michael, Jayashree, Karl, Xiao
