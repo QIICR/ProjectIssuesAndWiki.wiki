@@ -2,6 +2,13 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2015
 
+### Oct 29
+
+Agenda
+* Iowa paper updates
+* enhanced MR updates
+* other site updates
+
 ### Oct 15
 
 Agenda
