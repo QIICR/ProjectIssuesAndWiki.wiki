@@ -3,11 +3,13 @@
 
 ## Upcoming events
 ### 2015
-* May 27-28: ITCR annual face-to-face meeting, Sand Diego, CA
-* June 21-24: [[Summer Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Summer_Project_Week]]
+* November 26 - December 4: A number of QIICR and 3D Slicer events take place at the 101th Annual Meeting of the Radiological Society of North America, RSNA 2015, Chicago, IL. See the full schedule [[here|http://wiki.na-mic.org/Wiki/index.php/RSNA_2015]]
 
 ## Past events
 ### 2015
+* October 19-21: Fall 2015 CI4CC Symposium and Workshop: Quantitative Image Informatics for Cancer Research (QIICR) presentation by Andrey Fedorov ([[slides|https://goo.gl/MDq0u8]]), San Diego, CA
+* May 27-28: ITCR annual face-to-face meeting, Sand Diego, CA
+* June 21-24: [[Summer Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Summer_Project_Week]]
 * Mar 30-31: Invited demonstrations at [[Cancer Informatics for Cancer Centers (CI4CC) Spring 2015 Symposium & Genomics Workshop|http://www.ci4cc.org/events/spring2015]], Bethesda, MD
 * Feb 18: Invited lecture and 3D Slicer workshop, Stanford University
 * Jan 5-9: [[Winter Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Winter_Project_Week]]
