@@ -4,6 +4,7 @@
 ## Upcoming events
 ### 2016
 * Jan 4-8: [[Winter Project week in Boston|http://wiki.na-mic.org/Wiki/index.php/2016_Winter_Project_Week]]
+
 ## Past events
 ### 2015
 * November 26 - December 4: A number of QIICR and 3D Slicer events took place at the 101th Annual Meeting of the Radiological Society of North America, RSNA 2015, Chicago, IL. See the full schedule [[here|http://wiki.na-mic.org/Wiki/index.php/RSNA_2015]]
