@@ -9,9 +9,9 @@
 ### 2015
 * November 26 - December 4: A number of QIICR and 3D Slicer events took place at the 101th Annual Meeting of the Radiological Society of North America, RSNA 2015, Chicago, IL. See the full schedule [[here|http://wiki.na-mic.org/Wiki/index.php/RSNA_2015]]
  * RSNA refresher course RCA22: A Practical Introduction to Structured Reporting Tools and Resources
-Justin Kirby, Pattanasak Mongkolwat, Daniel L. Rubin, David A. Clunie, Andriy Fedorov [[slides by Andrey Fedorov|http://dx.doi.org/10.6084/m9.figshare.1618826]]
- * RSNA refresher course RC825B: Quantitative Image Analysis Tools: Informatics tools and databases [[slides by Andrey Fedorov|http://dx.doi.org/10.6084/m9.figshare.1618827]]
- * Quantitative Imaging Reading Room exhibit: Interoperable communication of quantitative image analysis results using DICOM standard [[poster|http://dx.doi.org/10.6084/m9.figshare.1619877]]
+Justin Kirby, Pattanasak Mongkolwat, Daniel L. Rubin, David A. Clunie, Andriy Fedorov ([[slides by Andrey Fedorov|http://dx.doi.org/10.6084/m9.figshare.1618826]])
+ * RSNA refresher course RC825B: Quantitative Image Analysis Tools: Informatics tools and databases ([[slides by Andrey Fedorov|http://dx.doi.org/10.6084/m9.figshare.1618827]])
+ * Quantitative Imaging Reading Room exhibit: Interoperable communication of quantitative image analysis results using DICOM standard ([[poster|http://dx.doi.org/10.6084/m9.figshare.1619877]])
 * October 19-21: Fall 2015 CI4CC Symposium and Workshop: Quantitative Image Informatics for Cancer Research (QIICR) presentation by Andrey Fedorov ([[slides|https://goo.gl/MDq0u8]]), San Diego, CA
 * May 27-28: ITCR annual face-to-face meeting, Sand Diego, CA
 * June 21-24: [[Summer Project Week 2015|http://wiki.na-mic.org/Wiki/index.php/2015_Summer_Project_Week]]
