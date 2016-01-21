@@ -1,5 +1,12 @@
 _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:00 Eastern time_
 
+## 2016
+
+### Jan 21
+
+Agenda
+* Updates: RSNA, Project week, site updates
+
 ## 2015
 
 ### Oct 29
