@@ -6,6 +6,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 Agenda
 * Updates: RSNA, Project week, site updates
+* Next steps with the PeerJ Preprint
+* Questions to Iowa: reference to Med Phys, upload the video, any issue from Christian?
 
 ## 2015
 
