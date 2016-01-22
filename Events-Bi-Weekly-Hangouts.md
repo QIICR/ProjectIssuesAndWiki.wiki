@@ -4,10 +4,21 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ### Jan 21
 
+Attended: Andrey, Ron, Steve, Jayashree, David, Michael, Xiao, Reinhard
+
 Agenda
 * Updates: RSNA, Project week, site updates
 * Next steps with the PeerJ Preprint
 * Questions to Iowa: reference to Med Phys, upload the video, any issue from Christian?
+
+Minutes
+* QIICR session at the 2016 Project week: http://wiki.na-mic.org/Wiki/index.php/2016_Winter_Project_Week/Breakout_Sessions/QIICRTools
+* Support of fractional segmentations: not in the immediate scope of QIICR; all API should be in place in DCMTK to write a converter
+* DICOM-AIM harmonization: updates from David, actual work has not yet commenced
+* next steps with the Iowa data: Steve to work on web/Slicer integrated demo
+* next steps with the PeerJ Preprint; the group is leaning towards publishing quickly, PeerJ is a good destination
+* Ok to make the Iowa tutorial video public
+* Legacy enhanced MR: Michael is working on the implementation, the plan is to have the API ready within a month
 
 ## 2015
 
