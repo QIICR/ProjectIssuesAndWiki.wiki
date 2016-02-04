@@ -8,12 +8,12 @@ Attended: Andrey, Steve, Jayashree, Xiao, Reinhard
 
 Minutes
 * MGH
-** working on evaluation of DSC and comparison with NordicIce
-** will work on the outline of the testing/evaluation approach and communicate to Andrey before the next hangout
+ * working on evaluation of DSC and comparison with NordicIce
+ * will work on the outline of the testing/evaluation approach and communicate to Andrey before the next hangout
 * Iowa
-** agreed to apply the conversion tools to the QIN PET challenge; Andrey is working on the next iteration of the tools
-** follow up on Christian email
-** will share video tutorial
+ * agreed to apply the conversion tools to the QIN PET challenge; Andrey is working on the next iteration of the tools
+ * follow up on Christian email
+ * will share video tutorial
 
 ### Jan 21
 
