@@ -2,6 +2,33 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2016
 
+### March 31
+
+Attended: Andrey, Steve, Ron, David, Reinhard, Jayashree, Xiao, Karl
+
+Minutes
+* Raul use case
+* RSNA QIRR abstract
+* PeerJ revision updates
+* RSNA PI-RADS abstract
+* DICOM as a replacement for the Slicer MRML scene
+ * new supplement 190 volumetric presentation states appears to be very relevant and capable (only limitation identified on the spot is that surface models cannot be composed with the VR state)
+ * consider in conjunction with DICOM Hanging protocols and DICOM Structured display
+
+Action items:
+* Andrey
+ * share Raul's use case details with David
+ * work on the overall project vision diagram
+ * RSNA submission
+ * discuss with Michael the reasons why QIICR development in DCMTK is low-prioritized and how this can be remedied
+* David
+ * PeerJ revision review
+* Steve
+ * review DICOM Supp 190 http://www.dclunie.com/dicom-status/status.html#supplement190
+ * follow up on the work David did for converting SRs to CSV
+* Jayashree
+ * follow up with Andrey to schedule a meeting to discuss MGH plans and timeline
+
 ### Feb 4
 
 Attended: Andrey, Steve, Jayashree, Xiao, Reinhard
