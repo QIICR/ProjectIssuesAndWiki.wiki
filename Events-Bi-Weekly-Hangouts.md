@@ -2,6 +2,19 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2016
 
+### April 14
+
+Attended: Andrey, Steve, Ron, Reinhard, Karl
+
+Minutes
+* Issues related to Slicer development raised by Reinhard
+ * it is very limiting to not have notifications when a test breaks (see https://github.com/Kitware/CDash/issues/303)
+ * preparation for a release: need to monitor slicer-devel
+ * how to reference an extension? documentation wiki page is recommended
+* Steve: CIP use case - would be desirable to encode levelset in addition to the segmentation, distance parametric map?
+* How to save data? Ron: centralized location. Andrey: this works for advanced users, but for workflow-oriented users integrated or transparent save may be more desirable. Steve: syngo workflow - on exit ask the user to discard or save the results.
+* Steve discussed experiments with continuous capture of the scene operations at the level of individual nodes for the CaseHub NAC effort
+
 ### March 31
 
 Attended: Andrey, Steve, Ron, David, Reinhard, Jayashree, Xiao, Karl
