@@ -2,6 +2,13 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ## 2016
 
+### June 9
+
+Agenda
+* Demo of the web app for populating SEG metadata
+* Iowa plans for the remaining years discussion
+* MGH questions re installing extension in GUI-less mode
+
 ### April 14
 
 Attended: Andrey, Steve, Ron, Reinhard, Karl
