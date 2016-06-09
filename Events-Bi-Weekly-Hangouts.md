@@ -5,7 +5,8 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 ### June 9
 
 Agenda
-* Demo of the web app for populating SEG metadata
+* Web app for populating SEG metadata
+* Testing correctness of DICOM conversion in dcmqi
 * Iowa plans for the remaining years discussion
 * MGH questions re installing extension in GUI-less mode
 
