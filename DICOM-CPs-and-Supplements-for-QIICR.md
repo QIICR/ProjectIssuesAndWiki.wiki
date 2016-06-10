@@ -19,6 +19,9 @@ Correction proposals:
  13. [CP 1466 Add session to measurements group - Work](http://www.dclunie.com/dicom-status/status.html#CP1466)
  14. [CP 1467 Correct time point context relationship - Work](http://www.dclunie.com/dicom-status/status.html#CP1467)
  15. [CP 1496 Add Tracking Identifier and UID to Segmentation Instances - Work](http://www.dclunie.com/dicom-status/status.html#CP1496)
+ 16. [CP 1522 Order is not significant for subordinate measurement templates](http://www.dclunie.com/dicom-status/status.html#CP1522)
+ 17. [CP 1591 Allow multiple finding sites for single regions of interest in measurement templates and segmentations](http://www.dclunie.com/dicom-status/status.html#CP1591)
+ 18. [CP 1592 Add codes for prostatic segmental anatomy - Work](http://www.dclunie.com/dicom-status/status.html#CP1592)
 
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
