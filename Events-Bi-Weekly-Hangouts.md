@@ -4,11 +4,21 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 
 ### June 9
 
+Attended: Andrey, Steve, David, Jayashree, Karl, Michael, Reinhard, Christian
+
 Agenda
 * Web app for populating SEG metadata
+ * http://qiicr.org/dcmqi
 * Testing correctness of DICOM conversion in dcmqi
+ * 
 * Iowa plans for the remaining years discussion
+ * 
 * MGH questions re installing extension in GUI-less mode
+ * Suggested Artem to manually download the matching extension package
+* Tutorials - SPIE?
+ * http://spie.org/Documents/ConferencesExhibitions/MI16-Final-lr.pdf
+ * http://spie.org/conferences-and-exhibitions/medical-imaging
+ * probably not for this year, but consider for the next one
 
 ### April 14
 
