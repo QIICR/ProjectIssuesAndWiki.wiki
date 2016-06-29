@@ -5,6 +5,7 @@ _Bi-weekly QIICR hangouts are scheduled every even Thursday of the month at 10:0
 To be discussed:
 * support of terminology selection in Slicer/CTK
  * http://wiki.na-mic.org/Wiki/index.php/2016_Summer_Project_Week/Segmentation_Editor_and_Terminology
+* initialization of imageFlavor/derivedPixelContrast for Parametric Map IOD
 
 ### June 9
 
