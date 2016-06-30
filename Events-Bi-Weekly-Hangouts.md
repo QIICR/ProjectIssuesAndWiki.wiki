@@ -6,6 +6,8 @@ To be discussed:
 * support of terminology selection in Slicer/CTK
  * http://wiki.na-mic.org/Wiki/index.php/2016_Summer_Project_Week/Segmentation_Editor_and_Terminology
 * initialization of imageFlavor/derivedPixelContrast for Parametric Map IOD
+* procedure reported for TID1500
+ * http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_100.html
 
 ### June 9
 
