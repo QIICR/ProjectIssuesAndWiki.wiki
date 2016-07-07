@@ -8,6 +8,7 @@ To be discussed:
 * initialization of imageFlavor/derivedPixelContrast for Parametric Map IOD
 * procedure reported for TID1500
  * http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_100.html
+ * https://github.com/QIICR/dcmqi/issues/30
 
 ### June 9
 
