@@ -4,9 +4,16 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 ### Aug 18
 
+Attended: Andrey, David, Steve, Ron, Reinhard, Jayashree, Andrew, Karl
+
 Agenda:
 * MGH demo
 * dcmqi updates
+
+Action items:
+* tutorial on how to set up VNC based Slicer (Steve and Jayashree)
+* followup demo of the contouring process by Elizabeth
+
 
 ### June 9
 
