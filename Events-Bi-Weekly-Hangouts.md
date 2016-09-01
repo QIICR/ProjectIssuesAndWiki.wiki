@@ -2,6 +2,14 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 ## 2016
 
+### Sept 1
+
+Attended:
+
+Agenda:
+* follow up on the topics discussed last time
+* issues with QIN-HEADNECK segmentations reported by SFU
+
 ### Aug 18
 
 Attended: Andrey, David, Steve, Ron, Reinhard, Jayashree, Andrew, Karl
