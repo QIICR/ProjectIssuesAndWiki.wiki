@@ -9,6 +9,7 @@ Attended:
 Agenda:
 * follow up on the topics discussed last time
 * issues with QIN-HEADNECK segmentations reported by SFU
+* dcmqi status updates
 
 ### Aug 18
 
