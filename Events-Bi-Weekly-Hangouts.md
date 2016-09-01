@@ -4,13 +4,21 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 ### Sept 1
 
-Attended:
+Attended: Steve, Reinhard, David, Andrew, Karl, Andrey
 
-Agenda:
+Minutes:
 * follow up on the topics discussed last time
+ * Steve will work with Andrew on the docker setup
+ * Andrew will document the process in a tutorial
 * issues with QIN-HEADNECK segmentations reported by SFU
+ * issue appears to have been introduced in the Reporting module (followup communication from Andrey)
 * dcmtk status updates
+ * paramaps in the OFFIS testing branch
 * dcmqi status updates
+ * tid1500 conversion documentation sent to Daniel Rubin 
+
+Open questions:
+* plans for MGH to release the data
 
 ### Aug 18
 
