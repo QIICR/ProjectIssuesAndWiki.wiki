@@ -22,6 +22,8 @@ Correction proposals:
  16. [CP 1522 Order is not significant for subordinate measurement templates](http://www.dclunie.com/dicom-status/status.html#CP1522)
  17. [CP 1591 Allow multiple finding sites for single regions of interest in measurement templates and segmentations](http://www.dclunie.com/dicom-status/status.html#CP1591)
  18. [CP 1592 Add codes for prostatic segmental anatomy - Work](http://www.dclunie.com/dicom-status/status.html#CP1592)
-
+[CP 1645 Add Unassigned Shared and Per-Frame Converted Attributes functional groups to Parametric Map]((http://www.dclunie.com/dicom-status/status.html#CP1645)
+19. [CP 1647 Correct SNOMED lesion codes and synonyms ](http://www.dclunie.com/dicom-status/status.html#CP1647)
+20. [CP 1648 Correct requirement for conversion source in legacy converted images and tractography results](http://www.dclunie.com/dicom-status/status.html#CP1648)
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
