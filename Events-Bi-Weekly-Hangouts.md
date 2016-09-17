@@ -2,6 +2,16 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 ## 2016
 
+### Sept 15
+
+Attended: Andrey, Steve, Reinhard, Jayashree, Michael, Andrew
+
+Minutes:
+* DWI parameters CP update
+* dcmqi update
+* discussion on the design of the revised Reporting module
+* update on running Slicer from Docker
+
 ### Sept 1
 
 Attended: Steve, Reinhard, David, Andrew, Karl, Andrey
