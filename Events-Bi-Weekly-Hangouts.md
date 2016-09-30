@@ -2,6 +2,21 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 ## 2016
 
+### To be discussed
+
+* AMIA submission
+* David SEG viewer usage in the context of RSNA DICOM4QI
+* Reporting demo and feedback
+
+### Sept 29
+
+Attended: Andrey, Christian, Reinhard, Jayashree, Andrew, Karl
+
+Minutes:
+* no demo of Reporting since David and Steve are away
+* Reinhard - discussion of DICOM encoding for ophtalmology applications - Andrey followed up with Andreas
+* Jayashree - updates on the segmentation workflow development, data sharing plans - Andrey followed up with email about the details
+
 ### Sept 15
 
 Attended: Andrey, Steve, Reinhard, Jayashree, Michael, Andrew
