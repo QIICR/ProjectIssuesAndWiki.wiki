@@ -7,6 +7,8 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 * AMIA submission
 * David SEG viewer usage in the context of RSNA DICOM4QI
 * Reporting demo and feedback
+* Reconciliation of the Slicer GenericAnatomy terminology https://github.com/QIICR/dcmqi/issues/95
+* Handling of image slice spacing https://github.com/QIICR/dcmqi/pull/89
 
 ### Sept 29
 
