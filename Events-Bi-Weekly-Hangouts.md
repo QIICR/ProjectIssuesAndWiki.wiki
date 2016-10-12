@@ -9,6 +9,10 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 * Reporting demo and feedback
 * Reconciliation of the Slicer GenericAnatomy terminology https://github.com/QIICR/dcmqi/issues/95
 * Handling of image slice spacing https://github.com/QIICR/dcmqi/pull/89
+* use of units in Slicer: https://github.com/Slicer/Slicer/pull/592#issuecomment-253240575
+ * communication of dictionaries
+ * abbreviations from category/type/modifier and units meaning to human readable
+* support of terminology selection in Slicer (Csaba work)
 
 ### Sept 29
 
