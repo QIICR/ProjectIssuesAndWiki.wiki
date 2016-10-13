@@ -2,17 +2,29 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 ## 2016
 
-### To be discussed
+### Oct 13
 
+Attended: Andrey, Jasyashree, Andrew, David, Michael, Steve
+
+Minutes:
 * AMIA submission
+ * David saw it, looks ok, we should consider promoting DICOM4QI as the new name for the RSNA activity
 * David SEG viewer usage in the context of RSNA DICOM4QI
-* Reporting demo and feedback
+ * most likely, Andrey failed in earlier tests because image had to be converted to multiframe first
+ * Andrey will try the workflow with multiframe conversion and will follow up with David if there are issues
+* Reporting and Terminology support demo and feedback
+ * looks good overall, no specific feedback noted at this time
 * Reconciliation of the Slicer GenericAnatomy terminology https://github.com/QIICR/dcmqi/issues/95
+ * David will work on this as part of developing an automated approach for generating this JSON from the standard directly
 * Handling of image slice spacing https://github.com/QIICR/dcmqi/pull/89
+ * all in agreement that it makes sense to refuse acceptance of a SEG when neither SliceThickness or SpacingBetweenSlices is present
 * use of units in Slicer: https://github.com/Slicer/Slicer/pull/592#issuecomment-253240575
  * communication of dictionaries
  * abbreviations from category/type/modifier and units meaning to human readable
-* support of terminology selection in Slicer (Csaba work)
+ * David suggested for now to use manually populated table with meaningful abbreviated tuples, in the future might consider adding to standard
+ * for the segmentation category/type, Slicer label in most cases is just lower cased code meaning for the type, prefixed with the left/right modifier
+ * David plans to review how laterality modifier is communicated; potentially, the structure of the dictionary can be simplified by specifying whether certain concept is paired or not
+
 
 ### Sept 29
 
