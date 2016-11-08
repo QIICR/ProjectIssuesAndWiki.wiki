@@ -2,10 +2,15 @@
 * [[Bi-weekly project calls (via Google Hangouts)|Events-Bi-Weekly-Hangouts]]
 
 ## Upcoming events
+### 2017
+* Jan 9-13: [[Winter Project week in Boston|http://wiki.na-mic.org/Wiki/index.php/2017_Winter_Project_Week]]
+
 ### 2016
-* Jan 4-8: [[Winter Project week in Boston|http://wiki.na-mic.org/Wiki/index.php/2016_Winter_Project_Week]]
+* [[RSNA 2016|http://rsna2016.org]]
 
 ## Past events
+### 2016
+* Jan 4-8: [[Winter Project week in Boston|http://wiki.na-mic.org/Wiki/index.php/2016_Winter_Project_Week]]
 ### 2015
 * November 26 - December 4: A number of QIICR and 3D Slicer events took place at the 101th Annual Meeting of the Radiological Society of North America, RSNA 2015, Chicago, IL. See the full schedule [[here|http://wiki.na-mic.org/Wiki/index.php/RSNA_2015]]
  * RSNA refresher course RCA22: A Practical Introduction to Structured Reporting Tools and Resources
