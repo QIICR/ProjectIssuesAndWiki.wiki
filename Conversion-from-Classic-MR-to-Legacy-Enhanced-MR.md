@@ -27,3 +27,13 @@
     * Respiratory Synchronization
     * Bulk Motion Synchronization
     * Specimen
+
+# Open Implementation Questions
+
+* Do we only need a convenient API to create the Legacy Converted Enhanced MR objects or also convenient getters() nd setters() to access its data?
+  * i.e. do we need an API like for existing modules in dcmiod and functional groups in dcmfg? In that case there is possible extra effort for adapting the existing code generator, and write the Legacy Converted Enhanced MR IOD class (only partially generated)
+    * Missing modules in dcmiod: Clinical Trial Patient, Clinical Trial Study, Clinical Trial Series, MR Series, Contrast/Bolus, Cardiac Synchronization, Device, Enhanced MR Image
+    * Missing functional groups in dcmfg: Referenced Image, Cardiac Synchronization, MR Image Frame Type, Unassigned Shared Converted Attributes, Unassigned Per-Frame Converted Attributes, Image Frame Conversion Source
+* Perform DICOM hierarchy consistency checks? Patient info (ID, name, birth date, ...), Study info (UID, date, description, ...), Series level info, Image info like rows/cols, color model, bit depth, ...
+* Take over private data? I guess yes (as noted in the standard)
+* More questions in PDF from David (link?)
