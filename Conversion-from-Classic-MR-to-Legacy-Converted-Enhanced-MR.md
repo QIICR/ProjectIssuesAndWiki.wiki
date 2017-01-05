@@ -1,3 +1,8 @@
+# Existing Work
+
+* David has collected all the data structure along with the basic conversion rules in PDF format
+  * The [scripts and the PDF can be found here](https://github.com/QIICR/WorkingDocuments).
+
 # Planning
 
 * In January (-> Effort: a few days):
