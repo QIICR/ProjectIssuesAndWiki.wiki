@@ -3,6 +3,7 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 TODO:
 * MICCAI 2017 tutorial planning
 * SEG vs RTSS: best way to explain differences
+* Michael MF work
 
 ## 2016
 
