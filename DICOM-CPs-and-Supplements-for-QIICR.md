@@ -25,6 +25,7 @@ Correction proposals:
  19. [CP 1645 Add Unassigned Shared and Per-Frame Converted Attributes functional groups to Parametric Map](http://www.dclunie.com/dicom-status/status.html#CP1645)
  20. [CP 1647 Correct SNOMED lesion codes and synonyms ](http://www.dclunie.com/dicom-status/status.html#CP1647)
  21. [CP 1648 Correct requirement for conversion source in legacy converted images and tractography results](http://www.dclunie.com/dicom-status/status.html#CP1648)
+ 22. [CP 1665 Add MR Diffusion Model Quantities and Parameters for Parametric Maps and ROI Measurements​](http://www.dclunie.com/dicom-status/status.html#CP1665)
 
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
