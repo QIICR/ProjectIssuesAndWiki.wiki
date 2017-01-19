@@ -3,6 +3,8 @@
 * David has collected all the data structure along with the basic conversion rules in PDF format
   * The [scripts and the PDF can be found here](https://github.com/QIICR/WorkingDocuments).
 
+* [Example Multiframe MR objects from NEMA](ftp://medical.nema.org/MEDICAL/Dicom/Multiframe/MR/)
+
 # Planning
 
 ## Concept (3 Weeks)
