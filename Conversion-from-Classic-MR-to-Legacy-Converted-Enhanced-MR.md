@@ -87,6 +87,6 @@ Open questions besides those noted above:
 * What are the issues with private data?
 * More questions in PDF from David (see link at the top of the page)
 
-# Input for Discussion 2017-01-19
+# Possible Discussion Topics 2017-01-19
 
 * Which uses case(s) are most relevant for QIICR?
