@@ -8,6 +8,7 @@
 ## Concept (3 Weeks)
 
 * Conceptual work, ideas:
+  * Select one or two use cases with QIICR team that should be solved in this project year.
   * Define data format and details of the steps the converter performs when converting, e.g.
     * collecting input images based on user input (which series/studies, filter based on SOP Class, ...)
     * getting all attributes from the images under conversion
@@ -20,6 +21,8 @@
     * perform conversion
     * automatically derive dimensions and stacks based on patterns in the data
       * hard code or "description language" from user?
+    * Depending on the use cases, think about the options and "levers" the user has to control and guide the conversion
+      * those options can materialize in XML profile "directives", library/commandline options, XSLT scripts working on the XML profile or the extracted input data, ...?
   * Toolchain
 
 ## Profile Creation (4 Weeks)
