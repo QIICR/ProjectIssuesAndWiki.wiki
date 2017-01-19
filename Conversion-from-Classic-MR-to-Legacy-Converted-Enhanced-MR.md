@@ -5,24 +5,50 @@
 
 # Planning
 
-* In January (-> Effort: a few days):
-  * Discussion of use cases with QIICR team
-  * Identification of user input required (directories and files to scan, info for MR Image Description Macro, maximum "parallelness jitter", ...)
-  * Try mapping ideas to desired end user API
-* End of February: Creation (partly generated from the Standard?) of default "profile" (Text? XML? JSON?) with attribute mappings (-> 4 weeks work)
-   * Should list which MR attributes will go per default to which destination within the destination Enhanced MR, and the type (1, 1C, 2, ...) of the destination attribute (and source attribute for warnings/errors?)
-   * Goal is to allow a) editing by user and b) re-use of similar profile with the same basic conversion engine (see below) for Legacy Enhanced CT or other conversions later
-* End of June: Engine that performs conversion (-> 8 weeks)
-  * Perform mapping based on profile (and decide what goes into shared and per-frame)
-  * Handle those attributes which are not directly mapped (e.g. coding of anatomy)
-  * Split into multiple Legacy Converted Enhanced MRs if required by underlying attributes (TODO: criteria? parallelness, ...)
-  * Handle cases where pixel data needs to be adapted (bit depth, MONO1 versus MONO2, more?)
-* End of August (-> ??? days / weeks): 
-  * Integration with Slicer, testing and bug fixing 
-* Before End of September: Merge into DCMTK master and DCMTK snapshot
+## Concept (3 Weeks)
+
+* Conceptual work, ideas:
+  * Define data format and details of the steps the converter performs when converting, e.g.
+    * collecting input images based on user input (which series/studies, filter based on SOP Class, ...)
+    * getting all attributes from the images under conversion
+    * check which image instances are not sufficient for conversion (partly user defined via profile, e.g. by specifying value requirements, limits, ... ?)
+    * extract all attributes into a huge table (even SQL or non-SQL DB?)
+    * check requirements (partly user-defined via profle?) applicable to whole image collection (e.g. minimum number of images, minimum number of images with a specific tag value, ...)
+    * perform tag mapppings within source data (as required by standard or desired by user)
+    * (more checks?)
+    * create destination dataset (Legacy Converted Enhanced MR)
+    * perform conversion
+    * automatically derive dimensions and stacks based on patterns in the data
+      * hard code or "description language" from user?
+  * Toolchain
+
+## Profile Creation (4 Weeks)
+
+* Generating the default profile(s) from the standard
+
+## Implementation of Basic Engine (4 Weeks)
+
+* Implement the engine that performs the basic (without user-specific stuff, ie. tag mappings, limts,...) conversion based on the profile
+
+## Implementing User Customizations (2-6 Weeks)
+
+* Code supporting the user customizations possible
+  * effort depends on what we allow there
+
+## Implementing Dimension/Stack Generation (2-6 Weeks)
+
+* Code for automatic generation of dimensions and stacks
+  * depends on what we allow there
+  * rules must be defined by experts,i.e. QIICR team
+
+## Publish to Upstream DCMTK (1 Week)
+
+* Tidy things up and checkin into DCMTK master
+* Release as part of a DCMTK snapshot
+
+## Bonus
 
 * Bonus: If time and desired:
-  * Automatic creation of dimensions / stacks
   * Bonus Functional Groups (not planned to be used in QIICR):
     * Pixel Value Transformation
     * Contrast/Bolus Usage
@@ -32,8 +58,22 @@
     * Respiratory Synchronization
     * Bulk Motion Synchronization
     * Specimen
+  * Dedicated reading API for Legacy Enhanced MR 
 
-# Open Implementation Questions
+# Milestones
+
+* TODO Date: Concept (3 weeks)
+* TODO Date: Profile Creation (4 weeks)
+* TODO Date: Implementation of Basic Engine (4 weeks)
+* TODO Date: Implementing User Customizations (2-6 weeks)
+* TODO Date: Implementing Dimension/Stack Generation (2-6 Weeks)
+* TODO Date: Publish to Upstream DCMTK (1 Week)
+
+Total efforts: 16-24 weeks
+
+# Open Questions
+
+Open questions besides those noted above: 
 
 * Do we only need a convenient API to create the Legacy Converted Enhanced MR objects or also convenient getters() and setters() to access its data?
   * i.e. do we need an API like for existing modules in dcmiod and functional groups in dcmfg? In that case there is possible extra effort for adapting the existing code generator, and write the Legacy Converted Enhanced MR IOD class (only partially generated)
@@ -41,4 +81,4 @@
     * Missing functional groups in dcmfg: Referenced Image, Cardiac Synchronization, MR Image Frame Type, Unassigned Shared Converted Attributes, Unassigned Per-Frame Converted Attributes, Image Frame Conversion Source
 * Perform DICOM hierarchy consistency checks? Patient info (ID, name, birth date, ...), Study info (UID, date, description, ...), Series level info, Image info like rows/cols, color model, bit depth, ...
 * Take over private data? I guess yes (as noted in the standard)
-* More questions in PDF from David (<inset link>)
+* More questions in PDF from David (see link at the top of the page)
