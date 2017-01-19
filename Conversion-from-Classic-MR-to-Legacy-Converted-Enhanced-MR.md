@@ -15,14 +15,15 @@
     * check which image instances are not sufficient for conversion (partly user defined via profile, e.g. by specifying value requirements, limits, ... ?)
     * extract all attributes into a huge table (even SQL or non-SQL DB?)
     * check requirements (partly user-defined via profle?) applicable to whole image collection (e.g. minimum number of images, minimum number of images with a specific tag value, ...)
-    * perform tag mapppings within source data (as required by standard or desired by user)
+    * perform tag mappings within source data (as required by standard or desired by user)
     * (more checks?)
     * create destination dataset (Legacy Converted Enhanced MR)
-    * perform conversion
+    * perform conversion (copy input data to output data based on transformed input data, use conversion rules laid down in profile)
     * automatically derive dimensions and stacks based on patterns in the data
       * hard code or "description language" from user?
     * Depending on the use cases, think about the options and "levers" the user has to control and guide the conversion
       * those options can materialize in XML profile "directives", library/commandline options, XSLT scripts working on the XML profile or the extracted input data, ...?
+    * Support private data
   * Toolchain
 
 ## Profile Creation (4 Weeks)
@@ -83,5 +84,9 @@ Open questions besides those noted above:
     * Missing modules in dcmiod: Clinical Trial Patient, Clinical Trial Study, Clinical Trial Series, MR Series, Contrast/Bolus, Cardiac Synchronization, Device, Enhanced MR Image
     * Missing functional groups in dcmfg: Referenced Image, Cardiac Synchronization, MR Image Frame Type, Unassigned Shared Converted Attributes, Unassigned Per-Frame Converted Attributes, Image Frame Conversion Source
 * Perform DICOM hierarchy consistency checks? Patient info (ID, name, birth date, ...), Study info (UID, date, description, ...), Series level info, Image info like rows/cols, color model, bit depth, ...
-* Take over private data? I guess yes (as noted in the standard)
+* What are the issues with private data?
 * More questions in PDF from David (see link at the top of the page)
+
+# Input for Discussion 2017-01-19
+
+* Which uses case(s) are most relevant for QIICR?
