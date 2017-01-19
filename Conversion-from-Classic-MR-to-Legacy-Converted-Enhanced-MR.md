@@ -77,6 +77,19 @@
 
 Total efforts: 16-24 weeks
 
+# Use cases
+
+## BWH QIN project
+
+A sample study is available here: http://slicer.kitware.com/midas3/folder/2182. 
+
+The series of interest are:
+
+1. T2-weighted MR (axial, sagittal and coronal) - series 3-5. This one could be first milestone?
+2. Diffusion-weighted MR (trace image) - series 7. This is a 4-d series with the 4th dimension being the b-value. b-value is stored in a private attribute. We have documentation of those private attributes in several location.
+3. Dynamic contrast-enhanced MR - series 9. Here 4th dimension is time. Parsing of the 4th dimension is also vendor-/sequence-specific. We have those hacks coded in a Slicer plugin that we could reuse.
+
+
 # Open Questions
 
 Open questions besides those noted above: 
