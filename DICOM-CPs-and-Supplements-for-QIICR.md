@@ -28,5 +28,7 @@ Correction proposals:
  22. [CP 1665 Add MR Diffusion Model Quantities and Parameters for Parametric Maps and ROI Measurements​](http://www.dclunie.com/dicom-status/status.html#CP1665)
  23. [CP 1694 Match Segmentation Property Categories with specific Context Group](http://www.dclunie.com/dicom-status/status.html#CP1694)
  24. [CP 1695 Add laterality requirement information to anatomical concepts](http://www.dclunie.com/dicom-status/status.html#CP1695)
+
+
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
