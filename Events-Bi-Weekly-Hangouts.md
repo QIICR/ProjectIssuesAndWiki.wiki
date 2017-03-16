@@ -3,6 +3,7 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 TODO:
 * http://bioportal.bioontology.org/ontologies/DCM
 * "showAnatomy" attribute disappeared from the updated contexts ...
+* clinical data dictionary proposed for adoption by QIN: https://docs.gdc.cancer.gov/Data_Dictionary/viewer/
 
 Discussed:
 * MICCAI 2017 tutorial planning
