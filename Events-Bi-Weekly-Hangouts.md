@@ -2,6 +2,7 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 TODO:
 * http://bioportal.bioontology.org/ontologies/DCM
+* "showAnatomy" attribute disappeared from the updated contexts ...
 
 Discussed:
 * MICCAI 2017 tutorial planning
