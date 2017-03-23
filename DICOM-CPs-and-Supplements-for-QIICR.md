@@ -26,9 +26,10 @@ Correction proposals:
  20. [CP 1647 Correct SNOMED lesion codes and synonyms ](http://www.dclunie.com/dicom-status/status.html#CP1647)
  21. [CP 1648 Correct requirement for conversion source in legacy converted images and tractography results](http://www.dclunie.com/dicom-status/status.html#CP1648)
  22. [CP 1665 Add MR Diffusion Model Quantities and Parameters for Parametric Maps and ROI Measurements​](http://www.dclunie.com/dicom-status/status.html#CP1665)
- 23. [CP 1694 Match Segmentation Property Categories with specific Context Group](http://www.dclunie.com/dicom-status/status.html#CP1694)
- 24. [CP 1695 Add laterality requirement information to anatomical concepts](http://www.dclunie.com/dicom-status/status.html#CP1695)
-
+ 23. [CP 1681 Reference to real world value map used during segmentation​](http://www.dclunie.com/dicom-status/status.html#CP1681)
+ 24. [CP 1682 Defined PET Units Defined terms by reference to UCUM used in Context Group​](http://www.dclunie.com/dicom-status/status.html#CP1682)
+ 25. [CP 1694 Match Segmentation Property Categories with specific Context Group](http://www.dclunie.com/dicom-status/status.html#CP1694)
+ 26. [CP 1695 Add laterality requirement information to anatomical concepts](http://www.dclunie.com/dicom-status/status.html#CP1695)
 
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
