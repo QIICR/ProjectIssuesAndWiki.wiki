@@ -1,11 +1,12 @@
 _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:00 Eastern time_
 
 TODO:
+* revisit SEG size and compression
+
+Discussed:
 * http://bioportal.bioontology.org/ontologies/DCM
 * "showAnatomy" attribute disappeared from the updated contexts ...
 * clinical data dictionary proposed for adoption by QIN: https://docs.gdc.cancer.gov/Data_Dictionary/viewer/
-
-Discussed:
 * MICCAI 2017 tutorial planning
 * SEG vs RTSS: best way to explain differences
 * Michael MF work
