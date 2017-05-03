@@ -22,3 +22,5 @@ Once you are familiar with the Slicer user interface ...
 * While creating a new module, use 
 
 Once you are done with the tutorials, explore the [Developers manual](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers), look at the examples of [existing Slicer modules](https://github.com/Slicer/Slicer) and [existing Slicer extensions](https://github.com/Slicer/ExtensionsIndex).
+
+Please read these guidelines about style of git commit messages: https://www.slicer.org/wiki/Documentation/Nightly/Developers/Style_Guide#Commits
