@@ -2,6 +2,9 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 
 TODO:
 * how to encode features calculated on post-processed images, when source post-processed image is not available
+* updates on quantities/units support
+ * https://github.com/QIICR/QuantitativeReporting/issues/129#issuecomment-303763945
+* how to explain 
 
 Discussed:
 * http://bioportal.bioontology.org/ontologies/DCM
