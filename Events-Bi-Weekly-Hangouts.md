@@ -1,12 +1,14 @@
 _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:00 Eastern time_
 
 TODO:
+* OLS vs Bioportals
+* transformation of the items that have a concept code into tabular form
+
+Discussed:
 * how to encode features calculated on post-processed images, when source post-processed image is not available
 * updates on quantities/units support
  * https://github.com/QIICR/QuantitativeReporting/issues/129#issuecomment-303763945
 * how to explain 
-
-Discussed:
 * http://bioportal.bioontology.org/ontologies/DCM
 * "showAnatomy" attribute disappeared from the updated contexts ...
 * clinical data dictionary proposed for adoption by QIN: https://docs.gdc.cancer.gov/Data_Dictionary/viewer/
