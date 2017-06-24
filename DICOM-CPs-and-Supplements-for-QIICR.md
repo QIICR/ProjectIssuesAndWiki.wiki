@@ -30,6 +30,10 @@ Correction proposals:
  24. [CP 1682 Defined PET Units Defined terms by reference to UCUM used in Context Group​](http://www.dclunie.com/dicom-status/status.html#CP1682)
  25. [CP 1694 Match Segmentation Property Categories with specific Context Group](http://www.dclunie.com/dicom-status/status.html#CP1694)
  26. [CP 1695 Add laterality requirement information to anatomical concepts](http://www.dclunie.com/dicom-status/status.html#CP1695)
+ 27. [CP 1699 Match units to quantities](http://www.dclunie.com/dicom-status/status.html#CP1699)
+ 28. [CP 1700 Replace use of Derived Pixel Contrast Image/Frame Type Value 4 and Image Derivation with RWVM Quantity Definition Sequence](http://www.dclunie.com/dicom-status/status.html#CP1700)
+ 29. [CP 1705 Add more texture measures](http://www.dclunie.com/dicom-status/status.html#CP1705)
+ 30. [CP 1710 Correct attribute names in segmentation coding example figure​](http://www.dclunie.com/dicom-status/status.html#CP1710)
 
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
