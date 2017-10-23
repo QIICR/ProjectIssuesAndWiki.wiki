@@ -3,6 +3,7 @@ _QIICR hangouts are scheduled every other Thursday on odd-numbered weeks at 10:0
 TODO:
 * OLS vs Bioportals
 * transformation of the items that have a concept code into tabular form
+* prostate radiomics study encoding 
 
 Discussed:
 * how to encode features calculated on post-processed images, when source post-processed image is not available
