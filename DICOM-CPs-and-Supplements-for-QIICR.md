@@ -34,6 +34,7 @@ Correction proposals:
  28. [CP 1700 Replace use of Derived Pixel Contrast Image/Frame Type Value 4 and Image Derivation with RWVM Quantity Definition Sequence](http://www.dclunie.com/dicom-status/status.html#CP1700)
  29. [CP 1705 Add more texture measures](http://www.dclunie.com/dicom-status/status.html#CP1705)
  30. [CP 1710 Correct attribute names in segmentation coding example figure​](http://www.dclunie.com/dicom-status/status.html#CP1710)
+ 31. [CP 1764 More radiomic features](http://www.dclunie.com/dicom-status/status.html#CP1764)
 
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
