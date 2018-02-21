@@ -21,4 +21,4 @@ _docker start slicer_
 However, when this happened to us, the X11 Server (AKA the virtual machine desktop) would _still_ not start. We had to remove the Slicer container and re-pull it from Docker Hub to get it working again. This caused us to lose data we had previously saved on to the container. Beware!
 
 # Other references
-* https://github.com/BioDepot/GUIdock-VNC/tree/master/lib/novnc/noVNC
+* https://github.com/BioDepot/GUIdock-VNC
