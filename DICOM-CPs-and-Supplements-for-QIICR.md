@@ -36,6 +36,11 @@ Correction proposals:
  30. [CP 1710 Correct attribute names in segmentation coding example figure​](http://www.dclunie.com/dicom-status/status.html#CP1710)
  31. [CP 1764 More radiomic features](http://www.dclunie.com/dicom-status/status.html#CP1764)
  32. [CP 1780 Add flag to segmentation object indicating segments are nonoverlapping](http://www.dclunie.com/dicom-status/status.html#CP1780)
+ 33. [CP 1789 Allow categorical observations without measurements for ROIs in TID 1500](http://www.dclunie.com/dicom-status/status.html#CP1789)
+ 34. [CP 1849 Brain tumor segmentation codes](http://www.dclunie.com/dicom-status/status.html#CP1849)
+ 35. [CP 1857 Factor out algorithm identification common to multiple observations](http://www.dclunie.com/dicom-status/status.html#CP1857)
+ 36. [CP 1858 Allow single modifier for categorical observations in TID 1500](http://www.dclunie.com/dicom-status/status.html#CP1858)
+ 37. [CP 1859 Distinguish Middle from Median](http://www.dclunie.com/dicom-status/status.html#CP1859)
 
 Supplements:
  1. [Supp 172 Parametric Map Storage - Final Text - supports encoding of floating point pixels](http://www.dclunie.com/dicom-status/status.html#Supplement172)
