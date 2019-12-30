@@ -17,7 +17,7 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
   * [SetOfFrameSets](http://www.dclunie.com/pixelmed/software/javadoc/com/pixelmed/dicom/SetOfFrameSets.html)
     * Usage example: `java  -cp pixelmed.jar  -Xms512m -Xmx512m 
 -Djava.awt.headless=true com.pixelmed.dicom.SetOfFrameSets  ${inputPaths}`
-* [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc] (https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc)) **WARNING:** the use of this tool is strongly discouraged by its author David Clunie: 
+* [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc] (https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc)) **WARNING:** the use of this tool is strongly discouraged by its author David Clunie. Quoting from private communication with David:
 > I have an ancient "dcmulti" tool that does a similar job, but it is pretty horrible, and I extensively hacked it to produce the NEMA multiframe test CT and MR objects many years ago ... I have not updated it to clean up its output or to add specific support for the new Sup 157 SOP Classes. It might be a source of interest in terms of how NOT to write a tool to do this :)
 > 
 > I see from the Wiki page that someone has already made the mistake of trying to use my horrible dcmulti tool :)
