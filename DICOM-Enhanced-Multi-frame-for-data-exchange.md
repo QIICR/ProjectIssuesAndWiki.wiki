@@ -17,7 +17,10 @@ Support the following workflow: multi-slice DICOM (3d or 4d) -conversion-tool-> 
   * [SetOfFrameSets](http://www.dclunie.com/pixelmed/software/javadoc/com/pixelmed/dicom/SetOfFrameSets.html)
     * Usage example: `java  -cp pixelmed.jar  -Xms512m -Xmx512m 
 -Djava.awt.headless=true com.pixelmed.dicom.SetOfFrameSets  ${inputPaths}`
-* [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc](https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc))
+* [dcmulti](https://github.com/mehrtash/dcmdump/blob/master/dcmulti-man.txt) from [dicom3tools software](http://www.dclunie.com/dicom3tools.html) (code: [dcmulti.cc] (https://github.com/mehrtash/dcmdump/blob/master/dcmulti.cc)) **WARNING:** the use of this tool is strongly discouraged by its author David Clunie: 
+> I have an ancient "dcmulti" tool that does a similar job, but it is pretty horrible, and I extensively hacked it to produce the NEMA multiframe test CT and MR objects many years ago ... I have not updated it to clean up its output or to add specific support for the new Sup 157 SOP Classes. It might be a source of interest in terms of how NOT to write a tool to do this :)
+> 
+> I see from the Wiki page that someone has already made the mistake of trying to use my horrible dcmulti tool :)
   * Usage example: `dcmulti path/to/files/[0-n]* -v -sortby ImagePositionPatient > output.dcm`
 * [gdcmtar](http://gdcm.sourceforge.net/html/gdcmtar.html) from [GDCM](http://sourceforge.net/projects/gdcm/) library (code: [gdcmtar.cxx](https://github.com/malaterre/GDCM/blob/master/Applications/Cxx/gdcmtar.cxx))
  * [emf2sf](https://github.com/dcm4che/dcm4che/tree/master/dcm4che-tool/dcm4che-tool-emf2sf) from [dcm4che](http://www.dcm4che.org/) (code: [Emf2sf.java ](https://github.com/dcm4che/dcm4che/blob/master/dcm4che-tool/dcm4che-tool-emf2sf/src/main/java/org/dcm4che/tool/emf2sf/Emf2sf.java))
